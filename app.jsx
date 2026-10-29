@@ -2011,6 +2011,80 @@ function Monogram({ size = 38, className = "" }) {
   );
 }
 
+/* ─── DYNAMIC ATMOSPHERE COMPONENT (CURSOR-TRACKING AMBIENT GLOW) ─── */
+function DynamicAtmosphere() {
+  useEffect(() => {
+    if (typeof window === 'undefined') return;
+
+    const media = window.matchMedia('(prefers-reduced-motion: reduce)');
+    if (media.matches) return;
+
+    let raf = null;
+    let moveThrottle = null;
+    let x = window.innerWidth / 2;
+    let y = window.innerHeight / 2;
+    let targetX = x;
+    let targetY = y;
+    let running = false;
+    const root = document.documentElement;
+
+    const stop = () => {
+      running = false;
+      if (raf) window.cancelAnimationFrame(raf);
+      raf = null;
+    };
+
+    const animate = () => {
+      if (!running) return;
+      x += (targetX - x) * 0.12;
+      y += (targetY - y) * 0.12;
+      root.style.setProperty('--cursor-x', `${x.toFixed(1)}px`);
+      root.style.setProperty('--cursor-y', `${y.toFixed(1)}px`);
+
+      if (Math.abs(targetX - x) < 0.35 && Math.abs(targetY - y) < 0.35) {
+        stop();
+        return;
+      }
+      raf = window.requestAnimationFrame(animate);
+    };
+
+    const start = () => {
+      if (running || document.hidden) return;
+      running = true;
+      raf = window.requestAnimationFrame(animate);
+    };
+
+    const onMove = (event) => {
+      if (moveThrottle) return;
+      moveThrottle = window.setTimeout(() => {
+        moveThrottle = null;
+      }, 32);
+      targetX = event.clientX;
+      targetY = event.clientY;
+      start();
+    };
+
+    const onVisibility = () => {
+      if (document.hidden) stop();
+      else start();
+    };
+
+    window.addEventListener('pointermove', onMove, { passive: true });
+    document.addEventListener('visibilitychange', onVisibility);
+    root.style.setProperty('--cursor-x', `${x}px`);
+    root.style.setProperty('--cursor-y', `${y}px`);
+
+    return () => {
+      stop();
+      window.removeEventListener('pointermove', onMove);
+      document.removeEventListener('visibilitychange', onVisibility);
+      if (moveThrottle) window.clearTimeout(moveThrottle);
+    };
+  }, []);
+
+  return <div className="dynamic-atmosphere" aria-hidden="true" />;
+}
+
 /* ─── CANVAS PARTICLE BACKGROUND (OPTIMIZED 120FPS) ─── */
 function ParticleBackground() {
   const canvasRef = useRef(null);
@@ -2116,87 +2190,178 @@ function Preloader({ onComplete }) {
    PAGE 1: HOME (LANDING PAGE)
    ═══════════════════════════════════════════════════════════════════ */
 function HomePage({ navigateTo }) {
+  const [loopNum, setLoopNum] = useState(0);
+  const [isDeleting, setIsDeleting] = useState(false);
+  const [text, setText] = useState('');
+  const [delta, setDelta] = useState(160);
+
+  const toRotate = [
+    "AI & Data Science Student",
+    "Google Student Ambassador",
+    "AWS SBG Leader",
+    "Aspiring Software Engineer"
+  ];
+  const period = 2000;
+
+  useEffect(() => {
+    let ticker = setInterval(() => {
+      tick();
+    }, delta);
+
+    return () => { clearInterval(ticker); };
+  }, [text, delta]);
+
+  const tick = () => {
+    let i = loopNum % toRotate.length;
+    let fullText = toRotate[i];
+    let updatedText = isDeleting 
+      ? fullText.substring(0, text.length - 1) 
+      : fullText.substring(0, text.length + 1);
+
+    setText(updatedText);
+
+    if (isDeleting) {
+      setDelta(prevDelta => prevDelta / 2);
+    }
+
+    if (!isDeleting && updatedText === fullText) {
+      setIsDeleting(true);
+      setDelta(period);
+    } else if (isDeleting && updatedText === '') {
+      setIsDeleting(false);
+      setLoopNum(loopNum + 1);
+      setDelta(350);
+    }
+  };
+
   return (
     <div className="page-container space-y-24">
-      {/* ─── 1. HERO SECTION ─── */}
+      {/* ─── 1. HERO SECTION (MUNDKESPORTFOLIO VISUAL STAGE) ─── */}
       <section className="min-h-[85vh] flex items-center justify-center px-4 pt-6 pb-12">
         <div className="max-w-6xl w-full grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
           
           <div className="lg:col-span-7 space-y-6 text-center lg:text-left">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full glass-card border border-violet-500/30 text-xs font-mono text-violet-300 shadow-lg shadow-violet-500/10">
-              <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-              <span>AVAILABLE FOR OPPORTUNITIES</span>
+            {/* Status Badge */}
+            <div className="status-badge">
+              <span className="status-dot" />
+              <span>Available for opportunities</span>
             </div>
 
-            <div className="space-y-2">
-              <h1 className="font-heading font-extrabold text-4xl sm:text-6xl lg:text-7xl text-white tracking-tight leading-[1.1]">
+            <div className="space-y-3">
+              <h1 className="font-heading font-extrabold text-4xl sm:text-6xl lg:text-7xl text-white tracking-tight leading-[1.08]">
+                <span className="text-xl sm:text-2xl font-mono text-cyan-400 font-normal block mb-1">Hello, I&apos;m</span>
                 MOHIT <br className="hidden sm:inline" />
                 <span className="gradient-text">MUNDKE</span>
               </h1>
-              <p className="font-heading font-semibold text-base sm:text-xl text-slate-300 tracking-wide">
-                AI &amp; Data Science Student · Google Student Ambassador · AWS SBG Leader · Aspiring Software Engineer
-              </p>
+              {/* Rotating Typewriter Role */}
+              <div className="flex items-center justify-center lg:justify-start gap-1 min-h-[36px] text-lg sm:text-2xl font-heading font-semibold text-[#7c8bff]">
+                <span className="role-text">{text || toRotate[0]}</span>
+                <span className="text-cyan-400 font-light animate-pulse ml-0.5">|</span>
+              </div>
             </div>
 
-            <p className="text-slate-400 text-sm sm:text-base max-w-xl mx-auto lg:mx-0 leading-relaxed font-sans">
-              "Exploring technology, crafting software, and empowering student communities through modern AI &amp; engineering."
+            <p className="text-slate-300 text-sm sm:text-base max-w-xl mx-auto lg:mx-0 leading-relaxed font-body">
+              Passionate about building efficient digital systems, exploring cloud computing, and turning ambitious ideas into real-world solutions. Student at <strong className="text-cyan-300 font-semibold">DYPCOEI Pune</strong>.
             </p>
 
-            <div className="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-2">
+            {/* Hero CTAs */}
+            <div className="flex flex-wrap items-center justify-center lg:justify-start gap-3.5 pt-2">
               <button
                 onClick={() => navigateTo('/projects')}
-                className="cta-primary px-7 py-3.5 rounded-xl text-xs sm:text-sm font-bold shadow-xl shadow-violet-600/30"
+                className="cta-primary px-7 py-3.5 text-xs sm:text-sm font-bold shadow-xl shadow-indigo-600/30 cursor-pointer"
               >
-                Explore My Work ✦
+                <span>Explore My Work</span>
+                <span className="text-sm">✦</span>
               </button>
               <button
                 onClick={() => navigateTo('/aws-journey')}
-                className="px-6 py-3.5 rounded-xl text-xs sm:text-sm font-bold text-amber-300 bg-amber-500/15 border border-amber-500/40 hover:bg-amber-500/25 transition-all flex items-center gap-2 shadow-lg shadow-amber-500/10"
+                className="cta-aws px-6 py-3.5 text-xs sm:text-sm font-bold flex items-center gap-2 shadow-lg shadow-amber-500/20 cursor-pointer"
               >
                 <span>AWS Journey</span>
                 <AwsLogo className="w-4 h-4 inline-block" />
               </button>
               <button
                 onClick={() => navigateTo('/contact')}
-                className="cta-secondary px-7 py-3.5 rounded-xl text-xs sm:text-sm font-semibold"
+                className="cta-secondary px-6 py-3.5 text-xs sm:text-sm font-semibold cursor-pointer"
               >
-                Let&apos;s Connect →
+                <span>Let&apos;s Connect</span>
+                <span>→</span>
               </button>
               <button
                 onClick={() => navigateTo('/about')}
-                className="px-5 py-3.5 rounded-xl text-xs font-mono text-slate-400 hover:text-violet-400 hover:bg-white/5 transition-all"
+                className="px-5 py-3.5 rounded-xl text-xs font-mono text-slate-300 hover:text-cyan-400 hover:bg-white/5 transition-all cursor-pointer"
               >
                 About Me 👤
               </button>
             </div>
 
-            <div className="flex items-center justify-center lg:justify-start gap-4 pt-4 text-slate-400 text-xs font-mono">
-              <a href={personalInfo.social.linkedin} target="_blank" rel="noopener noreferrer" className="hover:text-violet-400 transition-colors">LinkedIn ↗</a>
-              <span className="text-slate-600">/</span>
-              <a href={personalInfo.social.github} target="_blank" rel="noopener noreferrer" className="hover:text-violet-400 transition-colors">GitHub 🐙</a>
-              <span className="text-slate-600">/</span>
-              <a href={personalInfo.social.whatsapp} target="_blank" rel="noopener noreferrer" className="text-emerald-400 hover:underline transition-colors">WhatsApp 💬</a>
+            {/* Modern Squircle Socials */}
+            <div className="flex items-center justify-center lg:justify-start gap-3 pt-3">
+              <span className="text-xs font-mono text-slate-400 mr-1">Connect with me</span>
+              <a
+                href={personalInfo.social.linkedin}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="social-link linkedin"
+                aria-label="LinkedIn"
+                title="LinkedIn"
+              >
+                <svg className="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.45a1.62 1.62 0 1 0 0 3.24 1.62 1.62 0 0 0 0-3.24Z" />
+                </svg>
+              </a>
+              <a
+                href={personalInfo.social.github}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="social-link github"
+                aria-label="GitHub"
+                title="GitHub"
+              >
+                <svg className="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                  <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.1-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2Z" />
+                </svg>
+              </a>
+              <a
+                href={personalInfo.social.instagram}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="social-link instagram"
+                aria-label="Instagram"
+                title="Instagram"
+              >
+                <svg className="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                  <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                </svg>
+              </a>
+              <a
+                href={personalInfo.social.whatsapp}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="social-link whatsapp"
+                aria-label="WhatsApp"
+                title="WhatsApp"
+              >
+                <svg className="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                  <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2m.01 1.67c2.2 0 4.26.86 5.82 2.42a8.225 8.225 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.24 8.24-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.196 8.196 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24m4.52 11.53c-.25-.13-1.47-.72-1.7-.81-.23-.08-.39-.13-.56.13-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.13-1.06-.39-2.03-1.25-.75-.67-1.26-1.5-1.41-1.75-.14-.25-.02-.39.11-.51.11-.11.25-.29.37-.44.13-.14.17-.25.25-.42.08-.17.04-.31-.02-.44-.06-.13-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.57.13.17 1.75 2.67 4.24 3.75.59.26 1.05.41 1.41.53.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.15-1.18-.06-.11-.23-.17-.48-.3z" />
+                </svg>
+              </a>
             </div>
           </div>
 
+          {/* Right: Signature Concentric Orbital Rings & Arched Frame */}
           <div className="lg:col-span-5 flex justify-center items-center">
             <div className="hero-cinematic-stage">
               <div className="hero-ambient-glow" />
-              <div className="hero-orbit hero-orbit-3" />
-              <div className="hero-orbit hero-orbit-2">
-                <span className="orbit-node node-1" />
-                <span className="orbit-node node-2" />
-              </div>
-              <div className="hero-orbit hero-orbit-1">
-                <span className="orbit-node node-1" />
-                <span className="orbit-node node-2" />
-              </div>
 
-              <div className="hero-arch-layer hero-arch-glow-back" />
-              <div className="hero-arch-layer hero-arch-outline-back" />
+              {/* 3 Concentric Glowing Orbital Rings */}
+              <div className="ring ring-3" />
+              <div className="ring ring-2" />
+              <div className="ring ring-1" />
 
-              <div className="hero-arch-frame">
-                <div className="hero-arch-inner">
+              {/* Arched Portrait Frame with Animated Gradient Rim */}
+              <div className="photo-frame">
+                <div className="photo-inner">
                   <img
                     src={getImageSrc('/images/mohit-profile.png')}
                     alt="Mohit Mundke — AI & Data Science Student & Google Student Ambassador"
@@ -2208,10 +2373,13 @@ function HomePage({ navigateTo }) {
                       }
                     }}
                   />
-                  <div className="absolute bottom-0 inset-x-0 h-28 bg-gradient-to-t from-[#060914] via-[#060914]/70 to-transparent pointer-events-none" />
+                  <div className="absolute bottom-0 inset-x-0 h-28 bg-gradient-to-t from-[#0b1220] via-[#0b1220]/70 to-transparent pointer-events-none" />
                 </div>
+                <div className="frame-glow" />
+                <div className="frame-rim" aria-hidden="true" />
               </div>
 
+              {/* Floating Frosted Glass Badges */}
               <div className="hero-float-badge hero-badge-tr">
                 <span className="text-xl sm:text-2xl filter drop-shadow">🏆</span>
                 <div className="flex flex-col text-left">
@@ -2224,11 +2392,11 @@ function HomePage({ navigateTo }) {
                 <span className="text-xl sm:text-2xl filter drop-shadow">🚀</span>
                 <div className="flex flex-col text-left">
                   <span className="font-heading font-extrabold text-xs sm:text-sm text-white tracking-tight">AI &amp; Data Science</span>
-                  <span className="font-mono text-[10px] sm:text-xs text-violet-300 font-bold tracking-wide">DYPCOEI Pune</span>
+                  <span className="font-mono text-[10px] sm:text-xs text-cyan-300 font-bold tracking-wide">DYPCOEI Pune</span>
                 </div>
               </div>
 
-              <div className="hero-float-badge hero-badge-br !top-auto !bottom-[-14px] !right-2 !bg-[#0b0f1c]/90 !border-[#FF9900]/40">
+              <div className="hero-float-badge !top-auto !bottom-[-16px] !right-2 !bg-[#0b1220]/95 !border-[#FF9900]/40">
                 <AwsLogo className="w-6 h-6 sm:w-7 sm:h-7 filter drop-shadow" />
                 <div className="flex flex-col text-left">
                   <span className="font-heading font-extrabold text-xs sm:text-sm text-white tracking-tight">AWS SBG Leader</span>
@@ -5850,7 +6018,9 @@ function App() {
   const isRecruiter = route === '/recruiter';
 
   return (
-    <div className="relative min-h-screen text-slate-200 bg-[#030508] flex flex-col justify-between">
+    <div className="relative min-h-screen text-slate-200 bg-[#0b1220] flex flex-col justify-between">
+      <DynamicAtmosphere />
+      <div className="boot-grid-persist" aria-hidden="true" />
       <ParticleBackground />
 
       {/* ═══ 1. STICKY NAVBAR (10/10 EXECUTIVE GLASS PANEL - BUTTERY SMOOTH) ═══ */}
