@@ -15,27 +15,7 @@ function copyStaticAssetsPlugin() {
       if (!fs.existsSync(distDir)) {
         fs.mkdirSync(distDir, { recursive: true });
       }
-      // Guarantee app.js is in dist/
-      const appSources = ['public/app.js', 'app.js'];
-      for (const src of appSources) {
-        const fullSrc = path.resolve(__dirname, src);
-        if (fs.existsSync(fullSrc)) {
-          fs.copyFileSync(fullSrc, path.join(distDir, 'app.js'));
-          console.log(`[build] Copied ${src} to dist/app.js`);
-          break;
-        }
-      }
 
-      // Guarantee image-assets.js is in dist/
-      const imgAssetSources = ['public/image-assets.js', 'image-assets.js'];
-      for (const src of imgAssetSources) {
-        const fullSrc = path.resolve(__dirname, src);
-        if (fs.existsSync(fullSrc)) {
-          fs.copyFileSync(fullSrc, path.join(distDir, 'image-assets.js'));
-          console.log(`[build] Copied ${src} to dist/image-assets.js`);
-          break;
-        }
-      }
       const imgSources = ['public/images', 'images'];
       for (const src of imgSources) {
         const fullSrc = path.resolve(__dirname, src);
@@ -68,6 +48,11 @@ export default defineConfig({
     tailwindcss(),
     copyStaticAssetsPlugin(),
   ],
+  build: {
+    target: 'es2022',
+    minify: 'esbuild',
+    cssMinify: 'esbuild',
+  },
   resolve: {
     alias: {
       '@': path.resolve(__dirname, './src'),

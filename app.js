@@ -1999,17 +1999,17 @@ function Monogram({ size = 38, className = "" }) {
     >
       {!failed ? (
         <img
-          src={getImageSrc('/images/mohit-mundke-logo-cropped.webp')}
+          src={getImageSrc('/images/mohit-mundke-logo-cropped-112.png')}
           alt="Mohit Mundke Logo"
           width={size}
           height={size}
           decoding="async"
           className="w-full h-full object-contain p-0.5 filter drop-shadow-[0_2px_4px_rgba(0,0,0,0.9)] transition-transform duration-300 ease-out"
           onError={(e) => {
-            if (e.currentTarget.src.indexOf('mohit-mundke-logo-cropped.png') === -1 && e.currentTarget.src.indexOf('mohit-mundke-logo.png') === -1) {
-              e.currentTarget.src = getImageSrc('/images/mohit-mundke-logo-cropped.png');
-            } else if (e.currentTarget.src.indexOf('mohit-mundke-logo.png') === -1) {
-              e.currentTarget.src = getImageSrc('/images/mohit-mundke-logo.png');
+            if (e.currentTarget.src.indexOf('mohit-mundke-logo-cropped.webp') === -1 && e.currentTarget.src.indexOf('mohit-mundke-logo.webp') === -1) {
+              e.currentTarget.src = getImageSrc('/images/mohit-mundke-logo-cropped.webp');
+            } else if (e.currentTarget.src.indexOf('mohit-mundke-logo.webp') === -1) {
+              e.currentTarget.src = getImageSrc('/images/mohit-mundke-logo.webp');
             } else {
               setFailed(true);
             }
@@ -2106,8 +2106,12 @@ function ParticleBackground() {
   useEffect(() => {
     const canvas = canvasRef.current;
     if (!canvas) return;
+    if (window.innerWidth < 768) return;
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
     const ctx = canvas.getContext('2d', { alpha: true });
     let animationId;
+    let startTimer;
     let width = (canvas.width = window.innerWidth);
     let height = (canvas.height = window.innerHeight);
 
@@ -2154,10 +2158,12 @@ function ParticleBackground() {
       animationId = requestAnimationFrame(render);
     };
 
-    render();
+    // Defer background animation so initial FCP/LCP/TBT remain completely unblocked
+    startTimer = window.setTimeout(render, 1200);
 
     return () => {
-      cancelAnimationFrame(animationId);
+      if (startTimer) window.clearTimeout(startTimer);
+      if (animationId) cancelAnimationFrame(animationId);
       window.removeEventListener('resize', handleResize);
     };
   }, []);
@@ -2472,9 +2478,9 @@ function HomePage({ navigateTo }) {
               }`}>
                 {stat.value}
               </span>
-              <h4 className={`font-heading font-bold text-xs ${
+              <h3 className={`font-heading font-bold text-xs ${
                 stat.isAws ? 'text-[#FFA724]' : 'text-white'
-              }`}>{stat.label}</h4>
+              }`}>{stat.label}</h3>
               <p className="font-mono text-[11px] text-slate-400">{stat.desc}</p>
             </div>
           ))}
@@ -2758,7 +2764,7 @@ function AboutPage({ navigateTo }) {
             <div key={item.title} className="glass-card p-6 rounded-3xl text-center flex flex-col justify-between items-center">
               <span className="text-4xl mb-3">{item.icon}</span>
               <div>
-                <h4 className="font-heading font-bold text-sm text-white mb-2">{item.title}</h4>
+                <h3 className="font-heading font-bold text-sm text-white mb-2">{item.title}</h3>
                 <p className="text-[11px] text-slate-400 leading-relaxed">{item.desc}</p>
               </div>
             </div>
@@ -2871,7 +2877,7 @@ function SkillsPage({ navigateTo }) {
         {filteredCategories.map((cat) => (
           <div key={cat.id} className="glass-card p-8 rounded-3xl border border-white/10 space-y-6">
             <div>
-              <h3 className="font-heading font-extrabold text-xl text-white">{cat.title}</h3>
+              <h2 className="font-heading font-extrabold text-xl text-white">{cat.title}</h2>
               <p className="text-xs text-slate-400 mt-1">{cat.desc}</p>
             </div>
 
@@ -2888,9 +2894,9 @@ function SkillsPage({ navigateTo }) {
                     </span>
                   </div>
                   <div>
-                    <h4 className="font-heading font-bold text-sm text-white group-hover:text-violet-300 transition-colors">
+                    <h3 className="font-heading font-bold text-sm text-white group-hover:text-violet-300 transition-colors">
                       {s.name}
-                    </h4>
+                    </h3>
                     <p className="font-mono text-[11px] text-slate-400 mt-1">
                       {s.tag}
                     </p>
@@ -4581,9 +4587,9 @@ function AchievementsPage({ navigateTo }) {
               }`}>
                 {stat.value}
               </span>
-              <h4 className={`font-heading font-bold text-xs ${
+              <h3 className={`font-heading font-bold text-xs ${
                 stat.isAws ? 'text-[#FFA724]' : 'text-white'
-              }`}>{stat.label}</h4>
+              }`}>{stat.label}</h3>
               <p className="font-mono text-[11px] text-slate-400">{stat.desc}</p>
             </div>
           ))}
@@ -5930,7 +5936,7 @@ function RecruiterPage({ navigateTo }) {
    MAIN APP ROUTER COMPONENT
    ═══════════════════════════════════════════════════════════════════ */
 function App() {
-  const [loading, setLoading] = useState(true);
+  const [loading, setLoading] = useState(false);
   const [route, setRoute] = useState('/');
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
@@ -6264,9 +6270,9 @@ function App() {
               </div>
               <div>
                 <div className="flex items-center gap-2">
-                  <h4 className="font-heading font-bold text-sm sm:text-base text-white">
+                  <h3 className="font-heading font-bold text-sm sm:text-base text-white">
                     {isRecruiter ? 'Recruiter Mode Active' : 'Normal Portfolio Mode'}
-                  </h4>
+                  </h3>
                   <span className={`font-mono text-[10px] uppercase font-bold px-2 py-0.5 rounded-full border ${
                     isRecruiter
                       ? 'bg-amber-500/15 border-amber-500/30 text-amber-300'
@@ -6392,7 +6398,7 @@ function App() {
                 <li className="flex items-start gap-2.5">
                   <span className="text-base mt-0.5">📧</span>
                   <div>
-                    <span className="block text-[10px] font-mono uppercase text-slate-500">Email</span>
+                    <span className="block text-[10px] font-mono uppercase text-slate-400">Email</span>
                     <a href={`mailto:${personalInfo.email}`} className="text-slate-300 hover:text-violet-400 break-all transition-colors font-mono">
                       {personalInfo.email}
                     </a>
@@ -6401,7 +6407,7 @@ function App() {
                 <li className="flex items-start gap-2.5">
                   <span className="text-base mt-0.5">📱</span>
                   <div>
-                    <span className="block text-[10px] font-mono uppercase text-slate-500">Phone</span>
+                    <span className="block text-[10px] font-mono uppercase text-slate-400">Phone</span>
                     <a href={`tel:${personalInfo.phone}`} className="text-slate-300 hover:text-violet-400 transition-colors font-mono">
                       {personalInfo.phone}
                     </a>
@@ -6410,7 +6416,7 @@ function App() {
                 <li className="flex items-start gap-2.5">
                   <span className="text-base mt-0.5">💬</span>
                   <div>
-                    <span className="block text-[10px] font-mono uppercase text-slate-500">WhatsApp</span>
+                    <span className="block text-[10px] font-mono uppercase text-slate-400">WhatsApp</span>
                     <a href={personalInfo.social.whatsapp} target="_blank" rel="noopener noreferrer" className="text-emerald-400 hover:underline transition-colors font-mono">
                       Chat on WhatsApp
                     </a>
@@ -6419,7 +6425,7 @@ function App() {
                 <li className="flex items-start gap-2.5">
                   <span className="text-base mt-0.5">📄</span>
                   <div>
-                    <span className="block text-[10px] font-mono uppercase text-slate-500">Resume</span>
+                    <span className="block text-[10px] font-mono uppercase text-slate-400">Resume</span>
                     <a href={getResumePdfSrc()} target="_blank" download="Mohit-Mundke-Resume.pdf" className="text-violet-400 hover:underline font-mono font-semibold">
                       Download Resume (PDF) ↗
                     </a>
@@ -6428,7 +6434,7 @@ function App() {
                 <li className="flex items-start gap-2.5">
                   <span className="text-base mt-0.5">📍</span>
                   <div>
-                    <span className="block text-[10px] font-mono uppercase text-slate-500">Location</span>
+                    <span className="block text-[10px] font-mono uppercase text-slate-400">Location</span>
                     <span className="text-slate-300 font-mono">{personalInfo.location}</span>
                   </div>
                 </li>
@@ -6437,7 +6443,7 @@ function App() {
 
           </div>
 
-          <div className="pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-slate-500">
+          <div className="pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-slate-400">
             <p>© 2026 Mohit Mundke. All rights reserved.</p>
             <button
               onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
