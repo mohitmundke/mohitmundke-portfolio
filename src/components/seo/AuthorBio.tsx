@@ -28,15 +28,21 @@ export default function AuthorBio() {
             {/* Avatar */}
             <div className="flex-shrink-0">
               <img
-                src="/images/mohit-profile.png"
+                src="/images/mohit-profile.webp"
                 alt="Mohit Mundke — author photo"
                 itemProp="image"
                 className="w-20 h-20 rounded-2xl object-cover object-top"
                 style={{ border: '2px solid rgba(99,102,241,0.4)' }}
                 onError={(e) => {
-                  (e.currentTarget as HTMLImageElement).src = '/images/mohit-avatar-fallback.svg';
+                  const target = e.currentTarget as HTMLImageElement;
+                  if (target.src.indexOf('mohit-profile.jpg') === -1 && target.src.indexOf('mohit-avatar-fallback.svg') === -1) {
+                    target.src = '/images/mohit-profile.jpg';
+                  } else if (target.src.indexOf('mohit-avatar-fallback.svg') === -1) {
+                    target.src = '/images/mohit-avatar-fallback.svg';
+                  }
                 }}
                 loading="lazy"
+                decoding="async"
                 width={80}
                 height={80}
               />

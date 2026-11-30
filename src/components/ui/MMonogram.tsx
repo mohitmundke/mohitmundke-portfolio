@@ -32,12 +32,18 @@ export default function MMonogram({
       aria-label={ariaLabel}
     >
       <img
-        src="/images/mohit-mundke-logo.png"
+        src="/images/mohit-mundke-logo.webp"
         alt="Mohit Mundke Official Logo"
+        width={size}
+        height={size}
+        decoding="async"
         className="w-full h-full object-cover rounded-xl"
         onError={(e) => {
-          // Fallback if image path fails
-          e.currentTarget.style.display = 'none';
+          if (e.currentTarget.src.indexOf('mohit-mundke-logo.png') === -1) {
+            e.currentTarget.src = '/images/mohit-mundke-logo.png';
+          } else {
+            e.currentTarget.style.display = 'none';
+          }
         }}
       />
     </div>

@@ -54,9 +54,9 @@ export default function App() {
 
   // Preload critical above-fold assets
   useEffect(() => {
-    // Preload profile image
+    // Preload profile image (WebP)
     const img = new Image();
-    img.src = '/images/mohit-profile.jpg';
+    img.src = '/images/mohit-profile.webp';
   }, []);
 
   return (

@@ -138,8 +138,8 @@
   <!-- Theme color for mobile browsers -->
   <meta name="theme-color" content="#0b1220" />
 
-  <!-- Preload LCP hero image (prevents render-blocking on above-fold) -->
-  <link rel="preload" as="image" href="/images/mohit-profile.png" fetchpriority="high" />
+  <!-- Preload LCP hero image (WebP for fast above-the-fold paint) -->
+  <link rel="preload" as="image" type="image/webp" href="/images/mohit-profile.webp" fetchpriority="high" />
 
   <!-- Google Fonts: preconnect first, then load only critical weights -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -149,8 +149,8 @@
     href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Space+Grotesk:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
     rel="stylesheet"
   />
-  <!-- Tailwind CSS CDN — only used by the legacy app.js (vanilla) layer -->
-  <script src="https://cdn.tailwindcss.com" defer></script>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
       darkMode: 'class',
@@ -846,10 +846,7 @@
     </h1>
   </div>
 
-  <!-- Embedded Image Assets (Zero-404 Image Delivery) -->
-  <script src="/image-assets.js"></script>
-
-  <!-- Main Application Script -->
+  <!-- Main Application Script (serves static WebP images & /resume.pdf on demand without blocking on 6MB base64 bundle) -->
   <script type="text/babel" data-presets="react" src="/app.js"></script>
 
   <!-- Vercel Speed Insights (Performance Metrics) -->

@@ -103,7 +103,7 @@ function ProfilePhoto() {
         {/* Photo or placeholder */}
         <div className="aspect-[4/5] relative overflow-hidden">
           <img
-            src="/images/mohit-profile.png"
+            src="/images/mohit-profile.webp"
             alt="Mohit Mundke — AI & Data Science student and Google Student Ambassador from Pune"
             className="w-full h-full object-cover object-top"
             loading="eager"

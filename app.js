@@ -13,6 +13,15 @@ function getImageSrc(path) {
   return path;
 }
 
+function getDownloadImageSrc(path, downloadName) {
+  if (!path) return '';
+  if (/\.webp$/i.test(path)) {
+    const ext = downloadName && /\.png$/i.test(downloadName) ? '.png' : '.jpg';
+    return path.replace(/\.webp$/i, ext);
+  }
+  return getImageSrc(path);
+}
+
 function getResumePdfSrc() {
   return (typeof window !== 'undefined' && window.PORTFOLIO_RESUME_PDF) || '/resume.pdf';
 }
@@ -504,7 +513,7 @@ const achievementsData = [
     desc: 'Official technical completion credential validating foundational competencies in machine learning pipelines, deep learning algorithms, AI architectures, data preprocessing, and Amazon Web Services cloud AI services.',
     highlights: ['Machine Learning Pipelines', 'Cloud AI Services', 'Deep Learning'],
     hasCertificate: true,
-    certificateImage: '/images/aws-ml-ai-certificate.jpg',
+    certificateImage: '/images/aws-ml-ai-certificate.webp',
     ctaLink: '/aws-journey',
     ctaText: 'View in AWS Hub'
   },
@@ -946,7 +955,7 @@ const awsCredentialsData = [
     badge: 'AWS Certified Learning ✓',
     badgeColor: 'amber',
     icon: '📜',
-    image: '/images/aws-ml-ai-certificate.jpg',
+    image: '/images/aws-ml-ai-certificate.webp',
     downloadName: 'Mohit-Mundke-AWS-ML-AI-Certificate.jpg',
     desc: 'Official course completion certificate validating fundamental competencies in machine learning pipelines, supervised and unsupervised algorithms, artificial intelligence principles, and AWS cloud AI services.',
     verified: true
@@ -1042,7 +1051,7 @@ const galleryData = [
     association: 'Team Gemini & Google Student Community',
     issuedTo: 'Mohit Mundke',
     actionButtonText: 'Inspect Silver Badge',
-    image: '/images/gsa-silver-badge-navigator.png',
+    image: '/images/gsa-silver-badge-navigator.webp',
     imageAlt: 'Google Student Ambassador Silver Badge — The Navigator — Mohit Mundke (GID: 5314)',
     downloadName: 'Mohit-Mundke-GSA-Silver-Badge-The-Navigator.png',
     badgeStyle: 'bg-gradient-to-r from-slate-200/25 via-blue-500/25 to-indigo-500/25 border border-slate-300/40 text-slate-100',
@@ -1099,7 +1108,7 @@ This milestone reflects ongoing commitment to navigating and mentoring peers in 
     association: 'Team Gemini & Google Student Community',
     issuedTo: 'Mohit Yogeshkumar Mundke',
     actionButtonText: 'View Reward Details',
-    image: '/images/gsa-amazon-gift-card-reward.jpg',
+    image: '/images/gsa-amazon-gift-card-reward.webp',
     imageAlt: 'Google Student Ambassador Contributor Reward Amazon Gift Card — Mohit Yogeshkumar Mundke (GID: 5314)',
     downloadName: 'Mohit-Mundke-GSA-Amazon-Gift-Card-Reward.jpg',
     badgeStyle: 'bg-gradient-to-r from-emerald-600/25 via-teal-600/25 to-blue-500/25 border border-emerald-400/40 text-emerald-300',
@@ -1173,7 +1182,7 @@ GID: 5314`,
     institution: 'Dr. D. Y. Patil College of Engineering & Innovation (DYPCEI)',
     association: 'Team Gemini & Google Student Community',
     actionButtonText: 'View Milestone',
-    image: '/images/team-gemini-explorer-rewards-600-points.jpg',
+    image: '/images/team-gemini-explorer-rewards-600-points.webp',
     imageAlt: 'Team Gemini Explorer 600 Points Milestone Rewards — Notebook, Pen & Bronze Box — Mohit Mundke (GID: 5314)',
     downloadName: 'Mohit-Mundke-Team-Gemini-Explorer-Rewards-600-Points.jpg',
     badgeStyle: 'bg-gradient-to-r from-blue-600/25 via-violet-600/25 to-cyan-500/25 border border-cyan-400/40 text-cyan-300',
@@ -1255,7 +1264,7 @@ Thank you, #TeamGemini, for making this journey so exciting! ✨`,
     monthBadge: 'AUGUST 2026',
     association: 'Team Gemini & Google Student Community',
     actionButtonText: 'View Full Highlights',
-    image: '/images/gsa-august-2026-highlights.jpg',
+    image: '/images/gsa-august-2026-highlights.webp',
     imageAlt: 'Google Student Ambassador August 2026 Monthly Highlights — Fund My Crazy — Mohit Mundke (GID: 5314)',
     downloadName: 'Mohit-Mundke-GSA-August-2026-Highlights.jpg',
     badgeStyle: 'bg-gradient-to-r from-blue-600/25 via-violet-600/25 to-yellow-500/25 border border-blue-400/40 text-blue-300',
@@ -1326,7 +1335,7 @@ GID: 5314`,
     program: 'Full Stack Development Internship',
     association: 'Thiranex Engineering Team · Remote / Project-Based',
     actionButtonText: 'View Offer Letter',
-    image: '/images/thiranex-internship-offer-letter.jpg',
+    image: '/images/thiranex-internship-offer-letter.webp',
     imageAlt: 'Thiranex Offer Letter for Internship in Full Stack Development — Mohit Yogeshkumar Mundke (THX-AUG1126-479)',
     downloadName: 'Mohit-Mundke-Thiranex-Internship-Offer-Letter.jpg',
     badgeStyle: 'bg-gradient-to-r from-blue-600/25 via-cyan-600/25 to-indigo-600/25 border border-cyan-400/40 text-cyan-300',
@@ -1399,7 +1408,7 @@ Here’s to the next chapter! 🌱💻`,
     institution: 'Dr. D. Y. Patil College of Engineering & Innovation (DYPCEI)',
     association: 'Team Gemini & Google Student Community',
     actionButtonText: 'View July Highlights',
-    image: '/images/gsa-july-2026-highlights.jpg',
+    image: '/images/gsa-july-2026-highlights.webp',
     imageAlt: 'Google Student Ambassador July Monthly Highlights — Bronze Badge — Mohit Yogeshkumar Mundke (GID: 5314)',
     downloadName: 'Mohit-Mundke-GSA-July-2026-Highlights.jpg',
     badgeStyle: 'bg-gradient-to-r from-amber-600/25 via-violet-600/25 to-blue-500/25 border border-amber-400/40 text-amber-300',
@@ -1460,7 +1469,7 @@ Honored to earn the Bronze Badge milestone this month! Grateful for every opport
     institution: 'Dr. D. Y. Patil College of Engineering & Innovation (DYPCEI)',
     association: 'AI & NextGen Research Community',
     actionButtonText: 'View Full Certificate',
-    image: '/images/brain-certificate-membership.jpg',
+    image: '/images/brain-certificate-membership.webp',
     imageAlt: 'Bharat Research in AI and NextGen Foundation Certificate of Membership — Mohit Yogeshkumar Mundke',
     downloadName: 'Mohit-Mundke-BRAIN-Membership-2026.jpg',
     badgeStyle: 'bg-gradient-to-r from-blue-700/25 via-emerald-600/25 to-amber-500/25 border border-emerald-400/40 text-emerald-300',
@@ -1525,32 +1534,32 @@ Grateful for this opportunity and excited for everything that lies ahead. Here�
     institution: 'Dr. D. Y. Patil College of Engineering & Innovation (DYPCEI)',
     association: 'Team Gemini & Google Student Community',
     actionButtonText: 'View Journey',
-    image: '/images/gsa-june-2026-insights.jpg',
+    image: '/images/gsa-june-2026-insights.webp',
     imageAlt: 'Google Student Ambassador Highlights — June 2026 — Mohit Mundke (GID: 5314)',
     downloadName: 'Mohit-Mundke-GSA-June-2026-Highlights.jpg',
     galleryImages: [
       {
-        url: '/images/gsa-june-2026-insights.jpg',
+        url: '/images/gsa-june-2026-insights.webp',
         title: 'Monthly Highlights Poster — June 2026',
         caption: 'AI Demo Event, Lyria Showcase, Tech Connections, Video Creation & Welcome Kit'
       },
       {
-        url: '/images/gsa-tshirt-back-view.jpg',
+        url: '/images/gsa-tshirt-back-view.webp',
         title: 'Ambassador Identity — Back View',
         caption: 'Google Student Ambassador 2026 Official Identity'
       },
       {
-        url: '/images/gsa-ambassador-portrait.jpg',
+        url: '/images/gsa-ambassador-portrait.webp',
         title: 'Campus Ambassador Portrait',
         caption: 'Mohit Mundke · Google Student Ambassador (GID: 5314)'
       },
       {
-        url: '/images/gsa-onboarding-letter.jpg',
+        url: '/images/gsa-onboarding-letter.webp',
         title: 'Official Welcome & Onboarding Letter',
         caption: 'Google Gemini Student Ambassador Program 2026 Onboarding Letter'
       },
       {
-        url: '/images/gsa-welcome-kit-merch.jpg',
+        url: '/images/gsa-welcome-kit-merch.webp',
         title: 'Welcome Kit & Ambassador Merchandise',
         caption: 'Official Google Student Ambassador T-Shirt, Cap, Stickers & Kit'
       }
@@ -1622,7 +1631,7 @@ This is just the beginning. More learning, more creating, more innovation ahead.
     role: 'Campus Ambassador — 2026',
     institution: 'Dr. D. Y. Patil College of Engineering & Innovation (DYPCEI)',
     association: 'Google Gemini & Student Developer Community',
-    image: '/images/google-gemini-ambassador-2026.jpg',
+    image: '/images/google-gemini-ambassador-2026.webp',
     imageAlt: 'Google Gemini AI Student Ambassador Program 2026 Announcement Poster — Mohit Mundke (GID: 5314)',
     downloadName: 'Mohit-Mundke-Google-Gemini-Ambassador-2026.jpg',
     badgeStyle: 'bg-gradient-to-r from-blue-600/25 via-violet-600/25 to-cyan-500/25 border border-blue-500/40 text-blue-300',
@@ -1673,7 +1682,7 @@ This is just the beginning of an incredible journey with AI and innovation! ✨`
     organization: 'Imarticus Learning',
     association: 'NSDC & Skill India Certified',
     issuedTo: 'Mohit Mundke',
-    image: '/images/imarticus-c-cpp-certificate.jpg',
+    image: '/images/imarticus-c-cpp-certificate.webp',
     imageAlt: 'C & C++ Programming Certificate of Proficiency — Imarticus Learning — Grade A — Mohit Mundke',
     downloadName: 'Mohit-Mundke-Imarticus-C-CPP-Certificate.jpg',
     badgeStyle: 'bg-gradient-to-r from-emerald-600/20 via-teal-500/20 to-cyan-500/20 border-emerald-500/40 text-emerald-300',
@@ -1729,7 +1738,7 @@ A big thanks to everyone who supported and guided me throughout the learning pro
     organization: 'AWS Training & Certification',
     association: 'Amazon Web Services (AWS)',
     issuedTo: 'Mohit Mundke',
-    image: '/images/aws-ml-ai-certificate.jpg',
+    image: '/images/aws-ml-ai-certificate.webp',
     imageAlt: 'Fundamentals of Machine Learning and Artificial Intelligence Completion Certificate — AWS Training & Certification — Mohit Mundke',
     downloadName: 'Mohit-Mundke-AWS-ML-AI-Certificate.jpg',
     badgeStyle: 'bg-gradient-to-r from-amber-500/20 to-orange-500/20 border-amber-500/40 text-amber-300',
@@ -1767,7 +1776,7 @@ Looking forward to diving deeper into this field and building something impactfu
     dateFormatted: 'March 7, 2026',
     organization: 'Department of Artificial Intelligence & Data Science, Dr. D. Y. Patil College of Engineering & Innovation',
     association: 'BRAIN Student Chapter',
-    image: '/images/pixel-war-2k26.jpg',
+    image: '/images/pixel-war-2k26.webp',
     imageAlt: 'Pixel War 2k26 UI/UX Design Battle Certificate of Participation — Mohit Mundke',
     downloadName: 'Mohit-Mundke-Pixel-War-2k26.jpg',
     badgeStyle: 'bg-gradient-to-r from-violet-600/20 to-blue-600/20 border-violet-500/40 text-violet-300',
@@ -1810,7 +1819,7 @@ Special thanks to BRAIN DYPCOEI for organizing the event successfully! 😁`,
     sessionType: 'Google Meet Session',
     organization: 'DYPCOEI Student Tech Community',
     association: 'Student Peers & Project Collaborators',
-    image: '/images/google-meet-team-collaboration.jpg',
+    image: '/images/google-meet-team-collaboration.webp',
     imageAlt: 'Team Collaboration & Learning Session on Google Meet with Student Peers',
     downloadName: 'Mohit-Mundke-Team-Collaboration-Session.jpg',
     badgeStyle: 'bg-gradient-to-r from-blue-600/20 via-cyan-600/20 to-teal-500/20 border border-cyan-500/40 text-cyan-300',
@@ -1854,7 +1863,7 @@ Collaborating with fellow students, exchanging perspectives, and learning togeth
     sessionType: 'Interactive Learning Session',
     organization: 'DYPCOEI Tech & Design Discussion',
     association: 'Design & Innovation Group',
-    image: '/images/product-presentation-discussion.jpg',
+    image: '/images/product-presentation-discussion.webp',
     imageAlt: 'Product Presentation & Team Discussion during Online Session',
     downloadName: 'Mohit-Mundke-Product-Presentation-Discussion.jpg',
     badgeStyle: 'bg-gradient-to-r from-indigo-600/20 via-violet-600/20 to-blue-500/20 border border-indigo-500/40 text-indigo-300',
@@ -1898,7 +1907,7 @@ Sessions like these help transform learning into practical understanding and mak
     sessionType: 'Tutorial & Knowledge Sharing Session',
     organization: 'DYPCOEI AI & Tools Workshop',
     association: 'AI & Creative Tech Exploration',
-    image: '/images/nano-banana-tutorial-session.jpg',
+    image: '/images/nano-banana-tutorial-session.webp',
     imageAlt: 'Nano Banana Tutorial Presentation Session during Online Workshop',
     downloadName: 'Mohit-Mundke-Nano-Banana-Tutorial-Session.jpg',
     badgeStyle: 'bg-gradient-to-r from-violet-600/20 via-blue-600/20 to-purple-500/20 border border-violet-500/40 text-violet-300',
@@ -1942,7 +1951,7 @@ This Nano Banana tutorial session was focused on exploring new tools, demonstrat
     organization: 'NPTEL Online Certification · IIT Madras · SWAYAM',
     association: 'Ministry of Education (Govt. of India) & IIT Madras',
     issuedTo: 'Mohit Yogeshkumar Mundke',
-    image: '/images/nptel-python-data-science.jpg',
+    image: '/images/nptel-python-data-science.webp',
     imageAlt: 'Python for Data Science NPTEL Online Certification — IIT Madras — Mohit Yogeshkumar Mundke',
     downloadName: 'Mohit-Mundke-NPTEL-Python-Data-Science.jpg',
     badgeStyle: 'bg-gradient-to-r from-rose-600/20 via-red-500/20 to-amber-500/20 border-rose-500/40 text-rose-300',
@@ -1990,11 +1999,16 @@ function Monogram({ size = 38, className = "" }) {
     >
       {!failed ? (
         <img
-          src={getImageSrc('/images/mohit-mundke-logo-cropped.png')}
+          src={getImageSrc('/images/mohit-mundke-logo-cropped.webp')}
           alt="Mohit Mundke Logo"
+          width={size}
+          height={size}
+          decoding="async"
           className="w-full h-full object-contain p-0.5 filter drop-shadow-[0_2px_4px_rgba(0,0,0,0.9)] transition-transform duration-300 ease-out"
           onError={(e) => {
-            if (e.currentTarget.src.indexOf('mohit-mundke-logo.png') === -1) {
+            if (e.currentTarget.src.indexOf('mohit-mundke-logo-cropped.png') === -1 && e.currentTarget.src.indexOf('mohit-mundke-logo.png') === -1) {
+              e.currentTarget.src = getImageSrc('/images/mohit-mundke-logo-cropped.png');
+            } else if (e.currentTarget.src.indexOf('mohit-mundke-logo.png') === -1) {
               e.currentTarget.src = getImageSrc('/images/mohit-mundke-logo.png');
             } else {
               setFailed(true);
@@ -2363,13 +2377,19 @@ function HomePage({ navigateTo }) {
               <div className="photo-frame">
                 <div className="photo-inner">
                   <img
-                    src={getImageSrc('/images/mohit-profile.png')}
+                    src={getImageSrc('/images/mohit-profile.webp')}
                     alt="Mohit Mundke — AI & Data Science Student & Google Student Ambassador"
                     className="hero-portrait-img"
+                    width="320"
+                    height="420"
+                    fetchpriority="high"
+                    decoding="sync"
                     onError={(e) => {
                       const target = e.currentTarget;
-                      if (target.src.indexOf('mohit-profile.jpg') === -1) {
+                      if (target.src.indexOf('mohit-profile.jpg') === -1 && target.src.indexOf('mohit-avatar-fallback.svg') === -1) {
                         target.src = getImageSrc('/images/mohit-profile.jpg');
+                      } else if (target.src.indexOf('mohit-avatar-fallback.svg') === -1) {
+                        target.src = getImageSrc('/images/mohit-avatar-fallback.svg');
                       }
                     }}
                   />
@@ -3636,6 +3656,8 @@ function AwsJourneyPage({ navigateTo }) {
                       <img
                         src={getImageSrc(cred.image)}
                         alt={cred.title}
+                        loading="lazy"
+                        decoding="async"
                         className="w-full h-full object-cover group-hover/img:scale-105 transition-transform duration-300"
                       />
                       <div className="absolute inset-0 bg-black/50 opacity-0 group-hover/img:opacity-100 transition-opacity flex items-center justify-center gap-2 text-white text-xs font-mono font-bold">
@@ -3782,6 +3804,7 @@ function AwsJourneyPage({ navigateTo }) {
                 <img
                   src={getImageSrc(selectedCertModal.image)}
                   alt={selectedCertModal.title}
+                  decoding="async"
                   className="w-full h-auto object-contain max-h-[60vh] mx-auto"
                 />
               </div>
@@ -3795,7 +3818,7 @@ function AwsJourneyPage({ navigateTo }) {
               <div className="flex items-center gap-3">
                 {selectedCertModal.image && (
                   <a
-                    href={getImageSrc(selectedCertModal.image)}
+                    href={getDownloadImageSrc(selectedCertModal.image, selectedCertModal.downloadName)}
                     download={selectedCertModal.downloadName || 'certificate.jpg'}
                     target="_blank"
                     className="cta-aws px-5 py-2.5 rounded-xl text-xs font-bold inline-flex items-center gap-1.5 shadow-md shadow-[#FF9900]/20"
@@ -4788,6 +4811,7 @@ function AchievementsPage({ navigateTo }) {
               <img
                 src={getImageSrc(selectedCertificate.certificateImage || selectedCertificate.image)}
                 alt={selectedCertificate.title}
+                decoding="async"
                 className="w-full h-auto max-h-[60vh] object-contain rounded-xl"
               />
             </div>
@@ -5032,6 +5056,8 @@ function GalleryPage({ navigateTo }) {
                   <img
                     src={getImageSrc(item.image)}
                     alt={item.imageAlt || item.title}
+                    loading="lazy"
+                    decoding="async"
                     onClick={() => openLightbox(item, 0)}
                     className="w-full h-auto object-contain rounded-2xl transition-all duration-500 cursor-pointer block"
                   />
@@ -5084,7 +5110,7 @@ function GalleryPage({ navigateTo }) {
                           className="group/thumb relative rounded-xl overflow-hidden border border-white/15 bg-slate-900 aspect-square hover:border-cyan-400/80 transition-all hover:scale-105 cursor-pointer"
                           title={gImg.title}
                         >
-                          <img src={getImageSrc(gImg.url)} alt={gImg.title} className="w-full h-full object-cover transition-transform duration-300 group-hover/thumb:scale-110 pointer-events-none" />
+                          <img src={getImageSrc(gImg.url)} alt={gImg.title} loading="lazy" decoding="async" className="w-full h-full object-cover transition-transform duration-300 group-hover/thumb:scale-110 pointer-events-none" />
                           <div className="absolute inset-0 bg-black/25 group-hover/thumb:bg-transparent transition-colors" />
                           <span className="absolute bottom-0.5 right-1 text-[8px] font-mono font-bold text-white/90 bg-black/70 px-1 rounded">
                             #{idx + 1}
@@ -5288,7 +5314,7 @@ function GalleryPage({ navigateTo }) {
                     <span>↗</span>
                   </button>
                   <a
-                    href={getImageSrc(item.image)}
+                    href={getDownloadImageSrc(item.image, item.downloadName)}
                     download={item.downloadName || `${item.id}.jpg`}
                     className="cta-secondary px-5 py-2.5 rounded-xl text-xs font-semibold flex items-center gap-2 hover:scale-105 active:scale-95 transition-all"
                   >
@@ -5446,7 +5472,7 @@ function GalleryPage({ navigateTo }) {
               )}
               {/* Download */}
               <a
-                href={getImageSrc(currentUrl)}
+                href={getDownloadImageSrc(currentUrl, selectedImage.downloadName)}
                 download={selectedImage.downloadName || `${selectedImage.id}.jpg`}
                 className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-violet-600/20 hover:bg-violet-600/40 text-violet-300 hover:text-white border border-violet-500/40 flex items-center justify-center text-xs font-bold transition-all cursor-pointer"
                 title="Download High-Resolution Image"
@@ -5492,6 +5518,7 @@ function GalleryPage({ navigateTo }) {
               <img
                 src={currentUrl}
                 alt={currentTitle}
+                decoding="async"
                 style={{
                   transform: `scale(${zoomLevel})`,
                   transition: 'transform 0.2s ease-out',
@@ -5540,7 +5567,7 @@ function GalleryPage({ navigateTo }) {
                     }`}
                     title={gImg.title}
                   >
-                    <img src={getImageSrc(gImg.url)} alt={gImg.title} className="w-full h-full object-cover" />
+                    <img src={getImageSrc(gImg.url)} alt={gImg.title} loading="lazy" decoding="async" className="w-full h-full object-cover" />
                     <span className="absolute bottom-0 right-0.5 text-[8px] bg-black/80 px-1 rounded text-white font-bold">
                       #{idx + 1}
                     </span>
