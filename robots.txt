@@ -10,5 +10,6 @@ Disallow: /city-life/
 Allow: /sitemap.xml
 Allow: /favicon.png
 Allow: /images/
+Allow: /google61adc150ccc2e687.html
 
 Sitemap: https://mohitmundkeco.vercel.app/sitemap.xml

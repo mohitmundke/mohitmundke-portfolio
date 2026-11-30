@@ -1,4 +1,15 @@
 User-agent: *
 Allow: /
 
+# Block internal/admin paths from indexing
+Disallow: /portal/
+Disallow: /_vercel/
+Disallow: /city-life/
+
+# Explicitly allow key crawlable assets
+Allow: /sitemap.xml
+Allow: /favicon.png
+Allow: /images/
+Allow: /google61adc150ccc2e687.html
+
 Sitemap: https://mohitmundkeco.vercel.app/sitemap.xml
