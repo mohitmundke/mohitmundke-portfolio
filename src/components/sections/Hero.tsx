@@ -104,9 +104,13 @@ function ProfilePhoto() {
         <div className="aspect-[4/5] relative overflow-hidden">
           <img
             src="/images/mohit-profile.png"
-            alt="Mohit Mundke — AI & Data Science Student and Google Student Ambassador"
+            alt="Mohit Mundke — AI & Data Science student and Google Student Ambassador from Pune"
             className="w-full h-full object-cover object-top"
             loading="eager"
+            decoding="sync"
+            fetchPriority="high"
+            width={420}
+            height={525}
             onError={(e) => {
               const target = e.currentTarget;
               if (target.src.indexOf('mohit-profile.jpg') === -1 && target.src.indexOf('mohit-avatar-fallback.svg') === -1) {

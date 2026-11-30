@@ -7,7 +7,9 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "serve": "node server.js"
+    "serve": "node server.js",
+    "convert-webp": "node convert-to-webp.mjs",
+    "build:full": "npm run convert-webp && vite build"
   },
   "dependencies": {
     "@vercel/analytics": "^1.5.0",

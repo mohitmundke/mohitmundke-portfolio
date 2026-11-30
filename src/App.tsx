@@ -4,6 +4,8 @@ import Navbar from './components/layout/Navbar';
 import Footer from './components/layout/Footer';
 import Hero from './components/sections/Hero';
 import AskMohitAssistant from './components/floating/AskMohitAssistant';
+import AuthorBio from './components/seo/AuthorBio';
+import Breadcrumbs from './components/seo/Breadcrumbs';
 
 // Lazy load below-the-fold sections for performance
 const About = lazy(() => import('./components/sections/About'));
@@ -81,6 +83,9 @@ export default function App() {
         {/* Navigation */}
         <Navbar />
 
+        {/* SEO: scroll-based breadcrumbs */}
+        <Breadcrumbs />
+
         {/* Main Content */}
         <main id="main-content" role="main">
           {/* Above-fold: loaded immediately */}
@@ -142,6 +147,9 @@ export default function App() {
             <Contact />
           </Suspense>
         </main>
+
+        {/* SEO: Author bio with structured data */}
+        <AuthorBio />
 
         {/* Footer */}
         <Footer />

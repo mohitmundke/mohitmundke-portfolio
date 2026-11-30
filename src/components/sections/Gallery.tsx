@@ -44,9 +44,10 @@ function GalleryCard({ item, onClick }: { item: GalleryItem; onClick: () => void
       {hasImage ? (
         <img
           src={item.imageUrl}
-          alt={item.title}
+          alt={item.description ? `${item.title} — ${item.description}` : item.title}
           className="w-full h-full object-cover"
           loading="lazy"
+          decoding="async"
         />
       ) : (
         <div

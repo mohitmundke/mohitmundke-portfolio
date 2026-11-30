@@ -14,8 +14,10 @@ function ProjectScreenshot({ src, title }: { src?: string; title: string }) {
     return (
       <img
         src={src}
-        alt={`${title} screenshot`}
+        alt={`${title} — project screenshot by Mohit Mundke`}
         className="w-full h-full object-cover object-top"
+        loading="lazy"
+        decoding="async"
         onError={() => setImgError(true)}
       />
     );
