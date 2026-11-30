@@ -2384,6 +2384,8 @@ function HomePage({ navigateTo }) {
                 <div className="photo-inner">
                   <img
                     src={getImageSrc('/images/mohit-profile.webp')}
+                    srcSet="/images/mohit-profile-360.jpg 360w, /images/mohit-profile.webp 576w"
+                    sizes="320px"
                     alt="Mohit Mundke — AI & Data Science Student & Google Student Ambassador"
                     className="hero-portrait-img"
                     width="320"
@@ -2392,6 +2394,7 @@ function HomePage({ navigateTo }) {
                     decoding="sync"
                     onError={(e) => {
                       const target = e.currentTarget;
+                      target.removeAttribute('srcset');
                       if (target.src.indexOf('mohit-profile.jpg') === -1 && target.src.indexOf('mohit-avatar-fallback.svg') === -1) {
                         target.src = getImageSrc('/images/mohit-profile.jpg');
                       } else if (target.src.indexOf('mohit-avatar-fallback.svg') === -1) {

@@ -439,7 +439,7 @@
     align-items: center;
     gap: 8px;
     background: #25D366;
-    color: #ffffff;
+    color: #052e16;
     padding: 8px 16px;
     border-radius: 9999px;
     font-size: 12px;
@@ -452,6 +452,7 @@
     transform: translateY(-2px) scale(1.05);
     box-shadow: 0 10px 30px rgba(37, 211, 102, 0.6);
     background: #20ba59;
+    color: #052e16;
   }
 
   /* Scroll reveal animations */

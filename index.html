@@ -138,8 +138,15 @@
   <!-- Theme color for mobile browsers -->
   <meta name="theme-color" content="#0b1220" />
 
-  <!-- Preload LCP hero image (WebP for fast above-the-fold paint) -->
-  <link rel="preload" as="image" type="image/webp" href="/images/mohit-profile.webp" fetchpriority="high" />
+  <!-- Preload LCP hero image (responsive srcSet for fast above-the-fold paint) -->
+  <link
+    rel="preload"
+    as="image"
+    href="/images/mohit-profile.webp"
+    imagesrcset="/images/mohit-profile-360.jpg 360w, /images/mohit-profile.webp 576w"
+    imagesizes="320px"
+    fetchpriority="high"
+  />
 
   <!-- Google Fonts: preconnect + non-render-blocking load with display=swap -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
