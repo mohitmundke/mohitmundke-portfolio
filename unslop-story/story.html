@@ -1,0 +1,1105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohit Mundke Portfolio — unslop Story</title>
+  <meta name="unslop-steps" content="Spacing, Color and icons, Type and copy, Details" />
+  <meta name="unslop-frame" content="120 0 1200" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+  />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background-color: #0b1220;
+      color: #e2e8f0;
+      font-family: 'Manrope', 'Inter', system-ui, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ─── Swap & In/Out Baseline Visibility (Step 0 matches live original cleanly) ─── */
+    .swap { display: inline-grid; justify-items: start; align-items: start; vertical-align: top; }
+    .nav-cta-btn .swap,
+    .hero-btn-primary .swap,
+    .hero-btn-secondary .swap { justify-items: center; align-items: center; }
+    .swap > .from, .swap > .to { grid-area: 1 / 1; }
+    .swap > .to { opacity: 0; pointer-events: none; }
+    [data-in] { opacity: 0; transform: translateY(8px); }
+    html.s3 .swap[data-at="3"] > .from { opacity: 0; pointer-events: none; }
+    html.s3 .swap[data-at="3"] > .to { opacity: 1; }
+    html.s2 [data-out="2"],
+    html.s3 [data-out="3"] {
+      opacity: 0;
+      max-height: 0;
+      max-width: 0;
+      margin-top: 0;
+      margin-bottom: 0;
+      padding: 0;
+      border-width: 0;
+      overflow: hidden;
+    }
+    html.s4 [data-in="4"] { opacity: 1; transform: none; }
+
+    /* ─── Background Layers (fade opacity cleanly without snapping gradients) ─── */
+    .bg-atmosphere {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      opacity: 1;
+      background:
+        radial-gradient(640px 640px at 42% 28%, rgba(34, 211, 238, 0.14), transparent 70%),
+        radial-gradient(560px 560px at 78% 72%, rgba(99, 102, 241, 0.12), transparent 72%);
+    }
+    .bg-grid {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 1;
+      opacity: 0.18;
+      background-image:
+        linear-gradient(rgba(34, 211, 238, 0.08) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(99, 102, 241, 0.08) 1px, transparent 1px);
+      background-size: 38px 38px;
+      mask-image: radial-gradient(circle at center, #000 35%, transparent 96%);
+      -webkit-mask-image: radial-gradient(circle at center, #000 35%, transparent 96%);
+    }
+
+    /* ─── Story Root Canvas (explicit min-height >= 900px) ─── */
+    .story-shell {
+      position: relative;
+      z-index: 2;
+      min-height: 940px;
+      width: 1440px;
+      margin: 0 auto;
+      padding: 16px 24px 56px 24px;
+      background-color: transparent;
+    }
+
+    /* ─── Navbar (Step 0: floating frosted pill island) ─── */
+    .site-header {
+      max-width: 1180px;
+      margin: 0 auto 24px auto;
+    }
+    .nav-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 16px;
+      border-radius: 16px;
+      background-color: rgba(10, 15, 28, 0.85);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      box-shadow: 0 16px 36px -10px rgba(0, 0, 0, 0.65);
+    }
+    .brand-wrap {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .logo-tile {
+      position: relative;
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      background-color: #070b18;
+      box-shadow: 0 10px 25px rgba(139, 92, 246, 0.22);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 3px;
+    }
+    .logo-tile-grad {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, #0c1022, #050814);
+      z-index: 0;
+    }
+    .logo-tile img {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+    .logo-dot {
+      position: absolute;
+      right: -1px;
+      bottom: -1px;
+      width: 10px;
+      height: 10px;
+      border-radius: 5px;
+      background-color: #34d399;
+      border: 2px solid #050814;
+      box-shadow: 0 0 8px rgba(52, 211, 153, 0.8);
+      z-index: 2;
+    }
+    .brand-text-col {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .brand-name {
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 800;
+      font-size: 15px;
+      line-height: 1.2;
+      color: #ffffff;
+      letter-spacing: -0.02em;
+    }
+    .brand-sub {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10.5px;
+      color: #94a3b8;
+      font-weight: 500;
+      white-space: nowrap;
+    }
+    .brand-sub .cyan { color: #67e8f9; }
+    .brand-sub .amber { color: #fbbf24; }
+
+    .nav-track {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      padding: 4px;
+      border-radius: 25px;
+      background-color: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+    }
+    .nav-item {
+      position: relative;
+      padding: 6px 10px;
+      border-radius: 18px;
+      font-size: 12px;
+      font-weight: 500;
+      color: #94a3b8;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
+    }
+    .nav-item.is-active {
+      color: #ffffff;
+      font-weight: 600;
+      background-color: rgba(124, 58, 237, 0.32);
+      border: 1px solid rgba(168, 85, 247, 0.35);
+      box-shadow: 0 4px 16px rgba(99, 102, 241, 0.25);
+    }
+    .nav-item.is-aws { color: #fbbf24; }
+    .nav-glow-bar {
+      position: absolute;
+      bottom: 2px;
+      left: 8px;
+      right: 8px;
+      height: 2px;
+      border-radius: 2px;
+      background: linear-gradient(90deg, #a855f7 0%, #06b6d4 100%);
+      box-shadow: 0 0 10px rgba(168, 85, 247, 0.9);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .nav-mode-btn {
+      width: 36px;
+      height: 36px;
+      border-radius: 12px;
+      background-color: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      color: #cbd5e1;
+    }
+    .nav-cta-btn {
+      position: relative;
+      overflow: hidden;
+      height: 36px;
+      padding: 0 16px;
+      border-radius: 12px;
+      font-size: 12px;
+      font-weight: 700;
+      color: #ffffff;
+      background-color: #6366f1;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      box-shadow: 0 4px 18px rgba(124, 58, 237, 0.35);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .btn-grad-layer {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      background: linear-gradient(135deg, #6366f1 0%, #a855f7 100%);
+      opacity: 1;
+    }
+    .nav-cta-btn > span,
+    .hero-btn-primary > span {
+      position: relative;
+      z-index: 1;
+    }
+
+    /* ─── Main Container ─── */
+    .main-container {
+      max-width: 1152px;
+      margin: 0 auto;
+    }
+
+    /* ─── Hero Grid (Step 0) ─── */
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 7fr 5fr;
+      gap: 32px;
+      align-items: center;
+      padding: 10px 0 34px 0;
+    }
+    .hero-copy-col {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 15px;
+    }
+
+    .status-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 16px;
+      background-color: rgba(34, 211, 238, 0.08);
+      border: 1px solid rgba(34, 211, 238, 0.25);
+      border-radius: 18px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: #22d3ee;
+      letter-spacing: 0.5px;
+      box-shadow: 0 4px 15px rgba(34, 211, 238, 0.12);
+    }
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 4px;
+      background-color: #22d3ee;
+      box-shadow: 0 0 10px #22d3ee;
+    }
+
+    .hero-eyebrow {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 19px;
+      color: #22d3ee;
+      font-weight: 400;
+      line-height: 1.3;
+      border-left: 0 solid transparent;
+      padding-left: 0;
+    }
+
+    .hero-h1 {
+      margin: 0;
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 800;
+      font-size: 62px;
+      line-height: 1.08;
+      letter-spacing: -0.025em;
+      color: #ffffff;
+    }
+    .hero-h1 .from-grad {
+      background: linear-gradient(135deg, #ffffff 0%, #7c8bff 52%, #a855f7 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .typewriter-row {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 600;
+      font-size: 21px;
+      color: #7c8bff;
+    }
+    .typewriter-cursor {
+      color: #22d3ee;
+      font-weight: 300;
+    }
+
+    .hero-desc {
+      margin: 0;
+      max-width: 560px;
+      font-size: 15.5px;
+      line-height: 1.6;
+      color: #cbd5e1;
+      font-weight: 400;
+    }
+    .hero-desc strong { color: #67e8f9; font-weight: 600; }
+
+    .hero-ctas {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+      padding-top: 6px;
+    }
+    .hero-btn-primary {
+      position: relative;
+      overflow: hidden;
+      height: 44px;
+      padding: 0 24px;
+      border-radius: 22px;
+      background-color: #6366f1;
+      color: #ffffff;
+      font-size: 14px;
+      font-weight: 700;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      box-shadow: 0 10px 30px rgba(99, 102, 241, 0.32);
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .hero-btn-aws {
+      height: 44px;
+      padding: 0 22px;
+      border-radius: 12px;
+      background-color: #FF9900;
+      color: #050505;
+      font-size: 14px;
+      font-weight: 700;
+      box-shadow: 0 10px 24px rgba(245, 158, 11, 0.25);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .hero-btn-secondary {
+      height: 44px;
+      padding: 0 22px;
+      border-radius: 22px;
+      background-color: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(124, 139, 255, 0.3);
+      color: #e2e8f0;
+      font-size: 14px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .hero-socials {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding-top: 4px;
+    }
+    .social-label {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      color: #94a3b8;
+    }
+    .social-tile {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background-color: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: #e2e8f0;
+      font-size: 12px;
+    }
+
+    /* ─── Right Hero Stage (Step 0: Orbital rings + gradient arch + floating badges) ─── */
+    .hero-visual-col {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .hero-stage {
+      position: relative;
+      width: 420px;
+      height: 420px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .hero-rings-layer {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      opacity: 1;
+    }
+    .hero-ambient-glow {
+      position: absolute;
+      inset: -20px;
+      border-radius: 240px;
+      background: radial-gradient(circle, rgba(124, 58, 237, 0.35) 0%, rgba(34, 211, 238, 0.2) 45%, transparent 70%);
+      filter: blur(42px);
+    }
+    .ring {
+      position: absolute;
+      border-radius: 250px;
+      left: 50%;
+      top: 50%;
+    }
+    .ring-1 {
+      width: 376px;
+      height: 376px;
+      margin-left: -188px;
+      margin-top: -188px;
+      border: 3px solid rgba(99, 102, 241, 0.65);
+      box-shadow: 0 0 40px 10px rgba(102, 126, 234, 0.38);
+    }
+    .ring-2 {
+      width: 428px;
+      height: 428px;
+      margin-left: -214px;
+      margin-top: -214px;
+      border: 2px dashed rgba(168, 85, 247, 0.45);
+      box-shadow: 0 0 50px 14px rgba(168, 85, 247, 0.28);
+    }
+    .ring-3 {
+      width: 478px;
+      height: 478px;
+      margin-left: -239px;
+      margin-top: -239px;
+      border: 3px dotted rgba(236, 72, 153, 0.35);
+    }
+
+    .photo-frame {
+      position: relative;
+      width: 312px;
+      height: 388px;
+      border-radius: 170px 170px 38px 38px;
+      padding: 4px;
+      background-color: #11141c;
+      box-shadow: 0 15px 50px rgba(0, 0, 0, 0.7);
+      z-index: 5;
+      overflow: hidden;
+    }
+    .photo-frame-grad {
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      background: linear-gradient(135deg, #667eea, #764ba2, #f093fb, #22d3ee);
+      opacity: 1;
+      z-index: 0;
+      pointer-events: none;
+    }
+    .photo-inner {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      height: 100%;
+      border-radius: 166px 166px 34px 34px;
+      overflow: hidden;
+      background-color: #0f172a;
+    }
+    .photo-inner img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+    }
+    .photo-bottom-fade {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, #0b1220 0%, rgba(11, 18, 32, 0.65) 24%, transparent 55%);
+      pointer-events: none;
+    }
+    .photo-caption {
+      position: absolute;
+      left: 16px;
+      right: 16px;
+      bottom: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 12px;
+      color: #eef0f5;
+      z-index: 2;
+    }
+    .photo-caption .mono {
+      font-family: 'JetBrains Mono', monospace;
+      color: #a3a9b8;
+    }
+
+    .float-badge {
+      position: absolute;
+      z-index: 10;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 9px 13px;
+      background-color: rgba(26, 31, 53, 0.94);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 14px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+    }
+    .badge-tr { top: 20px; right: -8px; }
+    .badge-bl { bottom: 24px; left: -12px; }
+    .badge-br { bottom: -10px; right: 6px; border-color: rgba(255, 153, 0, 0.4); }
+    .badge-title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 800;
+      font-size: 12px;
+      color: #ffffff;
+      display: block;
+    }
+    .badge-meta {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10px;
+      color: #93c5fd;
+      font-weight: 700;
+      display: block;
+    }
+    .badge-meta.amber { color: #fbbf24; }
+
+    /* ─── Stats Dashboard Section (Step 0) ─── */
+    .stats-section {
+      padding-top: 12px;
+    }
+    .stats-head {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .stats-kicker {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      color: #a78bfa;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+    .stats-h2 {
+      margin: 0;
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 800;
+      font-size: 32px;
+      line-height: 1.15;
+      color: #ffffff;
+    }
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 16px;
+      border: 1px solid transparent;
+      border-radius: 24px;
+      background-color: transparent;
+      padding: 0;
+    }
+    .stat-card {
+      position: relative;
+      padding: 20px 18px;
+      border-radius: 24px;
+      background-color: rgba(15, 23, 42, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 6px;
+    }
+    .stat-card.is-aws {
+      background-color: rgba(255, 153, 0, 0.06);
+      border-color: rgba(255, 153, 0, 0.4);
+    }
+    .corner-accent {
+      position: absolute;
+      width: 12px;
+      height: 12px;
+      border-color: rgba(139, 92, 246, 0.5);
+      opacity: 1;
+    }
+    .c-tl { top: 0; left: 0; border-top: 2px solid; border-left: 2px solid; border-top-left-radius: 24px; }
+    .c-tr { top: 0; right: 0; border-top: 2px solid; border-right: 2px solid; border-top-right-radius: 24px; }
+    .c-bl { bottom: 0; left: 0; border-bottom: 2px solid; border-left: 2px solid; border-bottom-left-radius: 24px; }
+    .c-br { bottom: 0; right: 0; border-bottom: 2px solid; border-right: 2px solid; border-bottom-right-radius: 24px; }
+
+    .stat-icon-box {
+      position: relative;
+      width: 44px;
+      height: 44px;
+      border-radius: 14px;
+      background-color: rgba(99, 102, 241, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      margin-bottom: 4px;
+      overflow: hidden;
+    }
+    .stat-card.is-aws .stat-icon-box {
+      background-color: rgba(255, 153, 0, 0.18);
+      border-color: rgba(255, 153, 0, 0.4);
+    }
+    .stat-emoji, .stat-line-icon {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .stat-emoji { opacity: 1; }
+    .stat-line-icon { opacity: 0; color: #838b9f; }
+
+    .stat-val {
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 800;
+      font-size: 26px;
+      line-height: 1.05;
+      color: #ffffff;
+      font-variant-numeric: tabular-nums;
+    }
+    .stat-card.is-aws .stat-val { color: #eef0f5; }
+    .stat-label {
+      margin: 0;
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 12px;
+      color: #ffffff;
+    }
+    .stat-card.is-aws .stat-label { color: #fbbf24; }
+    .stat-desc {
+      margin: 0;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      color: #94a3b8;
+    }
+
+    /* ═══════════════════════════════════════════════════════════════════
+       STEP 1 (.s1): SPACING — Lock grid to 4px rhythm, align left edge
+       ═══════════════════════════════════════════════════════════════════ */
+    .s1 .story-shell { padding: 0 24px 64px 24px; }
+    .s1 .site-header { max-width: 1152px; margin-bottom: 48px; }
+    .s1 .nav-bar { padding: 12px 20px; gap: 16px; }
+    .s1 .hero-grid { gap: 48px; padding: 16px 0 48px 0; }
+    .s1 .hero-copy-col { gap: 20px; }
+    .s1 .hero-ctas { gap: 12px; padding-top: 8px; }
+    .s1 .stats-section { padding-top: 0; }
+    .s1 .stats-head { align-items: flex-start; text-align: left; margin-bottom: 16px; }
+    .s1 .stats-grid { gap: 0; }
+    .s1 .stat-card { align-items: flex-start; text-align: left; padding: 20px; gap: 12px; }
+
+    /* ═══════════════════════════════════════════════════════════════════
+       STEP 2 (.s2): COLOR & ICONS — Ink palette, fade glows & emojis out
+       ═══════════════════════════════════════════════════════════════════ */
+    .s2 body, html.s2 { background-color: #0b0d14; color: #eef0f5; }
+    .s2 .bg-atmosphere,
+    .s2 .bg-grid,
+    .s2 .hero-rings-layer,
+    .s2 .photo-frame-grad,
+    .s2 .btn-grad-layer,
+    .s2 .nav-glow-bar,
+    .s2 .logo-tile-grad { opacity: 0; }
+
+    .s2 .nav-bar {
+      background-color: #07080d;
+      border-color: rgba(238, 240, 245, 0.08);
+      border-top-color: transparent;
+      border-left-color: transparent;
+      border-right-color: transparent;
+      box-shadow: none;
+    }
+    .s2 .logo-tile {
+      background-color: #11141c;
+      border-color: rgba(238, 240, 245, 0.12);
+      box-shadow: none;
+    }
+    .s2 .nav-track {
+      background-color: transparent;
+      border-color: transparent;
+    }
+    .s2 .nav-item { color: #a3a9b8; }
+    .s2 .nav-item.is-active {
+      background-color: #1a1e28;
+      border-color: rgba(238, 240, 245, 0.1);
+      color: #eef0f5;
+      box-shadow: none;
+    }
+    .s2 .nav-cta-btn,
+    .s2 .hero-btn-primary {
+      background-color: #eef0f5;
+      color: #0b0d14;
+      border-color: rgba(238, 240, 245, 0.2);
+      box-shadow: none;
+    }
+    .s2 .hero-btn-secondary {
+      background-color: #1a1e28;
+      border-color: rgba(238, 240, 245, 0.12);
+      color: #eef0f5;
+    }
+    .s2 .hero-eyebrow {
+      color: #60a5fa;
+      border-left: 2px solid #3b82f6;
+      padding-left: 12px;
+    }
+    .s2 .hero-desc { color: #a3a9b8; }
+    .s2 .hero-desc strong { color: #eef0f5; }
+    .s2 .photo-frame {
+      background-color: #11141c;
+      box-shadow: none;
+      border: 1px solid rgba(238, 240, 245, 0.08);
+      padding: 0;
+    }
+    .s2 .photo-inner { background-color: #11141c; }
+    .s2 .photo-bottom-fade {
+      background:
+        linear-gradient(to top, #11141c 0%, rgba(17, 20, 28, 0.78) 24%, transparent 56%),
+        linear-gradient(to right, rgba(17, 20, 28, 0.55) 0%, transparent 18%, transparent 82%, rgba(17, 20, 28, 0.55) 100%),
+        linear-gradient(to bottom, rgba(17, 20, 28, 0.45) 0%, transparent 16%);
+    }
+    .s2 .stats-grid {
+      background-color: #11141c;
+      border-color: rgba(238, 240, 245, 0.08);
+    }
+    .s2 .stat-card {
+      background-color: transparent;
+      border-color: transparent;
+      border-right: 1px solid rgba(238, 240, 245, 0.08);
+    }
+    .s2 .stat-card:last-child { border-right-color: transparent; }
+    .s2 .stat-card.is-aws { background-color: transparent; }
+    .s2 .corner-accent { opacity: 0; }
+    .s2 .stat-icon-box {
+      background-color: #1a1e28;
+      border-color: rgba(238, 240, 245, 0.08);
+    }
+    .s2 .stat-emoji { opacity: 0; }
+    .s2 .stat-line-icon { opacity: 1; }
+    .s2 .stat-val { color: #eef0f5; }
+    .s2 .stat-card.is-aws .stat-val,
+    .s2 .stat-card.is-aws .stat-label { color: #fbbf24; }
+    .s2 .stat-desc { color: #838b9f; }
+
+    /* ═══════════════════════════════════════════════════════════════════
+       STEP 3 (.s3): COPY & TYPE — Plain language, 500 weights, sentence case
+       ═══════════════════════════════════════════════════════════════════ */
+    .s3 .brand-name { font-weight: 500; font-size: 16px; color: #eef0f5; letter-spacing: 0; }
+    .s3 .hero-eyebrow { font-size: 13px; letter-spacing: 0.01em; }
+    .s3 .hero-h1 {
+      font-weight: 500;
+      font-size: 48px;
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      color: #eef0f5;
+    }
+    .s3 .hero-desc { font-size: 17px; line-height: 1.6; }
+    .s3 .hero-btn-primary,
+    .s3 .hero-btn-secondary,
+    .s3 .nav-cta-btn { font-weight: 500; }
+    .s3 .stats-h2 {
+      font-weight: 500;
+      font-size: 28px;
+      letter-spacing: -0.02em;
+      color: #eef0f5;
+    }
+    .s3 .stat-val {
+      font-weight: 500;
+      font-size: 28px;
+      letter-spacing: -0.02em;
+    }
+    .s3 .stat-label {
+      font-weight: 400;
+      font-size: 12px;
+      color: #838b9f;
+    }
+
+    /* ═══════════════════════════════════════════════════════════════════
+       STEP 4 (.s4): DETAILS — Nested radii (16/12/8), tabular polish, caption reveal
+       ═══════════════════════════════════════════════════════════════════ */
+    .s4 .nav-bar { border-radius: 0; height: 64px; padding: 0 24px; }
+    .s4 .logo-tile { width: 32px; height: 32px; border-radius: 8px; }
+    .s4 .nav-item { border-radius: 8px; padding: 6px 12px; font-size: 13px; }
+    .s4 .nav-cta-btn { border-radius: 8px; height: 36px; padding: 0 16px; font-size: 13px; }
+    .s4 .hero-btn-primary,
+    .s4 .hero-btn-secondary { height: 44px; padding: 0 20px; border-radius: 8px; }
+    .s4 .hero-stage { width: 340px; height: 380px; }
+    .s4 .photo-frame { border-radius: 16px; width: 340px; height: 380px; }
+    .s4 .photo-inner { border-radius: 16px; }
+    .s4 .stats-grid { border-radius: 16px; }
+    .s4 .stat-card { border-radius: 0; }
+    .s4 .stat-icon-box { width: 28px; height: 28px; border-radius: 6px; margin-bottom: 0; }
+  </style>
+</head>
+<body>
+  <div class="bg-atmosphere" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <div class="story-shell">
+    <!-- Top Header / Navigation -->
+    <header class="site-header" data-gap="hero">
+      <div class="nav-bar">
+        <div class="brand-wrap">
+          <div class="logo-tile">
+            <div class="logo-tile-grad"></div>
+            <img src="/images/mohit-mundke-logo-cropped-112.png" alt="Mohit Mundke monogram" />
+            <span class="logo-dot" data-out="2"></span>
+          </div>
+          <div class="brand-text-col">
+            <span class="brand-name">Mohit Mundke</span>
+            <span class="brand-sub" data-out="2">
+              <span class="cyan">Google Ambassador</span> · <span class="amber">AWS Leader</span>
+            </span>
+          </div>
+        </div>
+
+        <nav class="nav-track" aria-label="Primary navigation">
+          <span class="nav-item is-active">Home <span class="nav-glow-bar"></span></span>
+          <span class="nav-item">About</span>
+          <span class="nav-item">Skills</span>
+          <span class="nav-item">Experience</span>
+          <span class="nav-item is-aws">AWS Journey</span>
+          <span class="nav-item">Projects</span>
+          <span class="nav-item">Education</span>
+          <span class="nav-item">Gallery</span>
+        </nav>
+
+        <div class="nav-actions">
+          <button type="button" class="nav-mode-btn" data-out="2">💻</button>
+          <button type="button" class="nav-cta-btn">
+            <span class="btn-grad-layer"></span>
+            <span class="swap" data-at="3">
+              <span class="from">Let&#x27;s Connect ✨</span>
+              <span class="to">Contact</span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="main-container">
+      <!-- Split Hero -->
+      <section class="hero-grid">
+        <div class="hero-copy-col">
+          <!-- Slop #1: Pill above headline -->
+          <div class="status-badge" data-slop="Pill above headline" data-out="2">
+            <span class="status-dot"></span>
+            <span>Available for opportunities</span>
+          </div>
+
+          <!-- Gap Stack Block 2 -->
+          <div class="hero-eyebrow" data-gap="hero">
+            <span class="swap" data-at="3">
+              <span class="from">Hello, I&#x27;m</span>
+              <span class="to">Mohit Mundke · DYPCOEI Pune</span>
+            </span>
+          </div>
+
+          <!-- Gap Stack Block 3 · Slop #2: Gradient text + 800 weight -->
+          <h1 class="hero-h1" data-gap="hero" data-slop="Gradient text + 800 weight">
+            <span class="swap" data-at="3">
+              <span class="from">MOHIT <br /><span class="from-grad">MUNDKE</span></span>
+              <span class="to">Building web software, soil telemetry, and cloud labs</span>
+            </span>
+          </h1>
+
+          <!-- Typewriter role (collapses at Step 3) -->
+          <div class="typewriter-row" data-out="3">
+            <span>AI &amp; Data Science Student</span>
+            <span class="typewriter-cursor">|</span>
+          </div>
+
+          <!-- Gap Stack Block 4 -->
+          <p class="hero-desc" data-gap="hero">
+            <span class="swap" data-at="3">
+              <span class="from">Passionate about building efficient digital systems, exploring cloud computing, and turning ambitious ideas into real-world solutions. Student at <strong>DYPCOEI Pune</strong>.</span>
+              <span class="to">B.Tech Artificial Intelligence &amp; Data Science undergraduate. Google Student Ambassador (GID 5314) and AWS SBG Leader for AY 2026–27.</span>
+            </span>
+          </p>
+
+          <!-- Gap Stack Block 5 -->
+          <div class="hero-ctas" data-gap="hero">
+            <button type="button" class="hero-btn-primary" data-radius>
+              <span class="btn-grad-layer"></span>
+              <span class="swap" data-at="3">
+                <span class="from">Explore My Work ✦</span>
+                <span class="to">View projects</span>
+              </span>
+            </button>
+            <button type="button" class="hero-btn-aws" data-out="3">
+              <span>AWS Journey</span>
+            </button>
+            <button type="button" class="hero-btn-secondary">
+              <span class="swap" data-at="3">
+                <span class="from">Let&#x27;s Connect →</span>
+                <span class="to">Get in touch</span>
+              </span>
+            </button>
+          </div>
+
+          <div class="hero-socials" data-out="3">
+            <span class="social-label">Connect with me</span>
+            <span class="social-tile">in</span>
+            <span class="social-tile">GH</span>
+            <span class="social-tile">IG</span>
+            <span class="social-tile">WA</span>
+          </div>
+        </div>
+
+        <!-- Portrait Visual Column -->
+        <div class="hero-visual-col">
+          <div class="hero-stage">
+            <!-- Slop #3: Orbital rings -->
+            <div class="hero-rings-layer" data-slop="Orbital rings &amp; glow" data-out="2">
+              <div class="hero-ambient-glow"></div>
+              <div class="ring ring-3"></div>
+              <div class="ring ring-2"></div>
+              <div class="ring ring-1"></div>
+            </div>
+
+            <div class="photo-frame" data-radius>
+              <div class="photo-frame-grad"></div>
+              <div class="photo-inner">
+                <img
+                  src="/images/mohit-profile.webp"
+                  alt="Mohit Mundke — AI and Data Science Engineering Student at DYPCOEI Pune"
+                  width="312"
+                  height="388"
+                />
+                <div class="photo-bottom-fade"></div>
+                <div class="photo-caption" data-in="4">
+                  <span>B.Tech AI &amp; DS</span>
+                  <span class="mono">GID 5314 · Pune</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="float-badge badge-tr" data-out="2">
+              <span>🏆</span>
+              <div>
+                <span class="badge-title">Google Ambassador</span>
+                <span class="badge-meta">GID: 5314 · Silver</span>
+              </div>
+            </div>
+            <div class="float-badge badge-bl" data-out="2">
+              <span>🚀</span>
+              <div>
+                <span class="badge-title">AI &amp; Data Science</span>
+                <span class="badge-meta">DYPCOEI Pune</span>
+              </div>
+            </div>
+            <div class="float-badge badge-br" data-out="2">
+              <span>☁️</span>
+              <div>
+                <span class="badge-title">AWS SBG Leader</span>
+                <span class="badge-meta amber">DYPCOEI · AY 26-27</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Milestones Dashboard Section (Gap Stack Block 6) -->
+      <section class="stats-section" data-gap="hero">
+        <div class="stats-head">
+          <span class="stats-kicker" data-out="3">— ACHIEVEMENTS &amp; MILESTONES —</span>
+          <h2 class="stats-h2">
+            <span class="swap" data-at="3">
+              <span class="from">My Journey in Numbers</span>
+              <span class="to">Milestones</span>
+            </span>
+          </h2>
+        </div>
+
+        <div class="stats-grid" data-slop="Corner bracket cards">
+          <div class="stat-card" data-radius>
+            <div class="corner-accent c-tl"></div>
+            <div class="corner-accent c-tr"></div>
+            <div class="corner-accent c-bl"></div>
+            <div class="corner-accent c-br"></div>
+            <div class="stat-icon-box" data-slop="Emoji icon filler">
+              <span class="stat-emoji">🚀</span>
+              <span class="stat-line-icon">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2Z"/></svg>
+              </span>
+            </div>
+            <span class="stat-val">3</span>
+            <h3 class="stat-label">Shipped projects</h3>
+            <p class="stat-desc">Built &amp; deployed</p>
+          </div>
+
+          <div class="stat-card">
+            <div class="corner-accent c-tl"></div>
+            <div class="corner-accent c-tr"></div>
+            <div class="corner-accent c-bl"></div>
+            <div class="corner-accent c-br"></div>
+            <div class="stat-icon-box">
+              <span class="stat-emoji">🏆</span>
+              <span class="stat-line-icon">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+              </span>
+            </div>
+            <span class="stat-val">2+</span>
+            <h3 class="stat-label">Hackathons</h3>
+            <p class="stat-desc">Competed &amp; presented</p>
+          </div>
+
+          <div class="stat-card">
+            <div class="corner-accent c-tl"></div>
+            <div class="corner-accent c-tr"></div>
+            <div class="corner-accent c-bl"></div>
+            <div class="corner-accent c-br"></div>
+            <div class="stat-icon-box">
+              <span class="stat-emoji">🎓</span>
+              <span class="stat-line-icon">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg>
+              </span>
+            </div>
+            <span class="stat-val">GID 5314</span>
+            <h3 class="stat-label">Google Ambassador</h3>
+            <p class="stat-desc">Silver Navigator badge</p>
+          </div>
+
+          <div class="stat-card is-aws">
+            <div class="corner-accent c-tl"></div>
+            <div class="corner-accent c-tr"></div>
+            <div class="corner-accent c-bl"></div>
+            <div class="corner-accent c-br"></div>
+            <div class="stat-icon-box">
+              <span class="stat-emoji">☁️</span>
+              <span class="stat-line-icon" style="color: #fbbf24;">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
+              </span>
+            </div>
+            <span class="stat-val">AY 26–27</span>
+            <h3 class="stat-label">AWS SBG Leader</h3>
+            <p class="stat-desc">DYPCOEI Pune chapter</p>
+          </div>
+
+          <div class="stat-card">
+            <div class="corner-accent c-tl"></div>
+            <div class="corner-accent c-tr"></div>
+            <div class="corner-accent c-bl"></div>
+            <div class="corner-accent c-br"></div>
+            <div class="stat-icon-box">
+              <span class="stat-emoji">&lt;/&gt;</span>
+              <span class="stat-line-icon">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </span>
+            </div>
+            <span class="stat-val">10+</span>
+            <h3 class="stat-label">Technologies</h3>
+            <p class="stat-desc">Core languages &amp; tools</p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

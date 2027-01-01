@@ -103,46 +103,189 @@ const navItems = [
   { id: '/contact', label: 'Contact' },
 ];
 
+/* ─── UNIFIED 16PX LINE ICON SET (STROKE 1.5) ─── */
+function UiIcon({ name, className = "w-4 h-4 shrink-0" }) {
+  const props = {
+    viewBox: "0 0 24 24",
+    fill: "none",
+    stroke: "currentColor",
+    strokeWidth: 1.5,
+    strokeLinecap: "round",
+    strokeLinejoin: "round",
+    className,
+    "aria-hidden": "true"
+  };
+
+  switch (name) {
+    case 'folder':
+      return (
+        <svg {...props}>
+          <path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2Z" />
+        </svg>
+      );
+    case 'award':
+      return (
+        <svg {...props}>
+          <circle cx="12" cy="8" r="6" />
+          <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+        </svg>
+      );
+    case 'graduation':
+      return (
+        <svg {...props}>
+          <path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" />
+          <path d="M22 10v6" />
+          <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" />
+        </svg>
+      );
+    case 'code':
+      return (
+        <svg {...props}>
+          <polyline points="16 18 22 12 16 6" />
+          <polyline points="8 6 2 12 8 18" />
+        </svg>
+      );
+    case 'arrow-right':
+      return (
+        <svg {...props}>
+          <path d="M5 12h14" />
+          <path d="m12 5 7 7-7 7" />
+        </svg>
+      );
+    case 'arrow-up':
+      return (
+        <svg {...props}>
+          <path d="M12 19V5" />
+          <path d="m5 12 7-7 7 7" />
+        </svg>
+      );
+    case 'arrow-up-right':
+      return (
+        <svg {...props}>
+          <path d="M7 17 17 7" />
+          <path d="M7 7h10v10" />
+        </svg>
+      );
+    case 'mail':
+      return (
+        <svg {...props}>
+          <rect width="20" height="16" x="2" y="4" rx="2" />
+          <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+        </svg>
+      );
+    case 'phone':
+      return (
+        <svg {...props}>
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+        </svg>
+      );
+    case 'message':
+      return (
+        <svg {...props}>
+          <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+        </svg>
+      );
+    case 'file':
+      return (
+        <svg {...props}>
+          <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+          <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+        </svg>
+      );
+    case 'map-pin':
+      return (
+        <svg {...props}>
+          <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+          <circle cx="12" cy="10" r="3" />
+        </svg>
+      );
+    case 'briefcase':
+      return (
+        <svg {...props}>
+          <path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+          <rect width="20" height="14" x="2" y="6" rx="2" />
+        </svg>
+      );
+    case 'layers':
+      return (
+        <svg {...props}>
+          <path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z" />
+          <path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65" />
+          <path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65" />
+        </svg>
+      );
+    case 'terminal':
+      return (
+        <svg {...props}>
+          <polyline points="4 17 10 11 4 5" />
+          <line x1="12" x2="20" y1="19" y2="19" />
+        </svg>
+      );
+    case 'x':
+      return (
+        <svg {...props}>
+          <path d="M18 6 6 18" />
+          <path d="m6 6 12 12" />
+        </svg>
+      );
+    case 'menu':
+      return (
+        <svg {...props}>
+          <line x1="4" x2="20" y1="12" y2="12" />
+          <line x1="4" x2="20" y1="6" y2="6" />
+          <line x1="4" x2="20" y1="18" y2="18" />
+        </svg>
+      );
+    default:
+      return null;
+  }
+}
+
 const statsData = [
   {
-    icon: '🚀',
-    value: '2+',
-    label: 'Projects',
-    desc: 'Built & shipped',
-    color: 'purple',
+    icon: <UiIcon name="folder" />,
+    iconName: 'folder',
+    value: '3',
+    label: 'Shipped projects',
+    desc: 'Built & deployed',
+    color: 'blue',
     route: '/projects'
   },
   {
-    icon: '🏆',
+    icon: <UiIcon name="award" />,
+    iconName: 'award',
     value: '2+',
     label: 'Hackathons',
-    desc: 'Participated & competed',
-    color: 'amber',
+    desc: 'Competed & presented',
+    color: 'blue',
     route: '/gallery'
   },
   {
-    icon: '🎓',
+    icon: <UiIcon name="graduation" />,
+    iconName: 'graduation',
     value: 'GID 5314',
     label: 'Google Ambassador',
-    desc: 'Silver Badge Leader',
+    desc: 'Silver Navigator badge',
     color: 'blue',
     route: '/gallery'
   },
   {
     isAws: true,
     icon: 'aws',
+    iconName: 'aws',
     value: 'AY 26–27',
     label: 'AWS SBG Leader',
-    desc: 'DYPCOEI Pune Chapter',
+    desc: 'DYPCOEI Pune chapter',
     color: 'aws',
     route: '/aws-journey'
   },
   {
-    icon: '</>',
+    icon: <UiIcon name="code" />,
+    iconName: 'code',
     value: '10+',
     label: 'Technologies',
-    desc: 'Continuous learning',
-    color: 'cyan',
+    desc: 'Core languages & tools',
+    color: 'blue',
     route: '/skills'
   }
 ];
@@ -1989,22 +2132,22 @@ I look forward to applying these skills in real-world projects and continuing my
 ];
 
 /* ─── BRAND LOGO COMPONENT ─── */
-function Monogram({ size = 38, className = "" }) {
+function Monogram({ size = 32, className = "" }) {
   const [failed, setFailed] = useState(false);
 
   return (
     <div
-      className={`nav-logo-box relative inline-flex items-center justify-center rounded-xl overflow-hidden border border-white/20 bg-gradient-to-br from-[#0c1022] via-[#050814] to-black shadow-lg shadow-violet-500/20 flex-shrink-0 transition-all duration-300 ease-out ${className}`}
+      className={`inline-flex items-center justify-center rounded-lg overflow-hidden border border-[#eef0f5]/12 bg-[#11141c] flex-shrink-0 ${className}`}
       style={{ width: size, height: size, minWidth: size, minHeight: size }}
     >
       {!failed ? (
         <img
           src={getImageSrc('/images/mohit-mundke-logo-cropped-112.png')}
-          alt="Mohit Mundke Logo"
+          alt="Mohit Mundke monogram"
           width={size}
           height={size}
           decoding="async"
-          className="w-full h-full object-contain p-0.5 filter drop-shadow-[0_2px_4px_rgba(0,0,0,0.9)] transition-transform duration-300 ease-out"
+          className="w-full h-full object-contain p-1"
           onError={(e) => {
             if (e.currentTarget.src.indexOf('mohit-mundke-logo-cropped.webp') === -1 && e.currentTarget.src.indexOf('mohit-mundke-logo.webp') === -1) {
               e.currentTarget.src = getImageSrc('/images/mohit-mundke-logo-cropped.webp');
@@ -2016,11 +2159,10 @@ function Monogram({ size = 38, className = "" }) {
           }}
         />
       ) : (
-        <span className="font-heading font-black text-white tracking-tighter" style={{ fontSize: `${Math.round(size * 0.38)}px` }}>
+        <span className="font-heading font-semibold text-[#eef0f5]" style={{ fontSize: `${Math.round(size * 0.4)}px` }}>
           MM
         </span>
       )}
-      <span className="absolute -bottom-0.5 -right-0.5 w-2.5 h-2.5 rounded-full bg-emerald-400 border-2 border-[#050814] shadow-[0_0_8px_rgba(52,211,153,0.8)]" />
     </div>
   );
 }
@@ -2210,443 +2352,377 @@ function Preloader({ onComplete }) {
    PAGE 1: HOME (LANDING PAGE)
    ═══════════════════════════════════════════════════════════════════ */
 function HomePage({ navigateTo }) {
-  const [loopNum, setLoopNum] = useState(0);
-  const [isDeleting, setIsDeleting] = useState(false);
-  const [text, setText] = useState('');
-  const [delta, setDelta] = useState(160);
+  const showcaseOrder = ['focusnext', 'soilosync', 'cinematic-portal'];
+  const showcaseProjects = showcaseOrder
+    .map((id) => projectsData.find((p) => p.id === id))
+    .filter(Boolean);
 
-  const toRotate = [
-    "AI & Data Science Student",
-    "Google Student Ambassador",
-    "AWS SBG Leader",
-    "Aspiring Software Engineer"
+  const [selectedId, setSelectedId] = useState(showcaseProjects[0]?.id || 'focusnext');
+  const activeProject = showcaseProjects.find((p) => p.id === selectedId) || showcaseProjects[0];
+
+  const directoryItems = [
+    {
+      label: 'About & background',
+      detail: 'B.Tech AI & Data Science coursework and engineering focus at DYPCOEI Pune',
+      route: '/about'
+    },
+    {
+      label: 'Skills matrix',
+      detail: 'Python, Java, C/C++, React, Tailwind CSS, Gemini AI, and SQL',
+      route: '/skills'
+    },
+    {
+      label: 'Experience & Thiranex',
+      detail: 'Full Stack internship, Google Ambassador outreach, and BRAIN membership',
+      route: '/experience'
+    },
+    {
+      label: 'Education timeline',
+      detail: 'Academic progression from Dharangaon (SSC 87%, HSC 77.5%) to Pune',
+      route: '/education'
+    },
+    {
+      label: 'Gallery & credentials',
+      detail: 'Verified NPTEL, AWS, Imarticus certificates and workshop records',
+      route: '/gallery'
+    }
   ];
-  const period = 2000;
-
-  useEffect(() => {
-    let ticker = setInterval(() => {
-      tick();
-    }, delta);
-
-    return () => { clearInterval(ticker); };
-  }, [text, delta]);
-
-  const tick = () => {
-    let i = loopNum % toRotate.length;
-    let fullText = toRotate[i];
-    let updatedText = isDeleting 
-      ? fullText.substring(0, text.length - 1) 
-      : fullText.substring(0, text.length + 1);
-
-    setText(updatedText);
-
-    if (isDeleting) {
-      setDelta(prevDelta => prevDelta / 2);
-    }
-
-    if (!isDeleting && updatedText === fullText) {
-      setIsDeleting(true);
-      setDelta(period);
-    } else if (isDeleting && updatedText === '') {
-      setIsDeleting(false);
-      setLoopNum(loopNum + 1);
-      setDelta(350);
-    }
-  };
 
   return (
-    <div className="page-container space-y-24">
-      {/* ─── 1. HERO SECTION (MUNDKESPORTFOLIO VISUAL STAGE) ─── */}
-      <section className="min-h-[85vh] flex items-center justify-center px-4 pt-6 pb-12">
-        <div className="max-w-6xl w-full grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
-          
-          <div className="lg:col-span-7 space-y-6 text-center lg:text-left">
-            {/* Status Badge */}
-            <div className="status-badge">
-              <span className="status-dot" />
-              <span>Available for opportunities</span>
-            </div>
+    <div className="max-w-6xl mx-auto px-4 sm:px-6 pt-8 sm:pt-12 lg:pt-16 pb-16 space-y-20">
+      {/* ─── 1. ASYMMETRIC SPLIT HERO ─── */}
+      <section className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div className="lg:col-span-7 space-y-6 text-left">
+          <p className="index-rule font-mono text-[13px] leading-5 text-[#60a5fa] tracking-[0.01em]">
+            Mohit Mundke · DYPCOEI Pune
+          </p>
 
-            <div className="space-y-3">
-              <h1 className="font-heading font-extrabold text-4xl sm:text-6xl lg:text-7xl text-white tracking-tight leading-[1.08]">
-                <span className="text-xl sm:text-2xl font-mono text-cyan-400 font-normal block mb-1">Hello, I&apos;m</span>
-                MOHIT <br className="hidden sm:inline" />
-                <span className="gradient-text">MUNDKE</span>
-              </h1>
-              {/* Rotating Typewriter Role */}
-              <div className="flex items-center justify-center lg:justify-start gap-1 min-h-[36px] text-lg sm:text-2xl font-heading font-semibold text-[#7c8bff]">
-                <span className="role-text">{text || toRotate[0]}</span>
-                <span className="text-cyan-400 font-light animate-pulse ml-0.5">|</span>
-              </div>
-            </div>
+          <h1 className="font-heading font-medium text-4xl sm:text-5xl lg:text-[56px] text-[#eef0f5] tracking-[-0.03em] leading-[1.06]">
+            Building web software, soil telemetry, and student cloud labs
+          </h1>
 
-            <p className="text-slate-300 text-sm sm:text-base max-w-xl mx-auto lg:mx-0 leading-relaxed font-body">
-              Passionate about building efficient digital systems, exploring cloud computing, and turning ambitious ideas into real-world solutions. Student at <strong className="text-cyan-300 font-semibold">DYPCOEI Pune</strong>.
-            </p>
+          <p className="text-[#a3a9b8] text-base sm:text-lg max-w-xl leading-[1.6] font-normal">
+            B.Tech Artificial Intelligence &amp; Data Science undergraduate. Google Student Ambassador (GID 5314) and AWS Student Builder Group Leader for AY 2026–27.
+          </p>
 
-            {/* Hero CTAs */}
-            <div className="flex flex-wrap items-center justify-center lg:justify-start gap-3.5 pt-2">
-              <button
-                onClick={() => navigateTo('/projects')}
-                className="cta-primary px-7 py-3.5 text-xs sm:text-sm font-bold shadow-xl shadow-indigo-600/30 cursor-pointer"
-              >
-                <span>Explore My Work</span>
-                <span className="text-sm">✦</span>
-              </button>
-              <button
-                onClick={() => navigateTo('/aws-journey')}
-                className="cta-aws px-6 py-3.5 text-xs sm:text-sm font-bold flex items-center gap-2 shadow-lg shadow-amber-500/20 cursor-pointer"
-              >
-                <span>AWS Journey</span>
-                <AwsLogo className="w-4 h-4 inline-block" />
-              </button>
-              <button
-                onClick={() => navigateTo('/contact')}
-                className="cta-secondary px-6 py-3.5 text-xs sm:text-sm font-semibold cursor-pointer"
-              >
-                <span>Let&apos;s Connect</span>
-                <span>→</span>
-              </button>
-              <button
-                onClick={() => navigateTo('/about')}
-                className="px-5 py-3.5 rounded-xl text-xs font-mono text-slate-300 hover:text-cyan-400 hover:bg-white/5 transition-all cursor-pointer"
-              >
-                About Me 👤
-              </button>
-            </div>
-
-            {/* Modern Squircle Socials */}
-            <div className="flex items-center justify-center lg:justify-start gap-3 pt-3">
-              <span className="text-xs font-mono text-slate-400 mr-1">Connect with me</span>
-              <a
-                href={personalInfo.social.linkedin}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="social-link linkedin"
-                aria-label="LinkedIn"
-                title="LinkedIn"
-              >
-                <svg className="w-5 h-5 fill-current" viewBox="0 0 24 24">
-                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.45a1.62 1.62 0 1 0 0 3.24 1.62 1.62 0 0 0 0-3.24Z" />
-                </svg>
-              </a>
-              <a
-                href={personalInfo.social.github}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="social-link github"
-                aria-label="GitHub"
-                title="GitHub"
-              >
-                <svg className="w-5 h-5 fill-current" viewBox="0 0 24 24">
-                  <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.1-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2Z" />
-                </svg>
-              </a>
-              <a
-                href={personalInfo.social.instagram}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="social-link instagram"
-                aria-label="Instagram"
-                title="Instagram"
-              >
-                <svg className="w-5 h-5 fill-current" viewBox="0 0 24 24">
-                  <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
-                </svg>
-              </a>
-              <a
-                href={personalInfo.social.whatsapp}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="social-link whatsapp"
-                aria-label="WhatsApp"
-                title="WhatsApp"
-              >
-                <svg className="w-5 h-5 fill-current" viewBox="0 0 24 24">
-                  <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2m.01 1.67c2.2 0 4.26.86 5.82 2.42a8.225 8.225 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.24 8.24-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.196 8.196 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24m4.52 11.53c-.25-.13-1.47-.72-1.7-.81-.23-.08-.39-.13-.56.13-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.13-1.06-.39-2.03-1.25-.75-.67-1.26-1.5-1.41-1.75-.14-.25-.02-.39.11-.51.11-.11.25-.29.37-.44.13-.14.17-.25.25-.42.08-.17.04-.31-.02-.44-.06-.13-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.57.13.17 1.75 2.67 4.24 3.75.59.26 1.05.41 1.41.53.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.15-1.18-.06-.11-.23-.17-.48-.3z" />
-                </svg>
-              </a>
-            </div>
+          {/* Max 2 Hero CTAs: Primary off-white button + Secondary raised button */}
+          <div className="flex flex-wrap items-center gap-3 pt-2">
+            <button
+              type="button"
+              onClick={() => navigateTo('/projects')}
+              className="cta-primary h-11 px-5 text-sm cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#3b82f6]"
+            >
+              <span>View projects</span>
+              <UiIcon name="arrow-right" />
+            </button>
+            <button
+              type="button"
+              onClick={() => navigateTo('/contact')}
+              className="cta-secondary h-11 px-5 text-sm cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#3b82f6]"
+            >
+              <span>Get in touch</span>
+            </button>
           </div>
 
-          {/* Right: Signature Concentric Orbital Rings & Arched Frame */}
-          <div className="lg:col-span-5 flex justify-center items-center">
-            <div className="hero-cinematic-stage">
-              <div className="hero-ambient-glow" />
+          {/* Quiet text links */}
+          <nav aria-label="External profiles and resume" className="flex flex-wrap items-center gap-x-6 gap-y-2 pt-2 text-[13px] text-[#838b9f]">
+            <a
+              href={personalInfo.social.github}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-[#eef0f5] transition-colors inline-flex items-center gap-1"
+            >
+              <span>GitHub</span>
+              <UiIcon name="arrow-up-right" className="w-3.5 h-3.5" />
+            </a>
+            <a
+              href={personalInfo.social.linkedin}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-[#eef0f5] transition-colors inline-flex items-center gap-1"
+            >
+              <span>LinkedIn</span>
+              <UiIcon name="arrow-up-right" className="w-3.5 h-3.5" />
+            </a>
+            <a
+              href={getResumePdfSrc()}
+              target="_blank"
+              download="Mohit-Mundke-Resume.pdf"
+              className="hover:text-[#eef0f5] transition-colors inline-flex items-center gap-1"
+            >
+              <span>Resume (PDF)</span>
+              <UiIcon name="arrow-up-right" className="w-3.5 h-3.5" />
+            </a>
+            <button
+              type="button"
+              onClick={() => navigateTo('/about')}
+              className="hover:text-[#eef0f5] transition-colors cursor-pointer"
+            >
+              About Mohit
+            </button>
+          </nav>
+        </div>
 
-              {/* 3 Concentric Glowing Orbital Rings */}
-              <div className="ring ring-3" />
-              <div className="ring ring-2" />
-              <div className="ring ring-1" />
-
-              {/* Arched Portrait Frame with Animated Gradient Rim */}
-              <div className="photo-frame">
-                <div className="photo-inner">
-                  <img
-                    src={getImageSrc('/images/mohit-profile.webp')}
-                    srcSet="/images/mohit-profile-360.jpg 360w, /images/mohit-profile.webp 576w"
-                    sizes="320px"
-                    alt="Mohit Mundke — AI & Data Science Student & Google Student Ambassador"
-                    className="hero-portrait-img"
-                    width="320"
-                    height="420"
-                    fetchpriority="high"
-                    decoding="sync"
-                    onError={(e) => {
-                      const target = e.currentTarget;
-                      target.removeAttribute('srcset');
-                      if (target.src.indexOf('mohit-profile.jpg') === -1 && target.src.indexOf('mohit-avatar-fallback.svg') === -1) {
-                        target.src = getImageSrc('/images/mohit-profile.jpg');
-                      } else if (target.src.indexOf('mohit-avatar-fallback.svg') === -1) {
-                        target.src = getImageSrc('/images/mohit-avatar-fallback.svg');
-                      }
-                    }}
-                  />
-                  <div className="absolute bottom-0 inset-x-0 h-28 bg-gradient-to-t from-[#0b1220] via-[#0b1220]/70 to-transparent pointer-events-none" />
-                </div>
-                <div className="frame-glow" />
-                <div className="frame-rim" aria-hidden="true" />
-              </div>
-
-              {/* Floating Frosted Glass Badges */}
-              <div className="hero-float-badge hero-badge-tr">
-                <span className="text-xl sm:text-2xl filter drop-shadow">🏆</span>
-                <div className="flex flex-col text-left">
-                  <span className="font-heading font-extrabold text-xs sm:text-sm text-white tracking-tight">Google Ambassador</span>
-                  <span className="font-mono text-[10px] sm:text-xs text-slate-200 font-bold tracking-wide">GID: 5314 · Silver</span>
-                </div>
-              </div>
-
-              <div className="hero-float-badge hero-badge-bl">
-                <span className="text-xl sm:text-2xl filter drop-shadow">🚀</span>
-                <div className="flex flex-col text-left">
-                  <span className="font-heading font-extrabold text-xs sm:text-sm text-white tracking-tight">AI &amp; Data Science</span>
-                  <span className="font-mono text-[10px] sm:text-xs text-cyan-300 font-bold tracking-wide">DYPCOEI Pune</span>
-                </div>
-              </div>
-
-              <div className="hero-float-badge !top-auto !bottom-[-16px] !right-2 !bg-[#0b1220]/95 !border-[#FF9900]/40">
-                <AwsLogo className="w-6 h-6 sm:w-7 sm:h-7 filter drop-shadow" />
-                <div className="flex flex-col text-left">
-                  <span className="font-heading font-extrabold text-xs sm:text-sm text-white tracking-tight">AWS SBG Leader</span>
-                  <span className="font-mono text-[10px] sm:text-xs text-[#FFA724] font-bold tracking-wide">DYPCOEI · AY 26-27</span>
-                </div>
+        {/* Right: Blended Portrait in Ink Surface */}
+        <div className="lg:col-span-5 flex justify-center lg:justify-end">
+          <div className="w-full max-w-[340px]">
+            <div className="hero-portrait-frame aspect-[320/380]">
+              <img
+                src={getImageSrc('/images/mohit-profile.webp')}
+                srcSet="/images/mohit-profile-360.jpg 360w, /images/mohit-profile.webp 576w"
+                sizes="340px"
+                alt="Mohit Mundke — AI and Data Science Engineering Student at DYPCOEI Pune"
+                className="hero-portrait-img"
+                width="340"
+                height="404"
+                fetchpriority="high"
+                decoding="sync"
+                onError={(e) => {
+                  const target = e.currentTarget;
+                  target.removeAttribute('srcset');
+                  if (target.src.indexOf('mohit-profile.jpg') === -1 && target.src.indexOf('mohit-avatar-fallback.svg') === -1) {
+                    target.src = getImageSrc('/images/mohit-profile.jpg');
+                  } else if (target.src.indexOf('mohit-avatar-fallback.svg') === -1) {
+                    target.src = getImageSrc('/images/mohit-avatar-fallback.svg');
+                  }
+                }}
+              />
+              <div className="hero-portrait-fade" aria-hidden="true" />
+              <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between gap-2 text-xs">
+                <span className="text-[#eef0f5] font-medium">B.Tech AI &amp; DS</span>
+                <span className="font-mono text-[#a3a9b8]">GID 5314 · Pune</span>
               </div>
             </div>
           </div>
-
         </div>
       </section>
 
-      {/* ─── 2. JOURNEY IN NUMBERS (COMPACT PREVIEW) ─── */}
-      <section className="px-4 max-w-6xl mx-auto">
-        <div className="text-center mb-8 reveal">
-          <div className="flex items-center justify-center gap-3 mb-2">
-            <span className="h-[1px] w-8 bg-gradient-to-r from-transparent to-violet-500/60" />
-            <span className="font-mono text-xs uppercase tracking-[0.2em] text-violet-400 font-semibold">
-              — ACHIEVEMENTS &amp; MILESTONES —
-            </span>
-            <span className="h-[1px] w-8 bg-gradient-to-l from-transparent to-violet-500/60" />
-          </div>
-          <h2 className="font-heading font-extrabold text-2xl sm:text-4xl text-white tracking-tight mt-2">
-            My Journey in <span className="gradient-text-pink">Numbers</span>
+      {/* ─── 2. TABULAR MILESTONE STRIP (UNSLOPPED STATS DASHBOARD) ─── */}
+      <section aria-labelledby="milestones-heading" className="space-y-4">
+        <div className="flex flex-wrap items-baseline justify-between gap-4">
+          <h2 id="milestones-heading" className="font-heading font-medium text-2xl sm:text-[28px] text-[#eef0f5] tracking-[-0.02em]">
+            Milestones
           </h2>
+          <button
+            type="button"
+            onClick={() => navigateTo('/achievements')}
+            className="text-[13px] text-[#a3a9b8] hover:text-[#eef0f5] inline-flex items-center gap-1.5 transition-colors cursor-pointer"
+          >
+            <span>View all credentials</span>
+            <UiIcon name="arrow-right" className="w-3.5 h-3.5" />
+          </button>
         </div>
 
-        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4 sm:gap-5">
-          {statsData.map((stat, i) => (
-            <div
+        <div className="ink-panel overflow-hidden grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 divide-y sm:divide-y-0 sm:divide-x divide-[#eef0f5]/8">
+          {statsData.map((stat) => (
+            <button
+              type="button"
               key={stat.label}
               onClick={() => stat.route && navigateTo(stat.route)}
-              className={`reveal-up delay-${(i + 1) * 100} ${
-                stat.isAws
-                  ? 'glass-card-aws border border-[#FF9900]/40 hover:border-[#FF9900]/70 hover:shadow-lg hover:shadow-[#FF9900]/15 bg-gradient-to-br from-[#FF9900]/10 via-[#070c18] to-[#04060d]'
-                  : 'glass-card border border-white/10 hover:border-violet-500/40'
-              } p-5 sm:p-6 rounded-3xl relative overflow-hidden group flex flex-col justify-between items-center text-center cursor-pointer transition-all duration-300`}
+              className="p-5 text-left flex flex-col justify-between gap-3 hover:bg-[#1a1e28] transition-colors cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#3b82f6]"
             >
-              <div className="corner-accent corner-tl" />
-              <div className="corner-accent corner-tr" />
-              <div className="corner-accent corner-bl" />
-              <div className="corner-accent corner-br" />
-
-              <div className={`w-12 h-12 rounded-2xl flex items-center justify-center text-xl mb-3 group-hover:scale-110 transition-all duration-300 ${
-                stat.isAws
-                  ? 'bg-gradient-to-br from-[#FF9900]/25 via-amber-600/15 to-transparent border border-[#FF9900]/40 shadow-sm shadow-[#FF9900]/20 p-2'
-                  : 'bg-gradient-to-br from-violet-600/20 via-blue-600/15 to-transparent border border-white/10'
-              }`}>
-                {stat.isAws ? <AwsLogo className="w-6 h-6 inline-block" /> : stat.icon}
+              <div className="flex items-center justify-between gap-2 w-full">
+                <span className={`text-xs ${stat.isAws ? 'text-[#fbbf24] font-medium' : 'text-[#838b9f]'}`}>
+                  {stat.label}
+                </span>
+                {stat.isAws && <span className="w-1.5 h-1.5 rounded-full bg-[#f59e0b]" aria-hidden="true" />}
               </div>
-              <span className={`font-space font-extrabold text-2xl sm:text-3xl tracking-tight my-0.5 ${
-                stat.isAws ? 'text-white group-hover:text-[#FFA724] transition-colors' : 'text-white'
+              <div className={`font-heading font-medium text-[28px] leading-none tracking-[-0.02em] tabular-nums ${
+                stat.isAws ? 'text-[#fbbf24]' : 'text-[#eef0f5]'
               }`}>
                 {stat.value}
+              </div>
+              <span className="font-mono text-xs text-[#838b9f]">
+                {stat.desc}
               </span>
-              <h3 className={`font-heading font-bold text-xs ${
-                stat.isAws ? 'text-[#FFA724]' : 'text-white'
-              }`}>{stat.label}</h3>
-              <p className="font-mono text-[11px] text-slate-400">{stat.desc}</p>
-            </div>
+            </button>
           ))}
         </div>
+      </section>
 
-        <div className="flex flex-wrap items-center justify-center gap-4 mt-6">
+      {/* ─── 3. CODED PRODUCT PROOF (INTERACTIVE SHIPPED WORK PREVIEW) ─── */}
+      <section aria-labelledby="shipped-work-heading" className="space-y-6">
+        <div className="flex flex-wrap items-baseline justify-between gap-4">
+          <div className="space-y-1">
+            <h2 id="shipped-work-heading" className="font-heading font-medium text-2xl sm:text-[28px] text-[#eef0f5] tracking-[-0.02em]">
+              Shipped work
+            </h2>
+            <p className="text-sm text-[#a3a9b8]">
+              Select a project to inspect architecture, target users, and stack
+            </p>
+          </div>
           <button
-            onClick={() => navigateTo('/achievements')}
-            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs font-semibold bg-white/5 hover:bg-white/10 border border-white/10 hover:border-[#FF9900]/40 text-slate-300 hover:text-white transition-all group"
+            type="button"
+            onClick={() => navigateTo('/projects')}
+            className="text-[13px] text-[#a3a9b8] hover:text-[#eef0f5] inline-flex items-center gap-1.5 transition-colors cursor-pointer"
           >
-            <AwsLogo className="w-3.5 h-3.5" />
-            <span>Explore All Achievements &amp; AWS Milestones</span>
-            <span className="group-hover:translate-x-1 transition-transform">→</span>
+            <span>Open project archive</span>
+            <UiIcon name="arrow-right" className="w-3.5 h-3.5" />
           </button>
         </div>
 
-        <div className="flex items-center justify-center gap-4 mt-8 max-w-xl mx-auto opacity-75 text-center">
-          <span className="flex-1 h-[1px] bg-gradient-to-r from-transparent via-white/15 to-transparent" />
-          <p className="font-space italic text-xs text-slate-400 whitespace-nowrap">
-            Constantly growing, always learning, forever building.
-          </p>
-          <span className="flex-1 h-[1px] bg-gradient-to-l from-transparent via-white/15 to-transparent" />
+        <div className="ink-panel overflow-hidden grid grid-cols-1 lg:grid-cols-12">
+          {/* Left selector column */}
+          <div className="lg:col-span-4 bg-[#0b0d14]/60 border-b lg:border-b-0 lg:border-r border-[#eef0f5]/8 p-3 flex flex-col gap-2">
+            {showcaseProjects.map((project, idx) => {
+              const selected = project.id === activeProject.id;
+              return (
+                <button
+                  type="button"
+                  key={project.id}
+                  onClick={() => setSelectedId(project.id)}
+                  className={`p-4 rounded-lg text-left transition-colors cursor-pointer border ${
+                    selected
+                      ? 'bg-[#1a1e28] border-[#eef0f5]/12 text-[#eef0f5]'
+                      : 'bg-transparent border-transparent text-[#a3a9b8] hover:bg-[#11141c] hover:text-[#eef0f5]'
+                  }`}
+                >
+                  <div className="flex items-center justify-between gap-2 mb-1">
+                    <span className={`font-medium text-sm ${selected ? 'text-[#eef0f5]' : 'text-[#a3a9b8]'}`}>
+                      {project.name}
+                    </span>
+                    <span className="font-mono text-xs text-[#838b9f] tabular-nums">
+                      0{idx + 1}
+                    </span>
+                  </div>
+                  <p className="text-xs text-[#838b9f] line-clamp-1">
+                    {project.category}
+                  </p>
+                </button>
+              );
+            })}
+          </div>
+
+          {/* Right active product inspection panel */}
+          {activeProject && (
+            <div className="lg:col-span-8 flex flex-col justify-between bg-[#11141c]">
+              {/* Top workspace bar */}
+              <div className="px-6 py-4 bg-[#07080d] border-b border-[#eef0f5]/8 flex flex-wrap items-center justify-between gap-3">
+                <div className="index-rule">
+                  <span className="font-mono text-xs text-[#a3a9b8] block">
+                    {activeProject.visualHighlight}
+                  </span>
+                </div>
+                <div className="flex items-center gap-3">
+                  <a
+                    href={activeProject.liveUrl}
+                    target={activeProject.liveUrl.startsWith('/') ? undefined : '_blank'}
+                    rel={activeProject.liveUrl.startsWith('/') ? undefined : 'noopener noreferrer'}
+                    className="h-8 px-3 rounded-md bg-[#1a1e28] border border-[#eef0f5]/10 text-xs font-medium text-[#eef0f5] hover:border-[#eef0f5]/20 inline-flex items-center gap-1.5 transition-colors"
+                  >
+                    <span>{activeProject.id === 'cinematic-portal' ? 'Open live demo' : 'View repository'}</span>
+                    <UiIcon name="arrow-up-right" className="w-3.5 h-3.5" />
+                  </a>
+                </div>
+              </div>
+
+              {/* Project detail body */}
+              <div className="p-6 space-y-6">
+                <div className="space-y-2">
+                  <h3 className="font-heading font-medium text-xl sm:text-2xl text-[#eef0f5] tracking-[-0.02em]">
+                    {activeProject.name}
+                  </h3>
+                  <p className="text-sm text-[#a3a9b8] leading-relaxed">
+                    {activeProject.solution}
+                  </p>
+                </div>
+
+                {/* Problem -> Implemented Modules */}
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div className="p-4 rounded-lg bg-[#0b0d14] border border-[#eef0f5]/8 space-y-1.5">
+                    <span className="font-mono text-xs text-[#838b9f] block">Problem addressed</span>
+                    <p className="text-[13px] text-[#a3a9b8] leading-relaxed">
+                      {activeProject.problem}
+                    </p>
+                  </div>
+                  <div className="p-4 rounded-lg bg-[#0b0d14] border border-[#eef0f5]/8 space-y-2">
+                    <span className="font-mono text-xs text-[#838b9f] block">Key capabilities</span>
+                    <ul className="space-y-1.5">
+                      {activeProject.highlights.slice(0, 3).map((item) => (
+                        <li key={item} className="text-[13px] text-[#eef0f5] flex items-start gap-2 leading-snug">
+                          <span className="w-1.5 h-1.5 rounded-full bg-[#3b82f6] mt-1.5 shrink-0" aria-hidden="true" />
+                          <span>{item}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                </div>
+
+                {/* Technology stack */}
+                <div className="flex flex-wrap items-center gap-2 pt-1">
+                  {activeProject.technologies.map((tech) => (
+                    <span key={tech} className="tech-tag">
+                      {tech}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            </div>
+          )}
         </div>
       </section>
 
-      {/* ─── 3. FEATURED PREVIEWS GRID ─── */}
-      <section className="px-4 max-w-6xl mx-auto space-y-12">
-        <div className="text-center">
-          <span className="font-mono text-xs uppercase tracking-widest text-violet-400 font-semibold block mb-1">EXPLORE THE PLATFORM</span>
-          <h2 className="font-heading font-extrabold text-2xl sm:text-4xl text-white">
-            Discover <span className="gradient-text">My Work &amp; Story</span>
+      {/* ─── 4. DIRECTORY & AWS STUDENT BUILDER GROUP ─── */}
+      <section aria-labelledby="directory-heading" className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        <div className="lg:col-span-7 space-y-4">
+          <h2 id="directory-heading" className="font-heading font-medium text-xl text-[#eef0f5] tracking-[-0.01em]">
+            Explore the portfolio
           </h2>
+          <div className="ink-card overflow-hidden divide-y divide-[#eef0f5]/8">
+            {directoryItems.map((item) => (
+              <button
+                type="button"
+                key={item.route}
+                onClick={() => navigateTo(item.route)}
+                className="w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-[#1a1e28] transition-colors cursor-pointer group"
+              >
+                <div className="space-y-0.5 min-w-0">
+                  <span className="block text-sm font-medium text-[#eef0f5]">
+                    {item.label}
+                  </span>
+                  <span className="block text-xs text-[#838b9f] truncate">
+                    {item.detail}
+                  </span>
+                </div>
+                <UiIcon name="arrow-right" className="w-4 h-4 text-[#838b9f] group-hover:text-[#eef0f5] shrink-0 transition-colors" />
+              </button>
+            ))}
+          </div>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <div className="glass-card p-8 rounded-3xl border border-white/10 flex flex-col justify-between group hover:border-violet-500/40 transition-all">
-            <div>
-              <div className="flex items-center justify-between mb-4">
-                <span className="text-3xl">🧠</span>
-                <span className="font-mono text-xs text-violet-400">ABOUT ME</span>
-              </div>
-              <h3 className="font-heading font-bold text-xl text-white mb-2">
-                Engineering student bridging software &amp; AI
-              </h3>
-              <p className="text-slate-400 text-xs sm:text-sm leading-relaxed mb-6">
-                Discover my authentic journey from foundational schooling to Computer Science Engineering (AI &amp; Data Science) at DYPCOEI Pune.
-              </p>
-            </div>
-            <button
-              onClick={() => navigateTo('/about')}
-              className="text-xs font-bold text-violet-300 hover:text-white flex items-center gap-1.5 group-hover:translate-x-1 transition-all"
-            >
-              <span>Learn More About Me</span>
-              <span>→</span>
-            </button>
-          </div>
-
-          <div className="glass-card p-8 rounded-3xl border border-white/10 flex flex-col justify-between group hover:border-blue-500/40 transition-all">
-            <div>
-              <div className="flex items-center justify-between mb-4">
-                <span className="text-3xl">🛠️</span>
-                <span className="font-mono text-xs text-blue-400">TECHNICAL CAPABILITIES</span>
-              </div>
-              <h3 className="font-heading font-bold text-xl text-white mb-2">
-                Modern full-stack &amp; AI technologies
-              </h3>
-              <p className="text-slate-400 text-xs sm:text-sm leading-relaxed mb-6">
-                Interactive skill matrix across Python, React, Tailwind CSS, Google Gemini AI, SQL, and Developer Tools.
-              </p>
-            </div>
-            <button
-              onClick={() => navigateTo('/skills')}
-              className="text-xs font-bold text-blue-300 hover:text-white flex items-center gap-1.5 group-hover:translate-x-1 transition-all"
-            >
-              <span>Explore All Skills &amp; Tools</span>
-              <span>→</span>
-            </button>
-          </div>
-
-          <div className="glass-card p-8 rounded-3xl border border-white/10 flex flex-col justify-between group hover:border-emerald-500/40 transition-all">
-            <div>
-              <div className="flex items-center justify-between mb-4">
-                <span className="text-3xl">💻</span>
-                <span className="font-mono text-xs text-emerald-400">FEATURED WORK</span>
-              </div>
-              <h3 className="font-heading font-bold text-xl text-white mb-2">
-                Wellness Healthcare, soilOsync &amp; GenAI Platforms
-              </h3>
-              <p className="text-slate-400 text-xs sm:text-sm leading-relaxed mb-6">
-                Real software built to solve human problems with digital wellness healthcare, precision agriculture, clean architecture, and performance.
-              </p>
-            </div>
-            <button
-              onClick={() => navigateTo('/projects')}
-              className="text-xs font-bold text-emerald-300 hover:text-white flex items-center gap-1.5 group-hover:translate-x-1 transition-all"
-            >
-              <span>View All Featured Projects</span>
-              <span>→</span>
-            </button>
-          </div>
-
-          <div className="glass-card p-8 rounded-3xl border border-white/10 flex flex-col justify-between group hover:border-amber-500/40 transition-all">
-            <div>
-              <div className="flex items-center justify-between mb-4">
-                <span className="text-3xl">🏆</span>
-                <span className="font-mono text-xs text-amber-400">LEADERSHIP &amp; EXPERIENCE</span>
-              </div>
-              <h3 className="font-heading font-bold text-xl text-white mb-2">
-                Google Ambassador &amp; Full Stack Intern
-              </h3>
-              <p className="text-slate-400 text-xs sm:text-sm leading-relaxed mb-6">
-                Leading campus tech initiatives, driving Gemini AI sessions, and gaining applied engineering experience at Thiranex.
-              </p>
-            </div>
-            <button
-              onClick={() => navigateTo('/experience')}
-              className="text-xs font-bold text-amber-300 hover:text-white flex items-center gap-1.5 group-hover:translate-x-1 transition-all"
-            >
-              <span>View Full Experience &amp; Timeline</span>
-              <span>→</span>
-            </button>
-          </div>
-
-          <div className="md:col-span-2 glass-card-aws p-8 sm:p-10 rounded-3xl border border-[#FF9900]/30 bg-gradient-to-br from-[#FF9900]/10 via-[#070c18] to-[#04060d] flex flex-col md:flex-row items-center justify-between gap-6 group hover:border-[#FF9900]/50 transition-all shadow-xl">
-            <div className="space-y-3 max-w-2xl text-center md:text-left">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#FF9900]/15 border border-[#FF9900]/30 font-mono text-xs text-[#FFA724]">
-                <AwsLogo className="w-3.5 h-3.5 inline-block" />
-                <span>AWS STUDENT BUILDER GROUP · AY 2026–27</span>
-              </div>
-              <h3 className="font-heading font-extrabold text-2xl sm:text-3xl text-white tracking-tight">
-                My <span className="gradient-text-aws">AWS Journey</span> &amp; Community Leadership
-              </h3>
-              <p className="text-slate-300 text-xs sm:text-sm leading-relaxed">
-                Explore my progression from foundational cloud discovery to leading the <strong>AWS Student Builder Group at DYPCOEI Pune</strong>. Discover the 5-division core team, cloud roadmaps, technical workshops, hands-on architectures, and community initiatives.
-              </p>
-            </div>
-            <button
-              onClick={() => navigateTo('/aws-journey')}
-              className="cta-aws px-7 py-3.5 rounded-xl text-xs sm:text-sm font-bold shrink-0 flex items-center gap-2.5 shadow-lg shadow-[#FF9900]/20 hover:scale-105 transition-transform cursor-pointer"
-            >
-              <AwsLogo className="w-5 h-5 shrink-0" />
-              <span>Explore AWS Journey →</span>
-            </button>
-          </div>
-        </div>
-      </section>
-
-      {/* ─── 4. BOTTOM CONNECT BANNER ─── */}
-      <section className="px-4 max-w-5xl mx-auto pb-12">
-        <div className="glass-card p-8 sm:p-12 rounded-3xl border-violet-500/40 text-center relative overflow-hidden bg-gradient-to-b from-violet-950/30 via-[#070b16] to-[#04060d]">
-          <span className="font-mono text-xs uppercase tracking-widest text-violet-400 font-bold block mb-2">LET&apos;S CONNECT</span>
-          <h2 className="font-heading font-extrabold text-2xl sm:text-4xl text-white mb-4 tracking-tight">
-            Ready to build something <span className="gradient-text">meaningful?</span>
+        <div className="lg:col-span-5 space-y-4">
+          <h2 className="font-heading font-medium text-xl text-[#eef0f5] tracking-[-0.01em]">
+            Cloud community
           </h2>
-          <p className="text-slate-300 text-xs sm:text-sm max-w-xl mx-auto mb-8 leading-relaxed">
-            "I'm always excited to connect with people, explore new opportunities, collaborate on ideas, and learn from ambitious minds."
-          </p>
-          <button
-            onClick={() => navigateTo('/contact')}
-            className="cta-primary px-8 py-3.5 rounded-full text-xs sm:text-sm font-bold shadow-xl shadow-violet-600/35"
-          >
-            Get In Touch →
-          </button>
+          <div className="glass-card-aws p-6 space-y-5">
+            <div className="index-rule-aws space-y-1">
+              <span className="inline-flex items-center gap-1.5 font-mono text-xs text-[#fbbf24]">
+                <AwsLogo className="w-3.5 h-3.5" />
+                <span>AWS Student Builder Group · AY 2026–27</span>
+              </span>
+              <h3 className="font-heading font-medium text-lg text-[#eef0f5]">
+                DYPCOEI Pune Chapter Leadership
+              </h3>
+            </div>
+
+            <p className="text-sm text-[#a3a9b8] leading-relaxed">
+              Leading a 5-division student chapter under the Department of AI &amp; Data Science alongside three faculty advisors to run hands-on cloud architecture workshops.
+            </p>
+
+            <div className="pt-2 border-t border-[#eef0f5]/8 flex items-center justify-between gap-4">
+              <span className="font-mono text-xs text-[#838b9f]">
+                5 divisions · 3 faculty mentors
+              </span>
+              <button
+                type="button"
+                onClick={() => navigateTo('/aws-journey')}
+                className="cta-aws h-9 px-4 text-xs cursor-pointer"
+              >
+                <span>Explore AWS Journey</span>
+                <UiIcon name="arrow-right" className="w-3.5 h-3.5" />
+              </button>
+            </div>
+          </div>
         </div>
       </section>
     </div>
@@ -5945,7 +6021,7 @@ function App() {
 
   const [aiOpen, setAiOpen] = useState(false);
   const [aiMessages, setAiMessages] = useState([
-    { role: 'assistant', text: "Hi! I'm **Mohit's AI Assistant**. Ask me anything about Mohit's background, B.Tech education at DYPCOEI, Google Student Ambassador initiatives, FocusNext Wellness, or technical stack!" }
+    { role: 'assistant', text: "Ask about Mohit's engineering projects, DYPCOEI coursework, Google Student Ambassador work, or AWS chapter." }
   ]);
   const [aiInput, setAiInput] = useState('');
 
@@ -6054,160 +6130,130 @@ function App() {
   const isRecruiter = route === '/recruiter';
 
   return (
-    <div className="relative min-h-screen text-slate-200 bg-[#0b1220] flex flex-col justify-between">
-      <DynamicAtmosphere />
-      <div className="boot-grid-persist" aria-hidden="true" />
-      <ParticleBackground />
-
-      {/* ═══ 1. STICKY NAVBAR (10/10 EXECUTIVE GLASS PANEL - BUTTERY SMOOTH) ═══ */}
-      <header className="fixed top-0 left-0 right-0 z-50 flex items-center justify-center pt-2.5 sm:pt-4 px-3 sm:px-6 pointer-events-none">
-        <div className="nav-glass pointer-events-auto w-full max-w-7xl rounded-2xl px-3 sm:px-4 py-2 sm:py-2.5 flex items-center justify-between gap-3 transition-all">
-          
-          {/* Left: Logo & Professional Identity */}
+    <div className="relative min-h-screen text-[#eef0f5] bg-[#0b0d14] flex flex-col justify-between">
+      {/* ═══ 1. CLEAN TOP NAVIGATION BAR ═══ */}
+      <header className="fixed top-0 left-0 right-0 z-50 nav-bar-surface">
+        <div className="max-w-7xl mx-auto h-16 px-4 sm:px-6 flex items-center justify-between gap-4">
+          {/* Left: Logo Mark & Wordmark */}
           <button
+            type="button"
             onClick={() => navigateTo('/')}
-            className="nav-brand-btn flex items-center gap-2.5 sm:gap-3 text-left focus:outline-none flex-shrink-0 cursor-pointer select-none"
-            title="Mohit Mundke — Home"
+            className="flex items-center gap-3 text-left flex-shrink-0 cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#3b82f6] rounded-lg"
+            title="Mohit Mundke"
           >
-            <Monogram size={38} className="flex-shrink-0" />
-            <div className="flex flex-col min-w-0">
-              <span className="font-heading font-extrabold text-sm sm:text-[15px] text-white tracking-tight hover:text-violet-300 transition-colors duration-300 leading-tight whitespace-nowrap">
-                Mohit Mundke
-              </span>
-              <span className="font-mono text-[10px] xl:text-[10.5px] text-slate-400 font-medium tracking-tight hidden md:block whitespace-nowrap">
-                <span className="text-cyan-300 font-semibold">Google Ambassador</span>
-                <span className="text-slate-600"> · </span>
-                <span className="text-amber-400 font-semibold inline-flex items-center gap-1">
-                  <AwsLogo className="w-3 h-3" />
-                  <span>AWS Leader</span>
-                </span>
-              </span>
-            </div>
+            <Monogram size={32} />
+            <span className="font-heading font-medium text-base text-[#eef0f5] leading-none whitespace-nowrap">
+              Mohit Mundke
+            </span>
           </button>
 
-          {/* Center: Clean Desktop Navigation with Inset Capsule Track */}
+          {/* Center: Desktop Navigation Links */}
           {!isRecruiter && (
-            <nav className="nav-track hidden lg:flex items-center gap-0.5 xl:gap-1 p-1 rounded-xl flex-shrink-0">
-              {navItems.map((item) => {
-                const isActive = route === item.id;
-                const isAws = item.isAws;
-                return (
-                  <button
-                    key={item.id}
-                    onClick={() => navigateTo(item.id)}
-                    className={`nav-pill-btn px-2 xl:px-2.5 py-1.5 text-[11px] xl:text-xs font-medium tracking-tight rounded-lg cursor-pointer whitespace-nowrap flex-shrink-0 select-none ${
-                      isActive
-                        ? (isAws ? 'active-aws font-semibold text-amber-300 bg-amber-500/20 border border-amber-500/40 shadow-[0_0_12px_rgba(245,158,11,0.25)]' : 'active font-semibold')
-                        : (isAws ? 'text-amber-400/90 hover:text-amber-300 hover:bg-amber-500/10' : 'text-slate-400 hover:text-white')
-                    }`}
-                  >
-                    <span className="flex items-center gap-1.5 whitespace-nowrap">
+            <nav aria-label="Primary navigation" className="hidden lg:flex items-center gap-1 flex-shrink-0">
+              {navItems
+                .filter((item) => item.id !== '/contact')
+                .map((item) => {
+                  const isActive = route === item.id;
+                  const isAws = item.isAws;
+                  return (
+                    <button
+                      type="button"
+                      key={item.id}
+                      onClick={() => navigateTo(item.id)}
+                      className={`nav-link-item cursor-pointer ${
+                        isActive ? (isAws ? 'active-aws' : 'active') : ''
+                      }`}
+                    >
                       {isAws && <AwsLogo className="w-3.5 h-3.5 shrink-0" />}
                       <span className="hidden xl:inline">{item.label}</span>
                       <span className="xl:hidden inline">{item.shortLabel || item.label}</span>
-                    </span>
-                    {isActive && <span className={isAws ? "nav-active-glow-bar-aws" : "nav-active-glow-bar"} />}
-                  </button>
-                );
-              })}
+                    </button>
+                  );
+                })}
             </nav>
           )}
 
-          {/* Right: Refined Mode Toggle + Glowing Connect CTA */}
-          <div className="flex items-center gap-2 sm:gap-2.5 flex-shrink-0">
-            {/* Simple Clean Mode Toggle */}
+          {/* Right: Quiet Mode Link + Primary Contact CTA + Mobile Toggle */}
+          <div className="flex items-center gap-3 flex-shrink-0">
             <button
+              type="button"
               onClick={() => navigateTo(isRecruiter ? '/' : '/recruiter')}
-              className={`nav-mode-btn w-9 h-9 rounded-xl border flex items-center justify-center text-sm cursor-pointer flex-shrink-0 select-none ${
+              className={`hidden sm:inline-flex items-center gap-1.5 h-8 px-3 rounded-lg text-[13px] transition-colors cursor-pointer ${
                 isRecruiter
-                  ? 'bg-amber-500/15 border-amber-500/40 text-amber-300 shadow-[0_0_15px_rgba(245,158,11,0.25)]'
-                  : 'bg-white/[0.04] border-white/10 text-slate-300 hover:text-white'
+                  ? 'text-[#fbbf24] bg-[#1a1e28]'
+                  : 'text-[#a3a9b8] hover:text-[#eef0f5]'
               }`}
-              title={isRecruiter ? "Switch to Normal Portfolio Mode" : "Switch to Recruiter Mode"}
+              title={isRecruiter ? "Switch to portfolio view" : "Switch to recruiter view"}
             >
-              <span>{isRecruiter ? '💼' : '💻'}</span>
+              <span>{isRecruiter ? 'Portfolio view' : 'Recruiter view'}</span>
             </button>
 
-            {/* Lets Connect - Elevated Gradient CTA with Buttery Smooth Transition */}
             <button
+              type="button"
               onClick={() => navigateTo('/contact')}
-              className="nav-cta-smooth h-9 px-3.5 sm:px-4 rounded-xl text-xs font-bold text-white flex items-center gap-1.5 flex-shrink-0 cursor-pointer select-none whitespace-nowrap"
+              className="cta-primary h-9 px-4 text-[13px] cursor-pointer whitespace-nowrap"
             >
-              <span>Let&apos;s Connect</span>
-              <span className="text-[11px] animate-pulse">✨</span>
+              <span>Contact</span>
             </button>
 
-            {/* Mobile Hamburger Toggle */}
             <button
+              type="button"
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="lg:hidden p-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/15 text-slate-300 hover:text-white transition-colors flex-shrink-0 cursor-pointer"
+              className="lg:hidden w-9 h-9 rounded-lg bg-[#1a1e28] border border-[#eef0f5]/10 text-[#a3a9b8] hover:text-[#eef0f5] inline-flex items-center justify-center cursor-pointer"
               aria-label="Toggle navigation menu"
             >
-              <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                {mobileMenuOpen ? (
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
-                ) : (
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" />
-                )}
-              </svg>
+              <UiIcon name={mobileMenuOpen ? 'x' : 'menu'} className="w-4 h-4" />
             </button>
           </div>
         </div>
 
         {/* Mobile Navigation Drawer */}
         {mobileMenuOpen && (
-          <div className="lg:hidden pointer-events-auto fixed inset-x-3 top-20 rounded-2xl p-5 border border-white/15 shadow-2xl bg-[#070c1a]/95 backdrop-blur-2xl flex flex-col gap-2 z-50 animate-fadeIn">
+          <div className="lg:hidden border-t border-[#eef0f5]/8 bg-[#07080d] px-4 py-4 flex flex-col gap-1 z-50">
             {navItems.map((item) => {
               const isActive = route === item.id;
               const isAws = item.isAws;
               return (
                 <button
+                  type="button"
                   key={item.id}
                   onClick={() => {
                     navigateTo(item.id);
                     setMobileMenuOpen(false);
                   }}
-                  className={`px-4 py-2.5 rounded-xl text-sm font-medium text-left flex items-center justify-between transition-all ${
+                  className={`h-9 px-3 rounded-lg text-sm text-left flex items-center justify-between transition-colors ${
                     isActive
-                      ? (isAws ? 'bg-gradient-to-r from-amber-600/30 to-orange-600/30 border border-amber-500/40 text-amber-200 font-bold' : 'bg-gradient-to-r from-violet-600/30 to-blue-600/30 border border-violet-500/40 text-white font-bold')
-                      : (isAws ? 'text-amber-300/90 hover:bg-amber-500/10' : 'text-slate-300 hover:bg-white/5')
+                      ? (isAws ? 'bg-[#1a1e28] text-[#fbbf24] font-medium' : 'bg-[#1a1e28] text-[#eef0f5] font-medium')
+                      : 'text-[#a3a9b8] hover:bg-[#11141c] hover:text-[#eef0f5]'
                   }`}
                 >
                   <span className="flex items-center gap-2">
                     {isAws && <AwsLogo className="w-4 h-4 shrink-0" />}
                     <span>{item.label}</span>
                   </span>
-                  {isActive && <span className={`text-xs ${isAws ? 'text-amber-400' : 'text-violet-400'}`}>✦</span>}
                 </button>
               );
             })}
-            <div className="pt-2 mt-2 border-t border-white/10 flex flex-col gap-2">
+            <div className="pt-3 mt-2 border-t border-[#eef0f5]/8 flex flex-col gap-2">
               <button
+                type="button"
                 onClick={() => {
                   navigateTo(isRecruiter ? '/' : '/recruiter');
                   setMobileMenuOpen(false);
                 }}
-                className="px-4 py-2.5 rounded-xl bg-amber-500/15 border border-amber-500/30 text-amber-300 text-xs font-semibold text-left flex items-center gap-2"
+                className="h-9 px-3 rounded-lg bg-[#11141c] border border-[#eef0f5]/8 text-[#eef0f5] text-[13px] font-medium text-left flex items-center gap-2"
               >
-                <span>💼</span>
-                <span>{isRecruiter ? 'Switch to Normal Mode' : 'Switch to Recruiter Mode'}</span>
-              </button>
-              <button
-                onClick={() => {
-                  navigateTo('/contact');
-                  setMobileMenuOpen(false);
-                }}
-                className="cta-primary w-full py-3 rounded-xl text-xs font-bold text-center mt-1"
-              >
-                Let&apos;s Connect ✨
+                <UiIcon name="briefcase" className="w-4 h-4 text-[#a3a9b8]" />
+                <span>{isRecruiter ? 'Switch to portfolio view' : 'Switch to recruiter view'}</span>
               </button>
               <a
                 href="/resume.pdf"
                 target="_blank"
                 download
-                className="px-4 py-2.5 rounded-xl bg-violet-600/15 border border-violet-500/30 text-violet-300 text-xs font-semibold text-center"
+                className="h-9 px-3 rounded-lg bg-[#1a1e28] border border-[#eef0f5]/10 text-[#a3a9b8] hover:text-[#eef0f5] text-[13px] font-medium inline-flex items-center gap-2"
               >
-                📄 Download Official Resume
+                <UiIcon name="file" className="w-4 h-4" />
+                <span>Download resume (PDF)</span>
               </a>
             </div>
           </div>
@@ -6215,7 +6261,7 @@ function App() {
       </header>
 
       {/* ═══ 2. MAIN DEDICATED PAGE ROUTER ═══ */}
-      <main className="relative z-10 pt-28 pb-20 flex-1">
+      <main className="relative z-10 pt-16 flex-1">
         {route === '/' && <HomePage navigateTo={navigateTo} />}
         {route === '/about' && <AboutPage navigateTo={navigateTo} />}
         {route === '/skills' && <SkillsPage navigateTo={navigateTo} />}
@@ -6229,112 +6275,94 @@ function App() {
         {route === '/recruiter' && <RecruiterPage navigateTo={navigateTo} />}
       </main>
 
-      {/* ═══ 3. COMPREHENSIVE MULTI-PAGE FOOTER ═══ */}
-      <footer className="relative z-10 border-t border-white/10 bg-[#020408] pt-16 pb-12 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-6xl mx-auto space-y-16">
-          
-          <div className="glass-card p-8 sm:p-12 rounded-3xl border border-white/15 bg-gradient-to-r from-violet-950/40 via-[#070b18] to-[#04060d] flex flex-col md:flex-row items-center justify-between gap-8 shadow-2xl relative overflow-hidden">
-            <div className="absolute top-0 right-0 w-96 h-96 bg-violet-600/15 rounded-full blur-3xl pointer-events-none" />
-
-            <div className="max-w-xl text-center md:text-left relative z-10">
-              <span className="font-mono text-xs uppercase tracking-widest text-violet-400 font-semibold block mb-2">READY TO CONNECT</span>
-              <h2 className="font-heading font-extrabold text-2xl sm:text-4xl text-white tracking-tight">
-                Let&apos;s build something <span className="gradient-text">meaningful.</span>
+      {/* ═══ 3. FOOTER ═══ */}
+      <footer className="relative z-10 border-t border-[#eef0f5]/8 bg-[#07080d] pt-12 pb-12 px-4 sm:px-6">
+        <div className="max-w-6xl mx-auto space-y-12">
+          {/* Contact & View Switcher Row */}
+          <div className="ink-panel p-6 sm:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+            <div className="max-w-xl space-y-2">
+              <span className="font-mono text-xs text-[#60a5fa] block">Direct contact</span>
+              <h2 className="font-heading font-medium text-2xl sm:text-[28px] text-[#eef0f5] tracking-[-0.02em]">
+                Start a conversation
               </h2>
-              <p className="text-slate-400 text-xs sm:text-sm mt-2 leading-relaxed">
-                Open to opportunities, collaborations, innovative ideas, and meaningful conversations.
+              <p className="text-sm text-[#a3a9b8] leading-relaxed">
+                Open to software engineering internships, AI projects, and campus cloud collaborations.
               </p>
             </div>
 
-            <div className="flex flex-wrap items-center justify-center gap-3.5 relative z-10">
+            <div className="flex flex-wrap items-center gap-3">
               <button
+                type="button"
                 onClick={() => navigateTo('/contact')}
-                className="cta-primary px-7 py-3 rounded-full text-xs sm:text-sm font-bold shadow-xl shadow-violet-600/35"
+                className="cta-primary h-11 px-5 text-sm cursor-pointer"
               >
-                Get in touch →
+                <span>Get in touch</span>
+                <UiIcon name="arrow-right" />
               </button>
               <a
                 href={`mailto:${personalInfo.email}`}
-                className="cta-secondary px-7 py-3 rounded-full text-xs sm:text-sm font-semibold hover:border-violet-500/50"
+                className="cta-secondary h-11 px-5 text-sm"
               >
-                Email me
+                <span>Email me</span>
               </a>
             </div>
           </div>
 
-          <div className="glass-card p-6 sm:p-7 rounded-3xl border border-white/10 bg-[#050814]/90 flex flex-col sm:flex-row items-center justify-between gap-4">
-            <div className="flex items-center gap-3.5">
-              <div className={`w-12 h-12 rounded-2xl flex items-center justify-center text-2xl border transition-all ${
-                isRecruiter
-                  ? 'bg-amber-500/20 border-amber-500/40 text-amber-400 shadow-lg shadow-amber-500/20'
-                  : 'bg-emerald-500/15 border-emerald-500/30 text-emerald-400 shadow-lg shadow-emerald-500/20'
-              }`}>
-                {isRecruiter ? '💼' : '🟢'}
+          <div className="ink-card p-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+            <div className="flex items-center gap-3">
+              <div className="w-10 h-10 rounded-lg bg-[#1a1e28] border border-[#eef0f5]/8 flex items-center justify-center text-[#a3a9b8]">
+                <UiIcon name={isRecruiter ? 'briefcase' : 'layers'} className="w-4 h-4" />
               </div>
               <div>
-                <div className="flex items-center gap-2">
-                  <h3 className="font-heading font-bold text-sm sm:text-base text-white">
-                    {isRecruiter ? 'Recruiter Mode Active' : 'Normal Portfolio Mode'}
-                  </h3>
-                  <span className={`font-mono text-[10px] uppercase font-bold px-2 py-0.5 rounded-full border ${
-                    isRecruiter
-                      ? 'bg-amber-500/15 border-amber-500/30 text-amber-300'
-                      : 'bg-emerald-500/15 border-emerald-500/30 text-emerald-300'
-                  }`}>
-                    {isRecruiter ? '🟠 Orange Mode' : '🟢 Green Mode'}
-                  </span>
-                </div>
-                <p className="text-slate-400 text-xs mt-0.5">
+                <h3 className="font-heading font-medium text-sm text-[#eef0f5]">
+                  {isRecruiter ? 'Recruiter summary active' : 'Full portfolio view'}
+                </h3>
+                <p className="text-xs text-[#838b9f]">
                   {isRecruiter
-                    ? 'Highlighting professional summary, skills matrix, verified credentials, and fast contact links.'
-                    : 'Displaying complete interactive animations, bento storytelling, and deep project case studies.'}
+                    ? 'Condensed candidate summary with credentials and direct contact routes'
+                    : 'Includes complete interactive case studies and credential timeline'}
                 </p>
               </div>
             </div>
 
             <button
+              type="button"
               onClick={() => navigateTo(isRecruiter ? '/' : '/recruiter')}
               className={`mode-pill ${isRecruiter ? 'mode-pill-recruiter' : 'mode-pill-normal'} whitespace-nowrap`}
-              title={isRecruiter ? "Switch to Normal Mode" : "Switch to Recruiter Mode"}
             >
-              {isRecruiter ? 'Switch to Normal Mode 🟢' : 'Switch to Recruiter Mode 💼'}
+              {isRecruiter ? 'Switch to portfolio view' : 'Switch to recruiter view'}
             </button>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-8 pt-4">
-            <div className="space-y-4">
+          {/* 4-Column Hairline Sitemap */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 pt-4">
+            <div className="space-y-3">
               <div className="flex items-center gap-3">
-                <Monogram size={38} />
+                <Monogram size={32} />
                 <div>
-                  <h3 className="font-heading font-extrabold text-base text-white">Mohit Mundke</h3>
-                  <p className="font-mono text-xs text-violet-400 font-semibold">AI &amp; Data Science Student</p>
+                  <h3 className="font-heading font-medium text-sm text-[#eef0f5]">Mohit Mundke</h3>
+                  <p className="font-mono text-xs text-[#838b9f]">AI &amp; Data Science · Pune</p>
                 </div>
               </div>
-              <p className="text-slate-400 text-xs sm:text-sm leading-relaxed">
-                Passionate about AI, software development, innovation, and building meaningful digital experiences through technology.
+              <p className="text-xs text-[#a3a9b8] leading-relaxed">
+                Undergraduate building practical web applications, soil monitoring tools, and campus cloud programs.
               </p>
-              <div className="pt-2">
-                <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-300 text-[11px] font-mono font-medium">
-                  <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
-                  Available for Opportunities
-                </span>
-              </div>
             </div>
 
             <div>
-              <span className="font-mono text-xs uppercase tracking-[0.2em] text-violet-400 font-bold block mb-4">
-                EXPLORE
+              <span className="text-xs font-medium text-[#eef0f5] block mb-4">
+                Pages
               </span>
-              <ul className="space-y-2.5 text-xs text-slate-400 font-medium">
+              <ul className="space-y-2 text-[13px] text-[#a3a9b8]">
                 {navItems.map((link) => (
                   <li key={link.id}>
                     <button
+                      type="button"
                       onClick={() => navigateTo(link.id)}
-                      className="hover:text-white hover:translate-x-1 inline-flex items-center gap-1.5 transition-all duration-200 group text-left"
+                      className="hover:text-[#eef0f5] inline-flex items-center gap-1.5 transition-colors text-left cursor-pointer"
                     >
-                      <span className="text-violet-500 opacity-0 group-hover:opacity-100 transition-opacity font-bold">▸</span>
                       <span>{link.label}</span>
-                      {link.isAws && <AwsLogo className="w-3.5 h-3.5 ml-1 inline-block shrink-0" />}
+                      {link.isAws && <AwsLogo className="w-3.5 h-3.5 shrink-0" />}
                     </button>
                   </li>
                 ))}
@@ -6342,18 +6370,18 @@ function App() {
             </div>
 
             <div>
-              <span className="font-mono text-xs uppercase tracking-[0.2em] text-violet-400 font-bold block mb-4">
-                CONNECT
+              <span className="text-xs font-medium text-[#eef0f5] block mb-4">
+                Profiles
               </span>
-              <ul className="space-y-3 text-xs text-slate-400 font-medium">
+              <ul className="space-y-2.5 text-[13px] text-[#a3a9b8]">
                 <li>
                   <a
                     href={personalInfo.social.linkedin}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-center gap-2.5 hover:text-blue-400 hover:translate-x-1 transition-all"
+                    className="inline-flex items-center gap-2.5 hover:text-[#eef0f5] transition-colors"
                   >
-                    <span className="w-7 h-7 rounded-lg bg-blue-600/15 border border-blue-500/30 flex items-center justify-center text-blue-400 text-xs">in</span>
+                    <UiIcon name="arrow-up-right" className="w-4 h-4 text-[#838b9f]" />
                     <span>LinkedIn</span>
                   </a>
                 </li>
@@ -6362,9 +6390,9 @@ function App() {
                     href={personalInfo.social.github}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-center gap-2.5 hover:text-white hover:translate-x-1 transition-all"
+                    className="inline-flex items-center gap-2.5 hover:text-[#eef0f5] transition-colors"
                   >
-                    <span className="w-7 h-7 rounded-lg bg-white/10 border border-white/20 flex items-center justify-center text-white text-xs">🐙</span>
+                    <UiIcon name="code" className="w-4 h-4 text-[#838b9f]" />
                     <span>GitHub</span>
                   </a>
                 </li>
@@ -6373,9 +6401,9 @@ function App() {
                     href={personalInfo.social.instagram}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-center gap-2.5 hover:text-pink-400 hover:translate-x-1 transition-all"
+                    className="inline-flex items-center gap-2.5 hover:text-[#eef0f5] transition-colors"
                   >
-                    <span className="w-7 h-7 rounded-lg bg-pink-600/15 border border-pink-500/30 flex items-center justify-center text-pink-400 text-xs">📸</span>
+                    <UiIcon name="arrow-up-right" className="w-4 h-4 text-[#838b9f]" />
                     <span>Instagram</span>
                   </a>
                 </li>
@@ -6384,137 +6412,121 @@ function App() {
                     href={personalInfo.social.whatsapp}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-center gap-2.5 text-emerald-400 hover:text-emerald-300 hover:translate-x-1 transition-all group font-semibold"
+                    className="inline-flex items-center gap-2.5 hover:text-[#eef0f5] transition-colors"
                   >
-                    <span className="w-7 h-7 rounded-lg bg-emerald-600/20 border border-emerald-500/40 flex items-center justify-center text-emerald-300 text-xs shadow-sm shadow-emerald-500/30">💬</span>
-                    <span>WhatsApp (+91 9767969701)</span>
+                    <UiIcon name="message" className="w-4 h-4 text-[#838b9f]" />
+                    <span>WhatsApp ({personalInfo.phone})</span>
                   </a>
                 </li>
               </ul>
             </div>
 
             <div>
-              <span className="font-mono text-xs uppercase tracking-[0.2em] text-violet-400 font-bold block mb-4">
-                GET IN TOUCH
+              <span className="text-xs font-medium text-[#eef0f5] block mb-4">
+                Contact info
               </span>
-              <ul className="space-y-3 text-xs text-slate-400 font-medium">
+              <ul className="space-y-3 text-xs text-[#a3a9b8]">
                 <li className="flex items-start gap-2.5">
-                  <span className="text-base mt-0.5">📧</span>
+                  <UiIcon name="mail" className="w-4 h-4 text-[#838b9f] mt-0.5" />
                   <div>
-                    <span className="block text-[10px] font-mono uppercase text-slate-400">Email</span>
-                    <a href={`mailto:${personalInfo.email}`} className="text-slate-300 hover:text-violet-400 break-all transition-colors font-mono">
+                    <span className="block text-[11px] text-[#838b9f]">Email</span>
+                    <a href={`mailto:${personalInfo.email}`} className="text-[#eef0f5] hover:text-[#60a5fa] break-all transition-colors font-mono">
                       {personalInfo.email}
                     </a>
                   </div>
                 </li>
                 <li className="flex items-start gap-2.5">
-                  <span className="text-base mt-0.5">📱</span>
+                  <UiIcon name="phone" className="w-4 h-4 text-[#838b9f] mt-0.5" />
                   <div>
-                    <span className="block text-[10px] font-mono uppercase text-slate-400">Phone</span>
-                    <a href={`tel:${personalInfo.phone}`} className="text-slate-300 hover:text-violet-400 transition-colors font-mono">
+                    <span className="block text-[11px] text-[#838b9f]">Phone</span>
+                    <a href={`tel:${personalInfo.phone}`} className="text-[#eef0f5] hover:text-[#60a5fa] transition-colors font-mono">
                       {personalInfo.phone}
                     </a>
                   </div>
                 </li>
                 <li className="flex items-start gap-2.5">
-                  <span className="text-base mt-0.5">💬</span>
+                  <UiIcon name="file" className="w-4 h-4 text-[#838b9f] mt-0.5" />
                   <div>
-                    <span className="block text-[10px] font-mono uppercase text-slate-400">WhatsApp</span>
-                    <a href={personalInfo.social.whatsapp} target="_blank" rel="noopener noreferrer" className="text-emerald-400 hover:underline transition-colors font-mono">
-                      Chat on WhatsApp
+                    <span className="block text-[11px] text-[#838b9f]">Resume</span>
+                    <a href={getResumePdfSrc()} target="_blank" download="Mohit-Mundke-Resume.pdf" className="text-[#60a5fa] hover:underline font-mono">
+                      Download PDF
                     </a>
                   </div>
                 </li>
                 <li className="flex items-start gap-2.5">
-                  <span className="text-base mt-0.5">📄</span>
+                  <UiIcon name="map-pin" className="w-4 h-4 text-[#838b9f] mt-0.5" />
                   <div>
-                    <span className="block text-[10px] font-mono uppercase text-slate-400">Resume</span>
-                    <a href={getResumePdfSrc()} target="_blank" download="Mohit-Mundke-Resume.pdf" className="text-violet-400 hover:underline font-mono font-semibold">
-                      Download Resume (PDF) ↗
-                    </a>
-                  </div>
-                </li>
-                <li className="flex items-start gap-2.5">
-                  <span className="text-base mt-0.5">📍</span>
-                  <div>
-                    <span className="block text-[10px] font-mono uppercase text-slate-400">Location</span>
-                    <span className="text-slate-300 font-mono">{personalInfo.location}</span>
+                    <span className="block text-[11px] text-[#838b9f]">Location</span>
+                    <span className="text-[#eef0f5] font-mono">{personalInfo.location}</span>
                   </div>
                 </li>
               </ul>
             </div>
-
           </div>
 
-          <div className="pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-slate-400">
-            <p>© 2026 Mohit Mundke. All rights reserved.</p>
+          <div className="pt-8 sm:pr-44 border-t border-[#eef0f5]/8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs font-mono text-[#838b9f]">
+            <p>© 2026 Mohit Mundke · Pune</p>
             <button
+              type="button"
               onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-              className="px-4 py-2 rounded-xl bg-white/5 border border-white/10 text-slate-400 hover:text-white hover:bg-white/10 hover:border-violet-500/40 transition-all flex items-center gap-1.5"
+              className="h-8 px-3 rounded-lg bg-[#11141c] border border-[#eef0f5]/8 text-[#a3a9b8] hover:text-[#eef0f5] transition-colors inline-flex items-center gap-1.5 cursor-pointer"
               title="Back to top"
             >
               <span>Back to top</span>
-              <span>↑</span>
+              <UiIcon name="arrow-up" className="w-3.5 h-3.5" />
             </button>
           </div>
-
         </div>
       </footer>
 
-      {/* ═══ 4. FLOATING WHATSAPP SUPPORT BUTTON (BOTTOM LEFT) ═══ */}
-      <div className="fixed bottom-6 left-6 z-40">
-        <a
-          href={personalInfo.social.whatsapp}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="whatsapp-float-btn"
-          title="Chat with me on WhatsApp (+91 9767969701)"
-        >
-          <span className="text-base">💬</span>
-          <span className="hidden sm:inline">Chat on WhatsApp</span>
-        </a>
-      </div>
-
-      {/* ═══ 5. FLOATING AI ASSISTANT WIDGET (BOTTOM RIGHT) ═══ */}
-      <div className="fixed bottom-6 right-6 z-50">
+      {/* ═══ 4. QUIET FLOATING PORTFOLIO ASSISTANT (BOTTOM RIGHT) ═══ */}
+      <div className="fixed bottom-6 right-6 z-40">
         {!aiOpen && (
           <button
+            type="button"
             onClick={() => setAiOpen(true)}
-            className="flex items-center gap-2.5 px-4 py-3 rounded-full bg-gradient-to-r from-violet-600 to-blue-600 text-white font-bold text-xs shadow-2xl shadow-violet-600/40 hover:scale-105 transition-all"
+            className="h-10 px-4 rounded-lg bg-[#1a1e28] border border-[#eef0f5]/12 text-[#eef0f5] text-xs font-medium inline-flex items-center gap-2 shadow-lg shadow-black/50 hover:border-[#eef0f5]/24 transition-colors cursor-pointer"
           >
-            <span>✨ Ask Mohit</span>
-            <span className="w-2 h-2 rounded-full bg-emerald-400 animate-ping" />
+            <UiIcon name="terminal" className="w-4 h-4 text-[#60a5fa]" />
+            <span>Ask about Mohit</span>
           </button>
         )}
 
         {aiOpen && (
-          <div className="w-80 sm:w-96 rounded-2xl glass-card border border-white/20 p-4 shadow-2xl bg-[#070b18]/95 flex flex-col h-[450px]">
-            <div className="flex items-center justify-between pb-3 border-b border-white/10">
-              <div className="flex items-center gap-2">
-                <span className="text-lg">🤖</span>
+          <div className="w-80 sm:w-96 rounded-xl border border-[#eef0f5]/12 p-4 shadow-2xl shadow-black/70 bg-[#11141c] flex flex-col h-[440px]">
+            <div className="flex items-center justify-between pb-3 border-b border-[#eef0f5]/8">
+              <div className="flex items-center gap-2.5">
+                <UiIcon name="terminal" className="w-4 h-4 text-[#60a5fa]" />
                 <div>
-                  <p className="font-heading font-bold text-xs text-white">Ask Mohit&apos;s AI Assistant</p>
-                  <p className="text-[10px] text-emerald-400 font-mono">● Online &amp; Ready</p>
+                  <p className="font-heading font-medium text-xs text-[#eef0f5]">Portfolio Q&amp;A</p>
+                  <p className="text-[11px] text-[#838b9f] font-mono">Local knowledge index</p>
                 </div>
               </div>
-              <button onClick={() => setAiOpen(false)} className="text-slate-400 hover:text-white text-xs p-1">✕</button>
+              <button
+                type="button"
+                onClick={() => setAiOpen(false)}
+                className="text-[#838b9f] hover:text-[#eef0f5] p-1 cursor-pointer"
+                aria-label="Close assistant"
+              >
+                <UiIcon name="x" className="w-4 h-4" />
+              </button>
             </div>
 
-            <div className="flex flex-wrap gap-1.5 py-2 border-b border-white/5 text-[10px]">
-              <button onClick={() => handleAiSend('Tell me about your AWS Journey and SBG Leader role')} className="px-2 py-1 rounded bg-amber-500/10 hover:bg-amber-500/20 text-amber-300 border border-amber-500/30 flex items-center gap-1 font-medium"><AwsLogo className="w-3 h-3" /> AWS Journey?</button>
-              <button onClick={() => handleAiSend('Tell me about your Google Ambassador role')} className="px-2 py-1 rounded bg-white/5 hover:bg-white/10 text-slate-300">GSA Silver?</button>
-              <button onClick={() => handleAiSend('What is FocusNext Wellness?')} className="px-2 py-1 rounded bg-white/5 hover:bg-white/10 text-slate-300">FocusNext?</button>
-              <button onClick={() => handleAiSend('What is your education background?')} className="px-2 py-1 rounded bg-white/5 hover:bg-white/10 text-slate-300">Education?</button>
+            <div className="flex flex-wrap gap-1.5 py-2 border-b border-[#eef0f5]/8 text-[11px]">
+              <button type="button" onClick={() => handleAiSend('Tell me about your AWS Journey and SBG Leader role')} className="px-2 py-1 rounded-md bg-[#1a1e28] hover:bg-[#222734] text-[#fbbf24] border border-[#eef0f5]/8 inline-flex items-center gap-1 cursor-pointer"><AwsLogo className="w-3 h-3" /> AWS Journey</button>
+              <button type="button" onClick={() => handleAiSend('Tell me about your Google Ambassador role')} className="px-2 py-1 rounded-md bg-[#1a1e28] hover:bg-[#222734] text-[#a3a9b8] border border-[#eef0f5]/8 cursor-pointer">GSA Silver</button>
+              <button type="button" onClick={() => handleAiSend('What is FocusNext Wellness?')} className="px-2 py-1 rounded-md bg-[#1a1e28] hover:bg-[#222734] text-[#a3a9b8] border border-[#eef0f5]/8 cursor-pointer">FocusNext</button>
+              <button type="button" onClick={() => handleAiSend('What is your education background?')} className="px-2 py-1 rounded-md bg-[#1a1e28] hover:bg-[#222734] text-[#a3a9b8] border border-[#eef0f5]/8 cursor-pointer">Education</button>
             </div>
 
             <div className="flex-1 overflow-y-auto py-3 space-y-2.5 text-xs">
               {aiMessages.map((msg, i) => (
                 <div key={i} className={`flex ${msg.role === 'user' ? 'justify-end' : 'justify-start'}`}>
                   <div
-                    className={`max-w-[85%] p-2.5 rounded-xl ${
+                    className={`max-w-[85%] p-2.5 rounded-lg ${
                       msg.role === 'user'
-                        ? 'bg-violet-600 text-white font-medium rounded-tr-none'
-                        : 'bg-white/5 border border-white/10 text-slate-300 rounded-tl-none leading-relaxed'
+                        ? 'bg-[#eef0f5] text-[#0b0d14] font-medium'
+                        : 'bg-[#0b0d14] border border-[#eef0f5]/8 text-[#a3a9b8] leading-relaxed'
                     }`}
                   >
                     {msg.text}
@@ -6523,18 +6535,19 @@ function App() {
               ))}
             </div>
 
-            <div className="pt-2.5 border-t border-white/10 flex gap-2">
+            <div className="pt-2.5 border-t border-[#eef0f5]/8 flex gap-2">
               <input
                 type="text"
                 value={aiInput}
                 onChange={(e) => setAiInput(e.target.value)}
                 onKeyDown={(e) => e.key === 'Enter' && handleAiSend()}
-                placeholder="Ask about skills, education, projects..."
-                className="flex-1 bg-white/5 border border-white/10 rounded-lg px-3 py-2 text-xs text-white placeholder-slate-500 focus:outline-none focus:border-violet-500"
+                placeholder="Ask about projects, education, AWS"
+                className="flex-1 bg-[#0b0d14] border border-[#eef0f5]/8 rounded-lg px-3 py-2 text-xs text-[#eef0f5] placeholder-[#838b9f] focus:outline-none focus:border-[#3b82f6]"
               />
               <button
+                type="button"
                 onClick={() => handleAiSend()}
-                className="px-3.5 py-2 bg-gradient-to-r from-violet-600 to-blue-600 text-white font-bold rounded-lg text-xs hover:brightness-110"
+                className="cta-primary px-3.5 py-2 text-xs cursor-pointer"
               >
                 Send
               </button>
