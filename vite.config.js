@@ -4,8 +4,27 @@ import tailwindcss from '@tailwindcss/vite';
 import path from 'path';
 import fs from 'fs';
 import { fileURLToPath } from 'url';
+import contactHandler from './api/contact.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
+
+function contactApiPlugin() {
+  const attach = (middlewares) => {
+    middlewares.use('/api/contact', (req, res, next) => {
+      if (req.url && req.url !== '/' && !req.url.startsWith('/?')) return next();
+      return contactHandler(req, res);
+    });
+  };
+  return {
+    name: 'contact-api-middleware',
+    configureServer(server) {
+      attach(server.middlewares);
+    },
+    configurePreviewServer(server) {
+      attach(server.middlewares);
+    }
+  };
+}
 
 function copyStaticAssetsPlugin() {
   return {
@@ -47,6 +66,7 @@ export default defineConfig({
     react(),
     tailwindcss(),
     copyStaticAssetsPlugin(),
+    contactApiPlugin(),
   ],
   build: {
     target: 'es2022',

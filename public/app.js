@@ -236,6 +236,137 @@ function UiIcon({ name, className = "w-4 h-4 shrink-0" }) {
           <line x1="4" x2="20" y1="18" y2="18" />
         </svg>
       );
+    case 'arrow-left':
+      return (
+        <svg {...props}>
+          <path d="M19 12H5" />
+          <path d="m12 19-7-7 7-7" />
+        </svg>
+      );
+    case 'arrow-down':
+      return (
+        <svg {...props}>
+          <path d="M12 5v14" />
+          <path d="m19 12-7 7-7-7" />
+        </svg>
+      );
+    case 'check':
+      return (
+        <svg {...props}>
+          <path d="M20 6 9 17l-5-5" />
+        </svg>
+      );
+    case 'calendar':
+      return (
+        <svg {...props}>
+          <path d="M8 2v4" />
+          <path d="M16 2v4" />
+          <rect width="18" height="18" x="3" y="4" rx="2" />
+          <path d="M3 10h18" />
+        </svg>
+      );
+    case 'users':
+      return (
+        <svg {...props}>
+          <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+          <circle cx="9" cy="7" r="4" />
+          <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+          <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+        </svg>
+      );
+    case 'building':
+      return (
+        <svg {...props}>
+          <rect width="16" height="20" x="4" y="2" rx="2" ry="2" />
+          <path d="M9 22v-4h6v4" />
+          <path d="M8 6h.01" />
+          <path d="M16 6h.01" />
+          <path d="M12 6h.01" />
+          <path d="M12 10h.01" />
+          <path d="M12 14h.01" />
+          <path d="M16 10h.01" />
+          <path d="M16 14h.01" />
+          <path d="M8 10h.01" />
+          <path d="M8 14h.01" />
+        </svg>
+      );
+    case 'cloud':
+      return (
+        <svg {...props}>
+          <path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z" />
+        </svg>
+      );
+    case 'cpu':
+      return (
+        <svg {...props}>
+          <rect width="16" height="16" x="4" y="4" rx="2" />
+          <rect width="6" height="6" x="9" y="9" rx="1" />
+          <path d="M15 2v2" />
+          <path d="M15 20v2" />
+          <path d="M2 15h2" />
+          <path d="M2 9h2" />
+          <path d="M20 15h2" />
+          <path d="M20 9h2" />
+          <path d="M9 2v2" />
+          <path d="M9 20v2" />
+        </svg>
+      );
+    case 'globe':
+      return (
+        <svg {...props}>
+          <circle cx="12" cy="12" r="10" />
+          <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" />
+          <path d="M2 12h20" />
+        </svg>
+      );
+    case 'camera':
+      return (
+        <svg {...props}>
+          <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z" />
+          <circle cx="12" cy="13" r="3" />
+        </svg>
+      );
+    case 'download':
+      return (
+        <svg {...props}>
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+          <polyline points="7 10 12 15 17 10" />
+          <line x1="12" x2="12" y1="15" y2="3" />
+        </svg>
+      );
+    case 'search':
+      return (
+        <svg {...props}>
+          <circle cx="11" cy="11" r="8" />
+          <path d="m21 21-4.3-4.3" />
+        </svg>
+      );
+    case 'target':
+      return (
+        <svg {...props}>
+          <circle cx="12" cy="12" r="10" />
+          <circle cx="12" cy="12" r="6" />
+          <circle cx="12" cy="12" r="2" />
+        </svg>
+      );
+    case 'book':
+      return (
+        <svg {...props}>
+          <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20" />
+        </svg>
+      );
+    case 'shield':
+      return (
+        <svg {...props}>
+          <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+        </svg>
+      );
+    case 'heart':
+      return (
+        <svg {...props}>
+          <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+        </svg>
+      );
     default:
       return null;
   }
@@ -245,9 +376,9 @@ const statsData = [
   {
     icon: <UiIcon name="folder" />,
     iconName: 'folder',
-    value: '3',
+    value: '9+',
     label: 'Shipped projects',
-    desc: 'Built & deployed',
+    desc: 'Repos & live builds',
     color: 'blue',
     route: '/projects'
   },
@@ -292,89 +423,89 @@ const statsData = [
 
 const coreBeliefs = [
   {
-    icon: '💡',
-    title: 'Purpose-Driven Software',
-    desc: 'Technology is at its finest when it solves real human friction, increases wellness, and simplifies complex workflows.'
+    icon: 'target',
+    title: 'Purpose-driven software',
+    desc: 'Technology is at its best when it solves real human friction, protects focus, and simplifies everyday engineering workflows.'
   },
   {
-    icon: '🤝',
-    title: 'Community Empowerment',
-    desc: 'True engineering leadership is about lifting peers, sharing knowledge openly, and fostering collaborative developer ecosystems.'
+    icon: 'users',
+    title: 'Community empowerment',
+    desc: 'Engineering leadership means lifting peers, sharing technical documentation openly, and running collaborative developer sessions.'
   },
   {
-    icon: '⚡',
-    title: 'Adaptive Curiosity',
-    desc: 'The tech landscape evolves rapidly. Embracing AI fundamentals and staying curious is how we build future-ready solutions.'
+    icon: 'cpu',
+    title: 'Adaptive curiosity',
+    desc: 'Computer science shifts quickly. Grounding AI workflows in strong systems fundamentals is how durable tools get built.'
   }
 ];
 
 const skillCategories = [
   {
     id: 'programming',
-    title: 'Programming Languages',
-    desc: 'Core languages for algorithmic thinking, system development, and data workflows.',
+    title: 'Programming languages',
+    desc: 'Core languages for algorithmic problem solving, application logic, and data workflows.',
     skills: [
-      { name: 'Python', tag: 'AI, ML, Backend & Scripting', level: 'Advanced', icon: '🐍' },
-      { name: 'Java', tag: 'OOP & Application Logic', level: 'Intermediate', icon: '☕' },
-      { name: 'C / C++', tag: 'System Fundamentals & DSA', level: 'Intermediate', icon: '⚡' },
-      { name: 'JavaScript (ES6+)', tag: 'Modern Web & Async', level: 'Proficient', icon: '📜' }
+      { name: 'Python', tag: 'AI, ML, backend & scripting', level: 'Advanced', icon: 'code' },
+      { name: 'Java', tag: 'OOP & application logic', level: 'Intermediate', icon: 'code' },
+      { name: 'C / C++', tag: 'System fundamentals & DSA', level: 'Intermediate', icon: 'terminal' },
+      { name: 'JavaScript (ES6+)', tag: 'Modern web & async', level: 'Proficient', icon: 'code' }
     ]
   },
   {
     id: 'web',
-    title: 'Web Development',
-    desc: 'Modern frontend & full-stack technologies for interactive user interfaces.',
+    title: 'Web development',
+    desc: 'Modern frontend and full-stack technologies for accessible, responsive interfaces.',
     skills: [
-      { name: 'HTML5 & CSS3', tag: 'Semantic Layouts & Styling', level: 'Advanced', icon: '🌐' },
-      { name: 'Tailwind CSS', tag: 'Utility-First Modern Design', level: 'Advanced', icon: '🎨' },
-      { name: 'React', tag: 'Component Architecture & Hooks', level: 'Proficient', icon: '⚛️' },
-      { name: 'REST APIs', tag: 'Client-Server Communication', level: 'Proficient', icon: '🔌' }
+      { name: 'HTML5 & CSS3', tag: 'Semantic layouts & styling', level: 'Advanced', icon: 'globe' },
+      { name: 'Tailwind CSS', tag: 'Utility-first design systems', level: 'Advanced', icon: 'layers' },
+      { name: 'React', tag: 'Component architecture & hooks', level: 'Proficient', icon: 'layers' },
+      { name: 'REST APIs', tag: 'Client-server integration', level: 'Proficient', icon: 'terminal' }
     ]
   },
   {
     id: 'ai-data',
     title: 'AI & Data Science',
-    desc: 'Intelligent models, generative AI integrations, and exploratory data analysis.',
+    desc: 'Applied machine learning models, generative AI integrations, and data analysis.',
     skills: [
-      { name: 'Artificial Intelligence', tag: 'Foundations & Architecture', level: 'Specialization', icon: '🧠' },
-      { name: 'Machine Learning', tag: 'Supervised/Unsupervised Basics', level: 'Intermediate', icon: '📈' },
-      { name: 'Data Science & Analytics', tag: 'Insights, EDA & Statistics', level: 'Proficient', icon: '📊' },
-      { name: 'Google Gemini AI', tag: 'GenAI & Prompt Engineering', level: 'Advanced', icon: '✨' }
+      { name: 'Artificial Intelligence', tag: 'Foundations & workflows', level: 'Specialization', icon: 'cpu' },
+      { name: 'Machine Learning', tag: 'Supervised & unsupervised basics', level: 'Intermediate', icon: 'target' },
+      { name: 'Data Science & Analytics', tag: 'Insights, EDA & statistics', level: 'Proficient', icon: 'layers' },
+      { name: 'Google Gemini AI', tag: 'GenAI & prompt engineering', level: 'Advanced', icon: 'cpu' }
     ]
   },
   {
     id: 'tools',
-    title: 'Tools & Platforms',
-    desc: 'Essential developer tools, version control, and cloud developer platforms.',
+    title: 'Tools & platforms',
+    desc: 'Developer workflows, version control, and cloud developer environments.',
     skills: [
-      { name: 'Git & GitHub', tag: 'Version Control & Open Source', level: 'Advanced', icon: '🐙' },
-      { name: 'VS Code', tag: 'Primary Development Environment', level: 'Advanced', icon: '💻' },
-      { name: 'Google Tech Tools', tag: 'Workspace & AI Developer Tools', level: 'Advanced', icon: '🛠️' },
-      { name: 'AI Developer Utilities', tag: 'Workflow Acceleration', level: 'Proficient', icon: '⚡' }
+      { name: 'Git & GitHub', tag: 'Version control & open source', level: 'Advanced', icon: 'code' },
+      { name: 'VS Code', tag: 'Primary development environment', level: 'Advanced', icon: 'terminal' },
+      { name: 'Google Tech Tools', tag: 'Workspace & AI developer tools', level: 'Advanced', icon: 'globe' },
+      { name: 'AI developer utilities', tag: 'Workflow acceleration', level: 'Proficient', icon: 'cpu' }
     ]
   },
   {
     id: 'leadership',
-    title: 'Professional & Leadership Skills',
-    desc: 'Community building, public speaking, team coordination, and event execution.',
+    title: 'Leadership & collaboration',
+    desc: 'Community building, technical sessions, team coordination, and event execution.',
     skills: [
-      { name: 'Leadership', tag: 'Google Ambassador & Community Lead', level: 'Key Strength', icon: '🏆' },
-      { name: 'Public Speaking', tag: 'Technical Sessions & Workshops', level: 'Key Strength', icon: '🎤' },
-      { name: 'Event Management', tag: 'Fund My Crazy, Glow-up Night', level: 'Proven Track Record', icon: '📅' },
-      { name: 'Community Building', tag: 'Peer Mentoring & Tech Advocacy', level: 'Passion', icon: '🤝' },
-      { name: 'Teamwork & Problem Solving', tag: 'Collaborative Engineering', level: 'Core Quality', icon: '🧩' }
+      { name: 'Leadership', tag: 'AWS SBG & Google Ambassador', level: 'Core role', icon: 'award' },
+      { name: 'Public speaking', tag: 'Technical sessions & workshops', level: 'Active', icon: 'users' },
+      { name: 'Event management', tag: 'Fund My Crazy, Career Glow-up Night', level: 'Delivered', icon: 'calendar' },
+      { name: 'Community building', tag: 'Peer mentoring & advocacy', level: 'Active', icon: 'users' },
+      { name: 'Problem solving', tag: 'Collaborative engineering', level: 'Core quality', icon: 'target' }
     ]
   },
   {
     id: 'cloud',
-    title: 'Cloud Computing & AWS',
-    desc: 'Foundational cloud concepts, core AWS services, and distributed architectures.',
+    title: 'Cloud computing & AWS',
+    desc: 'Cloud infrastructure concepts, core AWS services, and architecture fundamentals.',
     skills: [
-      { name: 'AWS Cloud Fundamentals', tag: 'Global Infrastructure & Virtualization', level: 'Intermediate', icon: '☁️' },
-      { name: 'Amazon EC2 & S3', tag: 'Compute & Scalable Object Storage', level: 'Hands-on', icon: '📦' },
-      { name: 'AWS IAM & Security', tag: 'Access Management & Policies', level: 'Hands-on', icon: '🔐' },
-      { name: 'AWS Lambda & Serverless', tag: 'Event-Driven Functions', level: 'Learning', icon: '⚡' },
-      { name: 'Cloud Architecture Basics', tag: 'High Availability & Fault Tolerance', level: 'Foundational', icon: '🏛️' }
+      { name: 'AWS Cloud Fundamentals', tag: 'Global infrastructure & virtualization', level: 'Intermediate', icon: 'cloud' },
+      { name: 'Amazon EC2 & S3', tag: 'Compute & object storage', level: 'Hands-on', icon: 'cloud' },
+      { name: 'AWS IAM & Security', tag: 'Access control & policies', level: 'Hands-on', icon: 'shield' },
+      { name: 'AWS Lambda & Serverless', tag: 'Event-driven functions', level: 'Learning', icon: 'cpu' },
+      { name: 'Cloud architecture basics', tag: 'High availability & fault tolerance', level: 'Foundational', icon: 'building' }
     ]
   }
 ];
@@ -384,7 +515,7 @@ const experienceData = [
     role: 'Student Builder Group Leader',
     company: 'AWS Student Builder Group, DYPCOEI',
     period: 'AY 2026–2027 · Active',
-    type: 'Leadership & Technical Community',
+    type: 'Leadership & technical community',
     badge: 'Student Builder Leader',
     badgeColor: 'amber',
     icon: 'aws',
@@ -398,19 +529,19 @@ const experienceData = [
     ],
     skills: ['AWS Fundamentals', 'Community Leadership', 'Cloud Architecture', 'Core Team Governance', 'Technical Workshops', 'Peer Mentoring'],
     ctaRoute: '/aws-journey',
-    ctaText: 'Explore Dedicated AWS Journey →'
+    ctaText: 'Explore Dedicated AWS Journey'
   },
   {
     role: 'Google Student Ambassador (GID: 5314)',
     company: 'Google',
     period: 'May 2026 – Present',
-    type: 'Leadership & Community Advocacy',
+    type: 'Leadership & community advocacy',
     badge: 'Silver Badge Ambassador (The Navigator)',
-    badgeColor: 'blue',
-    icon: '🏆',
+    badgeColor: 'teal',
+    icon: 'award',
     description: 'Leading technology awareness initiatives, organizing campus technical sessions on Google Gemini AI and modern developer tools, and driving student engagement through collaborative workshops.',
     responsibilities: [
-      'Spearheaded impactful campus initiatives including "Fund My Crazy" and "Career Glow-up Night".',
+      'Spearheaded campus initiatives including Fund My Crazy and Career Glow-up Night.',
       'Conducted hands-on student sessions exploring Google Gemini AI applications and prompt engineering.',
       'Represented the campus developer community to empower peers with modern technical skills.'
     ],
@@ -419,11 +550,11 @@ const experienceData = [
   {
     role: 'Full Stack Development Intern',
     company: 'Thiranex',
-    period: 'Internship',
-    type: 'Technical Internship',
-    badge: 'Applied Engineering',
-    badgeColor: 'cyan',
-    icon: '💻',
+    period: '11 Aug – 10 Sept 2026',
+    type: 'Technical internship',
+    badge: 'Applied engineering',
+    badgeColor: 'teal',
+    icon: 'terminal',
     description: 'Collaborated on frontend and backend web architecture, applied practical debugging and component lifecycle best practices, and gained real-world software development lifecycle exposure.',
     responsibilities: [
       'Assisted in building responsive frontend components using modern JavaScript and CSS frameworks.',
@@ -436,10 +567,10 @@ const experienceData = [
     role: 'Active Member & Community Contributor',
     company: 'BRAIN Community',
     period: 'Active',
-    type: 'Peer Network & Tech Growth',
-    badge: 'Peer Collaboration',
-    badgeColor: 'purple',
-    icon: '🧠',
+    type: 'Peer network & tech growth',
+    badge: 'Peer collaboration',
+    badgeColor: 'neutral',
+    icon: 'users',
     description: 'Participating in collaborative tech discussions, sharing project knowledge, exploring AI/ML trends with fellow engineering peers, and supporting campus developer events.',
     responsibilities: [
       'Collaborated on hackathon ideations and peer code review sessions.',
@@ -451,108 +582,318 @@ const experienceData = [
 
 const projectsData = [
   {
-    id: 'cinematic-portal',
-    name: 'MONOLITH. // Cinematic Portal Landing Page',
-    category: 'Kinetic Editorial Audio & Physical Archive',
-    badge1: 'INTERACTIVE SCROLL & PHYSICAL DECK',
-    badge2: '⭐ EDITORIAL SHOWCASE',
+    id: 'focusnext',
+    repo: 'mohitmundke/FocusNext-Wellness',
+    year: 'Oct 2026',
+    track: 'deployed',
+    name: 'FocusNext Health (FocusNext-Wellness)',
+    category: 'Remote healthcare · Next.js & TypeScript',
+    badge1: 'Next.js 14 · Live on Vercel',
+    badge2: 'Featured build',
     featured: true,
-    tagline: 'High-end scroll-driven portal with splitting wordmark, tactile throwable release-card deck, and minimal artist roster.',
-    description: 'A dark editorial landing page built with custom scroll-linked portal physics, 60fps rAF orchestration, throwable card deck with pointer capture, and responsive typography.',
-    purpose: 'To deliver a high-fashion, award-style digital editorial experience for a boutique record label and physical edition archive.',
-    targetUsers: 'Creative directors, audiophiles, collectors, and digital design enthusiasts.',
-    problem: 'Conventional marketing websites rely on generic grid templates and lack tactile, physical delight.',
-    solution: 'Engineered an original portal interaction where two monolithic panels slide apart to uncover a full-bleed photograph while the wordmark splits and tightens tracking, complemented by a throwable vinyl release-card deck.',
-    technologies: ['Syne Display Font', 'Sora Body Font', 'Vanilla JS (ES6+)', 'Pointer Capture API', 'IntersectionObserver', 'requestAnimationFrame', 'Tailwind CSS'],
-    liveUrl: '/portal/',
-    githubUrl: 'https://github.com/mohitmundke',
+    tagline: 'Remote healthcare, live telehealth clinic, AI clinical triage, and ergonomic posture/eye wellness built with Next.js 14 and TypeScript.',
+    description: 'FocusNext Health delivers a unified typed workspace combining virtual doctor consultations, continuous vitals telemetry (BP, HR/ECG, SpO2, glucose), diagnostic EHR biomarker labs, prescription tracking, and 20-20-20 focus/eye wellness timers.',
+    purpose: 'To unify clinical remote care, medication workflows, and everyday screen-fatigue ergonomics inside one calm TypeScript interface.',
+    targetUsers: 'Patients, remote clinicians, students, and software engineers managing long screen sessions and chronic vitals.',
+    problem: 'Telehealth consultations, diagnostic lab logs, prescription refills, and developer posture/eye break routines usually live across separate disconnected apps.',
+    solution: 'Built a Next.js 14 App Router platform in strict TypeScript with Zod/React Hook Form auth, an interactive vitals and ECG hub, protocol-driven clinical triage, Web Audio alerts, and ABHA card tooling.',
+    technologies: ['Next.js 14', 'TypeScript', 'React 18', 'Tailwind CSS', 'React Hook Form', 'Zod', 'Three.js', 'Web Audio API'],
+    liveUrl: 'https://focusnextwellness.vercel.app',
+    githubUrl: 'https://github.com/mohitmundke/FocusNext-Wellness',
     hasLiveDemo: true,
-    visualIcon: '◈',
-    visualHighlight: 'Reversible Scroll Portal · Throwable Deck · Minimalist Roster',
+    visualIcon: 'heart',
+    visualHighlight: 'Live on Vercel · TypeScript strict · 15+ portal modules',
     highlights: [
-      'Signature portal stage parting on scroll to reveal full-bleed architectural photograph',
-      'Wordmark expansion, letter-spacing tightening, and bidirectional half translation',
-      'Tactile throwable release sleeve card deck with pointer capture and keyboard navigation',
-      'Minimalist hairline artist roster and responsive physical release calendar'
+      'Virtual telehealth consultation workspace with in-call clinical notes and Rx generator',
+      'Vitals dashboard tracking blood pressure, ECG heart rate, SpO2, and blood glucose',
+      'Protocol-based AI symptom triage, EHR diagnostic biomarker charts, and emergency SOS view',
+      'Integrated ergonomic focus timer, eye health 20-20-20 reminders, and posture guidance'
     ]
   },
   {
-    id: 'focusnext',
-    name: 'Wellness Healthcare (FocusNext)',
-    category: 'Remote Worker Wellness Platform · AI & Full-Stack',
-    badge1: 'AI & FULL-STACK PROJECT',
-    badge2: '⭐ FEATURED PROJECT',
+    id: 'savelq',
+    repo: 'mohitmundke/SavelQ',
+    year: 'Nov 2026',
+    track: 'deployed',
+    name: 'SaveIQ — AI Savings Goal Tracker (SavelQ)',
+    category: 'Personal finance · AI & automation',
+    badge1: 'Apps Script + FastAPI + Groq',
+    badge2: 'Live on Vercel',
     featured: true,
-    tagline: 'Intelligent digital wellness and posture assistance for engineers and remote workers.',
-    description: 'A comprehensive wellness healthcare platform engineered to combat digital eye fatigue, posture strain, and burnout during prolonged coding and screen sessions.',
-    purpose: 'To help developers, students, and remote workers maintain physical wellbeing and mental clarity during intensive screen workflows.',
-    targetUsers: 'Software engineers, AI developers, students, and digital creators working long hours.',
-    problem: 'Remote engineers and students spend 10+ continuous hours in front of screens, leading to computer vision syndrome, ergonomic posture degradation, and severe mental burnout.',
-    solution: 'FocusNext implements an intelligent 20-20-20 micro-break scheduler, ergonomic posture suggestions, hydration prompts, and wellness analytics to maintain peak energy and focus.',
-    technologies: ['React', 'Tailwind CSS', 'Python', 'FastAPI', 'Web Audio APIs', 'Local Storage State'],
-    liveUrl: 'https://github.com/mohitmundke',
-    githubUrl: 'https://github.com/mohitmundke',
+    tagline: 'AI savings discipline platform combining Groq Llama-3.3-70B coaching, Google Sheets persistence, automated Gmail audits, and PDF reporting.',
+    description: 'SaveIQ (repository: SavelQ) tracks personal savings milestones with real-time completion KPIs, behavioral pacing insights powered by Groq Cloud (Llama-3.3-70B), a Python FastAPI PDF service, and serverless Google Apps Script automation.',
+    purpose: 'To help users establish structured savings targets, monitor portfolio progress, and catch approaching deadlines automatically.',
+    targetUsers: 'Students, savers, and households planning milestone budgets for travel, devices, or emergency funds.',
+    problem: 'Static spreadsheets lack automated pacing forecasts, approaching-deadline email reminders, and tailored behavioral coaching.',
+    solution: 'Engineered a multi-mode architecture pairing a Vercel web frontend, Google Apps Script + Sheets storage with daily 8:00 AM Gmail triggers, and an optional FastAPI + ReportLab PDF microservice.',
+    technologies: ['HTML5', 'CSS3', 'JavaScript (ES6+)', 'Python', 'FastAPI', 'Google Apps Script', 'Google Sheets DB', 'Groq AI (Llama-3.3-70B)', 'ReportLab PDF'],
+    liveUrl: 'https://savel-q.vercel.app',
+    githubUrl: 'https://github.com/mohitmundke/SavelQ',
     hasLiveDemo: true,
-    visualIcon: '🧘‍♂️',
-    visualHighlight: 'Full-Stack Architecture · Remote Worker Wellness Focus',
+    visualIcon: 'layers',
+    visualHighlight: 'Live on Vercel · Groq Llama-3.3-70B · Automated Gmail audits',
     highlights: [
-      'Automated 20-20-20 ergonomic screen fatigue reminder system',
-      'Micro-break breathing and posture guidance modules',
-      'Clean glassmorphism dashboard with real-time session tracking',
-      'Zero-friction offline-first responsive web architecture'
+      'Serverless Google Apps Script controller synced with an auto-initialized Google Sheets Goals database',
+      'Optional Python FastAPI microservice (app.py) generating ReportLab PDF progress reports',
+      'Automated 8:00 AM Gmail audit trigger flagging 7-day approaching and overdue targets',
+      'Real-time discipline dashboard tracking total target, total saved, completion %, and at-risk goals'
     ]
   },
   {
     id: 'soilosync',
-    name: 'soilOsync',
-    category: 'Smart Agriculture / IoT / Sustainability',
-    badge1: 'SMART AGRICULTURE & IOT',
-    badge2: '🌱 IOT & AI PLATFORM',
+    repo: 'mohitmundke/soilOsync',
+    year: 'Aug 2026',
+    track: 'deployed',
+    name: 'soilOsync — Smart Soil Monitoring',
+    category: 'Smart agriculture · IoT & telemetry',
+    badge1: 'Smart agriculture & IoT',
+    badge2: 'IoT & AI platform',
     featured: true,
-    tagline: 'Smart soil monitoring solution designed to bring real-time soil insights into agriculture.',
-    description: 'soilOsync is a smart soil monitoring solution designed to help monitor and understand soil conditions through technology. The project focuses on making agricultural data more accessible and useful, helping users track important soil-related parameters and make better-informed decisions.',
-    shortDescription: 'A smart soil monitoring platform designed to provide real-time soil insights and support technology-driven decision-making in agriculture.',
-    purpose: 'To empower farmers, agricultural researchers, and growers with real-time soil condition data and technology-driven insights for optimal crop health and sustainable irrigation.',
+    tagline: 'Smart soil monitoring platform built with React, TypeScript, Vite, Radix UI, Recharts, and a Google Gemini agricultural assistant.',
+    description: 'soilOsync is a smart soil monitoring solution designed to help track and interpret soil conditions through structured telemetry. The project pairs analytical views with an integrated Gemini chatbox to make agricultural sensor data clearer.',
+    shortDescription: 'A smart soil monitoring platform built to provide real-time soil insights and support data-driven agricultural decisions.',
+    purpose: 'To equip farmers, researchers, and growers with clear soil telemetry for precision irrigation and sustainable field management.',
     targetUsers: 'Farmers, agronomists, precision agriculture practitioners, and sustainable farming communities.',
-    problem: 'Traditional agriculture often relies on manual estimation or delayed soil testing for moisture, temperature, and nutrient levels, leading to improper irrigation, degraded soil health, and suboptimal crop yields.',
-    solution: 'soilOsync provides a real-time smart soil monitoring platform integrating telemetry data tracking, intuitive analytics dashboards, and an intelligent AI Agricultural Assistant powered by Google Gemini.',
-    technologies: ['React', 'TypeScript', 'Vite', 'Tailwind CSS', 'Radix UI', 'Google Gemini AI', 'IoT Data Architecture'],
+    problem: 'Manual estimation or delayed lab checks for moisture, temperature, and soil parameters frequently cause over-irrigation and inconsistent crop outcomes.',
+    solution: 'soilOsync combines continuous soil condition monitoring, Recharts analytical dashboards, and an agricultural assistant powered by Google Gemini.',
+    technologies: ['React 18', 'TypeScript', 'Vite 6', 'Tailwind CSS v4', 'Radix UI', 'MUI', 'Recharts', 'Google Gemini AI'],
     liveUrl: 'https://github.com/mohitmundke/soilOsync',
     githubUrl: 'https://github.com/mohitmundke/soilOsync',
-    hasLiveDemo: true,
-    visualIcon: '🌱',
-    visualHighlight: 'Real-Time Soil Telemetry · AI Agricultural Assistant · Precision Analytics',
+    hasLiveDemo: false,
+    visualIcon: 'globe',
+    visualHighlight: 'Real-time soil telemetry · AI agricultural assistant',
     highlights: [
-      'Real-time soil parameter tracking (moisture, temperature, and soil condition metrics)',
-      'Integrated AI Agricultural Assistant powered by Google Gemini API',
-      'Modern responsive dashboard built with React, Vite, TypeScript, and Radix UI / Tailwind CSS',
-      'Data-driven decision support for precision irrigation and sustainable cultivation'
+      'Real-time soil parameter tracking (moisture, temperature, soil condition metrics)',
+      'Integrated agricultural chat assistant configurable with Google Gemini AI',
+      'Responsive TypeScript interface built with React 18, Vite 6, Radix UI, and Recharts',
+      'Decision support for targeted irrigation and sustainable cultivation'
+    ]
+  },
+  {
+    id: 'poromptwarr',
+    repo: 'mohitmundke/poromptwarr',
+    year: 'Oct 2026',
+    track: 'deployed',
+    name: 'CityPulse — Smart City & Safety Platform (poromptwarr)',
+    category: 'Civic safety · Maps & AI routing',
+    badge1: 'Express + Vite + Gemini + Leaflet',
+    badge2: 'Hackathon MVP',
+    featured: true,
+    tagline: 'Full-stack Pune exploration and safety platform combining Leaflet hazard maps, OSRM safer bypass routes, multi-place comparison, and Gemini cultural guides.',
+    description: 'CityPulse (repository: poromptwarr) unifies curated OpenStreetMap place discovery across 22+ Pune locations with citizen safety reporting, server-side Gemini severity classification, OSRM perimeter routing, and interactive heritage storytelling.',
+    purpose: 'To help tourists, new students, and budget travelers explore cities safely while evaluating cleanliness, safety, affordability, and accessibility.',
+    targetUsers: 'Tourists, relocating university students, solo travelers, and civic tech testers.',
+    problem: 'Conventional navigation maps ignore hyperlocal street lighting, crowdsourced hazard reports, accessibility ratings, and cultural heritage context.',
+    solution: 'Built a full-stack TypeScript Express + Vite application proxying @google/genai endpoints for report triage and heritage guides alongside OSRM perimeter detours around red zones.',
+    technologies: ['TypeScript', 'React', 'Express', 'Vite', 'Google Gemini (@google/genai)', 'Leaflet', 'OpenStreetMap', 'OSRM Routing'],
+    liveUrl: 'https://github.com/mohitmundke/poromptwarr',
+    githubUrl: 'https://github.com/mohitmundke/poromptwarr',
+    hasLiveDemo: false,
+    visualIcon: 'map-pin',
+    visualHighlight: '22+ Pune locations · OSRM detour engine · Gemini triage',
+    highlights: [
+      'Interactive Leaflet map syncing 22+ places across Heritage, Food, Budget Stays, and Sights',
+      'Citizen safety report pipeline classified into low/medium/high severity via /api/gemini/classify-report',
+      'OSRM safer-route engine avoiding high-severity incident buffers via perimeter avenues',
+      '2-to-4 location comparison matrix scoring composite 0-100 ratings with AI verdict summaries'
+    ]
+  },
+  {
+    id: 'tv-girl-ascii',
+    repo: 'mohitmundke/tv-girl-ascii',
+    year: 'Dec 2026',
+    track: 'creative',
+    name: 'tv-girl-ascii — Audio-Reactive ASCII Visualizer',
+    category: 'Creative coding · Canvas & audio DSP',
+    badge1: 'HTML5 Canvas + Web Audio FFT',
+    badge2: 'Zero-dependency',
+    featured: true,
+    tagline: 'Single-file HTML5 Canvas ASCII animation with 3x3 subpixel supersampling, dual spotlight sigmoid color grading, Gaussian bloom, and Web Audio FFT.',
+    description: 'Transforms a monochrome crimson photograph into a breathing dual-lit pink and blue ASCII artwork inspired by TV Girl, complete with 12 fps film grain, quarter-resolution phosphor bloom, and a looping FFT-reactive MP3 soundtrack.',
+    purpose: 'To build an offline-capable real-time ASCII shader and audio visualizer purely in native HTML5 Canvas and typed JavaScript arrays.',
+    targetUsers: 'Creative coders, generative graphics learners, and music-visual web builders.',
+    problem: 'Local file:// images often taint HTML5 Canvas reads, and slow animated ASCII frames flicker without subpixel supersampling and calibrated monospace metrics.',
+    solution: 'Embedded source assets as Base64 data URIs inside index.html using Float32Array bilinear sampling grids, piecewise sigmoid lighting curves, Gaussian glow compositing, and a 64-bin Web Audio AnalyserNode.',
+    technologies: ['HTML5 Canvas', 'Vanilla JS (ES6+)', 'Web Audio API (FFT)', 'Float32Array Buffers', 'Base64 Data URLs'],
+    liveUrl: 'https://github.com/mohitmundke/tv-girl-ascii',
+    githubUrl: 'https://github.com/mohitmundke/tv-girl-ascii',
+    hasLiveDemo: false,
+    visualIcon: 'cpu',
+    visualHighlight: '3x3 subpixel sampling · 20s breathing loop · 64-bin FFT bloom',
+    highlights: [
+      'Logistic sigmoid split-spotlight shader toggling Pink & Blue and Original Red palettes (C key)',
+      '3x3 subpixel supersampling calibrated to monospace glyph aspect metrics up to 2x DPR',
+      'Seamless 20-second kinematic breathing and elliptical head-tilt loop via bilinear lookups',
+      '64-bin Web Audio FFT analyser pulsing luminance and quarter-res Gaussian glow with M/Space controls'
+    ]
+  },
+  {
+    id: 'smart-inventory',
+    repo: 'mohitmundke/Smart-Inventory-Manager-with-Persistent-Storage',
+    year: 'May 2026',
+    track: 'creative',
+    name: 'Smart Inventory Manager with Persistent Storage',
+    category: 'Systems programming · C & C++',
+    badge1: 'C binary I/O + C++ CLI',
+    badge2: 'Persistent flat-file',
+    featured: false,
+    tagline: 'Hybrid C/C++ CLI inventory manager persisting fixed-width structs in inventory.dat with duplicate ID rejection and soft-delete tombstones.',
+    description: 'Pairs a C binary file-storage kernel (inventory.c / inventory.h) with an object-oriented C++ CLI controller (InventoryManager.cpp / main.cpp) compiled via GNU Make for reliable disk persistence across runs.',
+    purpose: 'To engineer deterministic CRUD persistence in C/C++ without external database dependencies using binary record seeks and extern "C" linkage.',
+    targetUsers: 'Computer science students and systems learners exploring C/C++ interoperability and flat-file binary storage.',
+    problem: 'Basic terminal inventory programs lose state on exit, while naive full-file rewrites make in-place record updates and deletions error-prone.',
+    solution: 'Separated low-level C fopen/fseek/fwrite storage with is_deleted tombstones from a C++ manager that filters active structs and sorts output by ID via std::sort.',
+    technologies: ['C', 'C++', 'GNU Make', 'Binary File I/O (stdio.h)', 'STL Vector & Sort'],
+    liveUrl: 'https://github.com/mohitmundke/Smart-Inventory-Manager-with-Persistent-Storage',
+    githubUrl: 'https://github.com/mohitmundke/Smart-Inventory-Manager-with-Persistent-Storage',
+    hasLiveDemo: false,
+    visualIcon: 'terminal',
+    visualHighlight: 'Binary inventory.dat · Soft-delete tombstones · Makefile build',
+    highlights: [
+      'Modular C storage layer linked via extern "C" into a C++ InventoryManager CLI class',
+      'Duplicate active-ID rejection across restarts backed by binary inventory.dat',
+      'In-place random-access record updates and soft deletes via fseek and is_deleted flag',
+      'ID-sorted tabular output using std::vector and std::sort built via GNU Make'
+    ]
+  },
+  {
+    id: 'cinematic-portal',
+    repo: 'mohitmundke/mohitmundke-portfolio',
+    year: '2026',
+    track: 'deployed',
+    name: 'MONOLITH. Portal Architecture',
+    category: 'Editorial motion & physical archive',
+    badge1: 'Interactive scroll & deck',
+    badge2: 'Featured build',
+    featured: true,
+    tagline: 'Scroll-driven portal with splitting wordmark, tactile throwable card deck, and hairline project ledger.',
+    description: 'An obsidian editorial landing architecture built with custom scroll-linked portal physics, 60fps requestAnimationFrame orchestration, throwable card deck with pointer capture, and tabular schedule indices.',
+    purpose: 'To establish an unmistakable engineering showcase with tactile interaction instead of generic template cards.',
+    targetUsers: 'Technical recruiters, engineering hiring managers, and design-minded developers.',
+    problem: 'Conventional portfolio landing pages repeat identical card grids and gradient badges without structural restraint.',
+    solution: 'Engineered an original reversible portal interaction where obsidian slabs part on scroll to reveal the portrait frame alongside a keyboard-accessible throwable archive deck.',
+    technologies: ['Syne Display Font', 'Sora Body Font', 'Vanilla JS (ES6+)', 'Pointer Capture API', 'IntersectionObserver', 'requestAnimationFrame', 'Tailwind CSS'],
+    liveUrl: '/portal/',
+    githubUrl: 'https://github.com/mohitmundke',
+    hasLiveDemo: true,
+    visualIcon: 'layers',
+    visualHighlight: 'Reversible scroll portal · Throwable deck · Hairline roster',
+    highlights: [
+      'Signature portal stage parting on scroll to reveal full-bleed portrait',
+      'Wordmark expansion, letter-spacing adjustment, and reversible panel translation',
+      'Tactile throwable sleeve deck with pointer capture and keyboard navigation',
+      'Minimalist hairline roster and responsive milestone schedule table'
     ]
   },
   {
     id: 'portfolio',
-    name: 'Personal Portfolio & GenAI Assistant',
-    category: 'Modern Web & Interactive Experience',
-    badge1: 'INTERACTIVE WEB & AI',
-    badge2: '⭐ PERSONAL BRANDING',
+    repo: 'mohitmundke/mohitmundke-portfolio',
+    year: '2026',
+    track: 'deployed',
+    name: 'Personal Portfolio & Local Q&A Index',
+    category: 'Web engineering & digital identity',
+    badge1: 'Interactive web & Q&A',
+    badge2: 'Portal architecture',
     featured: false,
-    tagline: 'High-performance interactive digital portfolio with Recruiter Mode and intelligent Q&A.',
-    description: 'Designed and built from the ground up featuring futuristic bento grid architecture, Recruiter View Mode, dynamic project presentation, and client-side conversational AI assistant.',
-    purpose: 'To provide recruiters and collaborators with an engaging, interactive window into Mohit’s engineering skills, leadership, and verified credentials.',
-    targetUsers: 'Technical recruiters, engineering hiring managers, and student tech community collaborators.',
-    problem: 'Traditional static PDF resumes fail to convey personality, dynamic technical depth, leadership initiatives, and real-time interactive capabilities.',
-    solution: 'Engineered a dark futuristic web portal featuring Recruiter View mode, smooth motion systems, client-side conversational AI assistant, and direct email delivery.',
-    technologies: ['React 18', 'Tailwind CSS', 'JavaScript (ES6+)', 'Babel Standalone', 'Canvas Particles', 'FormSubmit API'],
+    tagline: 'Interactive portfolio built with React, Vite, Recruiter View mode, and a local Q&A assistant.',
+    description: 'Designed and engineered with an obsidian editorial interface, dual portfolio/recruiter modes, dynamic project archives, and a zero-dependency client-side Q&A assistant.',
+    purpose: 'To give recruiters and engineering teams rapid access to verified credentials, source repositories, and background details.',
+    targetUsers: 'Technical recruiters, hiring leads, and student developer community peers.',
+    problem: 'Static PDF resumes rarely organize project architecture, community leadership, and verifiable certificates in one navigable index.',
+    solution: 'Built a single-page React archive pairing a fast Recruiter summary route with a conversational local index and /api/contact Gmail delivery.',
+    technologies: ['React 18', 'Tailwind CSS', 'Vite', 'JavaScript (ES6+)', 'Node.js /api/contact'],
     liveUrl: '#/',
     githubUrl: 'https://github.com/mohitmundke',
     hasLiveDemo: true,
-    visualIcon: '🚀',
-    visualHighlight: 'Interactive Client-Side Architecture · GenAI Knowledge Base',
+    visualIcon: 'code',
+    visualHighlight: 'Obsidian portal · Recruiter summary · Local Q&A index',
     highlights: [
-      'One-click Recruiter View mode for fast executive candidate evaluation',
-      'Direct email delivery pipeline wired to mohitmundke20@gmail.com',
-      'Client-side knowledge base AI assistant widget',
-      'Performance-optimized zero-build client delivery'
+      'One-click Recruiter view for fast candidate verification',
+      'Direct email delivery pipeline to mohitmundke20@gmail.com',
+      'Client-side Q&A widget indexing certifications, projects, and AWS leadership',
+      'Optimized static Vite bundle with WebP imagery'
+    ]
+  },
+  {
+    id: 'mohitmundke-profile',
+    repo: 'mohitmundke/mohitmundke',
+    year: 'Jan 2027',
+    track: 'archive',
+    name: 'mohitmundke — GitHub Profile & Engineering Hub',
+    category: 'Developer profile & documentation',
+    badge1: 'GitHub profile README',
+    badge2: 'Identity & metrics',
+    featured: false,
+    tagline: 'Central GitHub profile repository showcasing engineering bio, active tech stack, featured repositories, GSA leadership, and analytics.',
+    description: 'Special profile repository (mohitmundke/mohitmundke) structuring developer overview, technology matrix, featured project summaries, Google Gemini Student Ambassador involvement, and contribution metrics.',
+    purpose: 'To give visiting collaborators and recruiters a structured engineering summary immediately upon opening github.com/mohitmundke.',
+    targetUsers: 'Open-source peers, hackathon teammates, and engineering recruiters.',
+    problem: 'Standard GitHub profiles display raw chronological repository feeds without summarizing active technical domains or campus leadership.',
+    solution: 'Designed a structured Markdown profile README with technology focus tables, YAML availability declarations, and live GitHub stats graphs.',
+    technologies: ['Markdown', 'YAML Manifest', 'GitHub Profile README', 'SVG Analytics Cards'],
+    liveUrl: 'https://github.com/mohitmundke',
+    githubUrl: 'https://github.com/mohitmundke/mohitmundke',
+    hasLiveDemo: true,
+    visualIcon: 'book',
+    visualHighlight: 'github.com/mohitmundke overview · Pushed Jan 2027',
+    highlights: [
+      'Centralizes links to LinkedIn, email, featured platforms, and campus AI leadership',
+      'Organizes skills across Full Stack Engineering, Data Science/Python, and AI integrations',
+      'Publishes YAML learning roadmap and internship availability directly on GitHub'
+    ]
+  },
+  {
+    id: 'promptwar',
+    repo: 'mohitmundke/PromptWar',
+    year: 'Oct 2026',
+    track: 'archive',
+    name: 'PromptWar — Challenge Documentation Repository',
+    category: 'Hackathon documentation · Archive',
+    badge1: 'PromptWar README archive',
+    badge2: 'Oct 2026 sprint',
+    featured: false,
+    tagline: 'Starter competition documentation repository paired with the PromptWar CityPulse hackathon build.',
+    description: 'Public repository initialized during the October 2026 PromptWar sprint containing challenge documentation while the complete CityPulse web application was committed to mohitmundke/poromptwarr.',
+    purpose: 'To document every public repository on github.com/mohitmundke transparently and point visitors directly to the full application source.',
+    targetUsers: 'Event reviewers and recruiters inspecting GitHub repository history.',
+    problem: 'Leaving an early sprint repository undocumented creates ambiguity alongside similarly named challenge repos.',
+    solution: 'Cataloged with its exact repository metadata and linked cleanly to the completed Express + Vite + Gemini CityPulse repository (poromptwarr).',
+    technologies: ['Markdown', 'Git', 'GitHub Repository'],
+    liveUrl: 'https://github.com/mohitmundke/PromptWar',
+    githubUrl: 'https://github.com/mohitmundke/PromptWar',
+    hasLiveDemo: false,
+    visualIcon: 'file',
+    visualHighlight: 'Oct 2026 sprint repo · Companion to poromptwarr',
+    highlights: [
+      'Created during the October 9, 2026 PromptWar hackathon build window',
+      'Links alongside mohitmundke/poromptwarr containing the full CityPulse MVP'
+    ]
+  },
+  {
+    id: 'prompt-war',
+    repo: 'mohitmundke/prompt-war',
+    year: 'Oct 2026',
+    track: 'archive',
+    name: 'prompt-war — Companion Scaffold Repository',
+    category: 'Hackathon initialization · Archive',
+    badge1: 'Empty Git scaffold',
+    badge2: 'Oct 2026 sprint',
+    featured: false,
+    tagline: 'Empty public GitHub repository initialized during the October 2026 PromptWar setup prior to commits landing in poromptwarr.',
+    description: 'Companion repository placeholder initialized on October 9, 2026 alongside PromptWar; active CityPulse engineering work and documentation live in mohitmundke/poromptwarr.',
+    purpose: 'To keep the portfolio index strictly exhaustive across all public repositories visible on github.com/mohitmundke.',
+    targetUsers: 'Recruiters and repository auditors reviewing complete account activity.',
+    problem: 'Selective project lists omit companion or placeholder repos present on public GitHub accounts.',
+    solution: 'Listed accurately as an initialized sprint scaffold with zero invented code or metrics, cross-referencing the active poromptwarr build.',
+    technologies: ['Git', 'GitHub'],
+    liveUrl: 'https://github.com/mohitmundke/prompt-war',
+    githubUrl: 'https://github.com/mohitmundke/prompt-war',
+    hasLiveDemo: false,
+    visualIcon: 'folder',
+    visualHighlight: 'Empty sprint placeholder · Full MVP in poromptwarr',
+    highlights: [
+      'Accounted for verbatim among all 9 public repositories under github.com/mohitmundke',
+      'Full CityPulse application code resides in mohitmundke/poromptwarr'
     ]
   }
 ];
@@ -562,66 +903,58 @@ const educationMilestones = [
   {
     id: 'milestone-1',
     num: '01',
-    label: 'PRIMARY EDUCATION',
+    label: 'Primary education',
     institution: 'Balkavi Thombare Primary School',
     period: '1st – 7th Standard',
-    program: 'Foundational Primary Education',
+    program: 'Foundational primary education',
     position: 'left',
-    icon: '🎒',
-    accentColor: 'purple',
-    accentGradient: 'from-purple-600/20 via-violet-600/10 to-transparent',
-    borderGlow: 'border-purple-500/30',
-    description: "The genesis of Mohit's academic journey — where natural curiosity, foundational problem-solving, discipline, and an early love for mathematics and sciences took root.",
-    tags: ['Foundational Learning', 'Early Curiosity', 'Mathematics & Logic', 'Academic Roots']
+    icon: 'book',
+    accentColor: 'neutral',
+    description: "Early schooling where foundational problem-solving, classroom discipline, and steady curiosity for mathematics and science took shape.",
+    tags: ['Foundational learning', 'Mathematics & logic', 'Academic roots']
   },
   {
     id: 'milestone-2',
     num: '02',
-    label: 'SECONDARY EDUCATION',
+    label: 'Secondary education',
     institution: 'Sarajai Kude Madhyamik Vidyalay, Dharangaon',
     period: '8th – 10th Standard',
     program: 'Secondary School Certificate (SSC)',
     highlight: 'SSC — 87.00%',
     position: 'right',
-    icon: '🏫',
-    accentColor: 'violet',
-    accentGradient: 'from-violet-600/20 via-blue-600/10 to-transparent',
-    borderGlow: 'border-violet-500/30',
-    description: "A defining period of academic acceleration, focused discipline, and building a rigorous analytical foundation. Graduated with distinction (87.00%) with active participation in science exhibitions and school co-curriculars.",
-    tags: ['Academic Distinction (87%)', 'Analytical Mindset', 'Science & Geometry', 'Discipline']
+    icon: 'building',
+    accentColor: 'teal',
+    description: "Period of focused analytical preparation and academic rigor, graduating with 87.00% distinction while participating in science exhibitions.",
+    tags: ['Distinction (87.00%)', 'Analytical foundation', 'Science & geometry']
   },
   {
     id: 'milestone-3',
     num: '03',
-    label: 'HIGHER SECONDARY EDUCATION',
+    label: 'Higher secondary education',
     institution: "P. R. High School Society's Arts, Commerce and Science College, Dharangaon",
     period: '11th – 12th Standard',
     program: 'Higher Secondary Certificate (HSC) · Science Stream',
     highlight: 'HSC — 77.50%',
     position: 'left',
-    icon: '📚',
-    accentColor: 'blue',
-    accentGradient: 'from-blue-600/20 via-cyan-600/10 to-transparent',
-    borderGlow: 'border-blue-500/30',
-    description: "Deep exploration of foundational sciences, advanced calculus, physics principles, and computer science fundamentals. Cultivated a passion for computational logic that cemented the path toward Computer Science Engineering.",
-    tags: ['HSC Science (77.50%)', 'Advanced Mathematics', 'Physics & Logic', 'Engineering Preparation']
+    icon: 'layers',
+    accentColor: 'teal',
+    description: "Focused study of core sciences, calculus, physics, and introductory computing, setting up a clear path into Computer Science Engineering.",
+    tags: ['HSC Science (77.50%)', 'Mathematics & physics', 'Computer fundamentals']
   },
   {
     id: 'milestone-4',
     num: '04',
-    label: 'CURRENT JOURNEY',
+    label: 'Current degree',
     institution: 'Dr. D. Y. Patil College of Engineering and Innovation, Pune',
     period: '2025 – 2029 (Undergraduate)',
     program: 'B.Tech — Artificial Intelligence & Data Science',
     isCurrent: true,
-    highlight: 'Present / Current',
+    highlight: 'Current program',
     position: 'right',
-    icon: '🎓',
-    accentColor: 'cyan',
-    accentGradient: 'from-cyan-500/25 via-blue-600/15 to-transparent',
-    borderGlow: 'border-cyan-500/40',
-    description: "Currently pursuing undergraduate engineering specializing in AI & Data Science. Immersed in machine learning foundations, algorithms, modern full-stack development, Google Gemini AI integrations, and leading campus tech developer initiatives as a Google Student Ambassador.",
-    tags: ['AI & Data Science', 'Machine Learning', 'Full-Stack Software', 'Google Ambassador', 'Algorithms & DSA']
+    icon: 'graduation',
+    accentColor: 'amber',
+    description: "Pursuing undergraduate engineering specializing in AI and Data Science. Focusing on algorithms, machine learning foundations, full-stack software development, and campus technical leadership with AWS SBG and Google Student Ambassadors.",
+    tags: ['AI & Data Science', 'Machine learning', 'Full-stack software', 'AWS SBG Leader', 'Google Ambassador']
   }
 ];
 
@@ -630,15 +963,15 @@ const achievementsData = [
     id: 'aws-sbg-leader',
     title: 'Student Builder Group Leader (AY 2026–27)',
     issuer: 'AWS Student Builder Group · DYPCOEI Pune',
-    type: 'Community Leadership Milestone',
+    type: 'Community leadership milestone',
     category: 'aws',
     isAws: true,
     icon: 'aws',
     year: 'AY 2026–27',
     color: 'amber',
-    badgeText: 'AWS Chapter Leader ✓',
-    desc: 'Appointed as Student Builder Group Leader at Dr. D. Y. Patil College of Engineering & Innovation, Pune under Department of AI & Data Science. Spearheading campus cloud adoption, technical initiatives, and 5-division core team governance.',
-    highlights: ['Chapter Inception', '5-Division Governance', 'DYPCOEI Pune'],
+    badgeText: 'AWS Chapter Leader',
+    desc: 'Appointed as Student Builder Group Leader at Dr. D. Y. Patil College of Engineering & Innovation, Pune under Department of AI & Data Science. Directing campus cloud adoption, technical initiatives, and 5-division core team operations.',
+    highlights: ['Chapter inception', '5-division governance', 'DYPCOEI Pune'],
     ctaLink: '/aws-journey',
     ctaText: 'Explore AWS Hub'
   },
@@ -646,15 +979,15 @@ const achievementsData = [
     id: 'aws-ml-ai',
     title: 'Fundamentals of Machine Learning and Artificial Intelligence',
     issuer: 'AWS Training & Certification',
-    type: 'Official Technical Credential',
+    type: 'Technical credential',
     category: 'aws',
     isAws: true,
     icon: 'aws',
-    year: 'Verified Credential',
+    year: 'April 2026',
     color: 'amber',
-    badgeText: 'AWS Certified Learning ✓',
-    desc: 'Official technical completion credential validating foundational competencies in machine learning pipelines, deep learning algorithms, AI architectures, data preprocessing, and Amazon Web Services cloud AI services.',
-    highlights: ['Machine Learning Pipelines', 'Cloud AI Services', 'Deep Learning'],
+    badgeText: 'Verified credential',
+    desc: 'Course completion credential validating core concepts across machine learning pipelines, model evaluation, AI architectures, data preprocessing, and Amazon Web Services cloud AI primitives.',
+    highlights: ['Machine learning pipelines', 'Cloud AI services', 'Deep learning basics'],
     hasCertificate: true,
     certificateImage: '/images/aws-ml-ai-certificate.webp',
     ctaLink: '/aws-journey',
@@ -664,138 +997,138 @@ const achievementsData = [
     id: 'aws-skill-builder',
     title: 'AWS Skill Builder Learning Pathways & Cloud Foundations',
     issuer: 'AWS Skill Builder · Amazon Web Services',
-    type: 'Digital Learning Credential',
+    type: 'Digital learning credential',
     category: 'aws',
     isAws: true,
     icon: 'aws',
-    year: 'Continuous Learning',
+    year: 'Ongoing',
     color: 'amber',
-    badgeText: 'Skill Builder Track ✓',
-    desc: 'Continuous engagement with AWS Skill Builder curriculums, completing foundational learning tracks covering AWS Global Infrastructure (Regions, AZs, Edge Locations), Amazon EC2 compute, S3 scalable storage, IAM access control, and AWS Cloud Security.',
-    highlights: ['AWS Global Infrastructure', 'EC2 & S3 Primitives', 'IAM & Cloud Security'],
+    badgeText: 'Skill Builder track',
+    desc: 'Continuous completion of AWS Skill Builder cloud modules covering AWS Global Infrastructure (Regions, Availability Zones, Edge Locations), Amazon EC2, Amazon S3, and AWS IAM permissions.',
+    highlights: ['Global infrastructure', 'EC2 & S3 primitives', 'IAM & security'],
     ctaLink: '/aws-journey',
-    ctaText: 'Explore Cloud Path'
+    ctaText: 'Explore cloud path'
   },
   {
     id: 'aws-chapter-charter',
     title: 'Established AWS SBG Chapter Charter & 5-Division Core Team',
     issuer: 'AWS Student Builder Group · DYPCOEI',
-    type: 'Institutional Leadership Milestone',
+    type: 'Institutional leadership milestone',
     category: 'aws',
     isAws: true,
     icon: 'aws',
     year: 'AY 2026–27',
     color: 'amber',
-    badgeText: 'Institutional Milestone ✓',
-    desc: 'Architected the formal chapter blueprint and community charter at DYPCOEI Pune. Established and directing 5 core divisions (Technical, Events, Marketing, Multimedia, Documentation) uniting 15+ student leaders.',
-    highlights: ['15+ Core Student Leaders', '5 Specialized Divisions', 'Structured Roadmaps'],
+    badgeText: 'Chapter charter',
+    desc: 'Structured the chapter blueprint at DYPCOEI Pune and formed 5 core operational divisions (Technical, Events, Marketing, Multimedia, Documentation) across student leaders.',
+    highlights: ['Core student team', '5 specialized divisions', 'Structured roadmaps'],
     ctaLink: '/aws-journey',
-    ctaText: 'View 5-Division Team'
+    ctaText: 'View 5-division team'
   },
   {
     id: 'aws-hands-on-curriculum',
-    title: 'AWS Cloud & AI Hands-On Workshop Curriculum Design',
+    title: 'AWS Cloud & AI Hands-On Workshop Curriculum',
     issuer: 'AWS Student Builder Group · Technical Wing',
-    type: 'Technical Initiative Milestone',
+    type: 'Technical initiative milestone',
     category: 'aws',
     isAws: true,
     icon: 'aws',
-    year: 'Active Roadmap',
+    year: 'Active roadmap',
     color: 'amber',
-    badgeText: 'Builder Milestone ✓',
-    desc: 'Authored practical, terminal-first curriculum roadmaps bridging AWS Cloud infrastructure with Google Gemini AI and applied machine learning for 200+ undergraduate peers across campus.',
-    highlights: ['Terminal-First Labs', 'Cloud + GenAI Integrations', 'Peer Roadmaps'],
+    badgeText: 'Workshop curriculum',
+    desc: 'Authored practical lab guides connecting AWS cloud infrastructure with Python tooling and Gemini AI concepts for undergraduate engineering peers on campus.',
+    highlights: ['Terminal-first labs', 'Cloud + GenAI', 'Peer roadmaps'],
     ctaLink: '/aws-journey',
-    ctaText: 'View Workshops'
+    ctaText: 'View workshops'
   },
   {
     id: 'gsa-silver-badge',
     title: 'Google Student Ambassador (Silver Badge — The Navigator)',
     issuer: 'Google',
-    type: 'Leadership Milestone',
+    type: 'Leadership milestone',
     category: 'google',
     isGoogle: true,
-    icon: '🏆',
+    icon: 'award',
     year: '2026',
-    color: 'blue',
+    color: 'teal',
     badgeText: 'Official GSA Silver Badge',
-    desc: 'Awarded the official GSA Silver Badge — "The Navigator" (GID: 5314) for driving impactful AI awareness initiatives, campus tech community leadership, and guiding peers in AI innovation.',
-    highlights: ['GID: 5314', 'The Navigator', 'AI Campus Community'],
+    desc: 'Awarded the official GSA Silver Badge — "The Navigator" (GID: 5314) for leading campus AI sessions, developer outreach, and student peer workshops.',
+    highlights: ['GID: 5314', 'The Navigator', 'AI campus community'],
     ctaLink: '/gallery',
-    ctaText: 'View in Gallery'
+    ctaText: 'View in gallery'
   },
   {
     id: 'google-cybersecurity',
     title: 'Google Cybersecurity Professional Certificate',
     issuer: 'Google',
-    type: 'Professional Certification',
+    type: 'Professional certification',
     category: 'certification',
     isGoogle: true,
-    icon: '🛡️',
+    icon: 'shield',
     year: 'Verified',
-    color: 'cyan',
-    badgeText: 'Google Certified ✓',
-    desc: 'Comprehensive training in cybersecurity foundations, threat detection, network security, Linux command line, SQL, and security operations.',
-    highlights: ['Threat Detection', 'Network Security', 'Linux & SQL']
+    color: 'teal',
+    badgeText: 'Google certified',
+    desc: 'Structured training across cybersecurity fundamentals, threat detection, network security, Linux command line tools, SQL, and security operations.',
+    highlights: ['Threat detection', 'Network security', 'Linux & SQL']
   },
   {
     id: 'google-data-analytics',
     title: 'Google Data Analytics Professional Certificate',
     issuer: 'Google',
-    type: 'Professional Certification',
+    type: 'Professional certification',
     category: 'certification',
     isGoogle: true,
-    icon: '📊',
+    icon: 'layers',
     year: 'Verified',
-    color: 'blue',
-    badgeText: 'Google Certified ✓',
-    desc: 'Rigorous credential covering data cleaning, analysis, SQL, visualization, R programming, and data-driven problem solving.',
-    highlights: ['Data Cleaning', 'SQL & R Programming', 'Tableau Dashboards']
+    color: 'teal',
+    badgeText: 'Google certified',
+    desc: 'Credential covering data cleaning, exploratory analysis, SQL querying, visualization, R programming, and analytical reporting.',
+    highlights: ['Data cleaning', 'SQL & R', 'Data visualization']
   },
   {
     id: 'team-gemini-600',
     title: 'Team Gemini Explorer — 600 Points Milestone',
     issuer: 'Google Student Ambassadors · Team Gemini',
-    type: 'Leadership Milestone',
+    type: 'Leadership milestone',
     category: 'google',
     isGoogle: true,
-    icon: '🚀',
-    year: '2026',
-    color: 'blue',
-    badgeText: '600 Points Achieved ✓',
-    desc: 'Completed 600 points milestone over 5 months of active ambassadorship (GID: 5314), unlocking official Team Gemini Bronze Explorer rewards.',
-    highlights: ['600 Points Unlocked', 'Team Gemini Rewards', 'Campus Evangelism'],
+    icon: 'target',
+    year: 'September 2026',
+    color: 'teal',
+    badgeText: '600 points achieved',
+    desc: 'Crossed 600 points over 5 months of active participation as a Google Student Ambassador (GID: 5314), unlocking Team Gemini Bronze Explorer rewards.',
+    highlights: ['600 points unlocked', 'Team Gemini rewards', 'Campus evangelism'],
     ctaLink: '/gallery',
-    ctaText: 'View Milestone'
+    ctaText: 'View milestone'
   },
   {
     id: 'gsa-contributor-reward',
     title: 'GSA Contributor Reward — First Earned Milestone',
     issuer: 'Google Student Ambassadors (India)',
-    type: 'Contributor Recognition',
+    type: 'Contributor recognition',
     category: 'google',
     isGoogle: true,
-    icon: '🎁',
+    icon: 'award',
     year: '2026',
-    color: 'emerald',
-    badgeText: 'Official GSA Reward ✓',
-    desc: 'Awarded Amazon Pay contributor gift card in recognition of active leadership, event execution, and community participation as a Google Student Ambassador (GID: 5314).',
-    highlights: ['First Earned Milestone', 'Contributor Award', 'Event Execution'],
+    color: 'teal',
+    badgeText: 'Official GSA reward',
+    desc: 'Awarded an official contributor gift card recognition for active leadership, event execution, and community participation as a Google Student Ambassador (GID: 5314).',
+    highlights: ['First earned milestone', 'Contributor award', 'Event execution'],
     ctaLink: '/gallery',
-    ctaText: 'View Award'
+    ctaText: 'View award'
   },
   {
     id: 'campus-tech-contributor',
     title: 'Campus Technical Contributor',
     issuer: 'DYPCOEI Pune',
-    type: 'Community Honor',
+    type: 'Community recognition',
     category: 'leadership',
-    icon: '🌟',
+    icon: 'users',
     year: 'Active',
-    color: 'purple',
-    badgeText: 'Campus Recognition',
-    desc: 'Recognized for active participation in college developer initiatives, AI workshops, hackathon organizing, and peer academic mentoring.',
-    highlights: ['Developer Initiatives', 'Hackathons', 'Peer Mentoring']
+    color: 'neutral',
+    badgeText: 'Campus contributor',
+    desc: 'Recognized for contributing to college developer initiatives, AI workshops, hackathon participation, and peer academic collaboration.',
+    highlights: ['Developer initiatives', 'Hackathons', 'Peer mentoring']
   }
 ];
 
@@ -806,23 +1139,23 @@ const awsLeadershipInfo = {
   academicYear: '2026–2027',
   institution: 'Dr. D. Y. Patil College of Engineering & Innovation, Pune',
   department: 'Department of Artificial Intelligence & Data Science',
-  tagline: 'Building, Leading, and Innovating in the Cloud.',
-  mission: 'Empowering student developers to transition from passive theory to hands-on cloud architecture, AI integration, and collaborative engineering.',
-  disclaimer: 'Student Community Leadership Role — An independent student-led technical chapter at DYPCOEI Pune. Not corporate AWS employment or an official corporate spokesperson role.',
+  tagline: 'Building, leading, and learning cloud engineering together.',
+  mission: 'Moving student developers from classroom theory to hands-on cloud architecture, AI workflows, and collaborative engineering.',
+  disclaimer: 'Student Community Leadership Role — an independent student-led technical chapter at DYPCOEI Pune, not corporate AWS employment.',
   pillars: [
-    { icon: '☁️', title: 'AWS & Cloud Education', desc: 'Demystifying cloud infrastructure, security fundamentals, and distributed systems for undergraduate students.' },
-    { icon: '🛠️', title: 'Hands-On Technical Learning', desc: 'Prioritizing live terminal sessions, console deployments, and architectural labs over passive slides.' },
-    { icon: '🧠', title: 'AI & Cloud Innovation', desc: 'Bridging generative AI models, machine learning workflows, and scalable cloud backends.' },
-    { icon: '🤝', title: 'Collaborative Student Building', desc: 'Encouraging interdisciplinary student teams to turn ambitious software ideas into deployed products.' },
-    { icon: '📅', title: 'Workshops & Learning Sprints', desc: 'Curating regular hands-on bootcamps, architecture review sessions, and certification guidance sprints.' },
-    { icon: '🌱', title: 'Peer Mentorship Culture', desc: 'Fostering an inclusive, open culture where senior students mentor juniors and share practical engineering practices.' }
+    { icon: 'cloud', title: 'AWS & cloud education', desc: 'Breaking down cloud infrastructure, access control fundamentals, and distributed systems for undergraduates.' },
+    { icon: 'terminal', title: 'Hands-on technical labs', desc: 'Prioritizing live console and terminal sessions over passive slide presentations.' },
+    { icon: 'cpu', title: 'AI & cloud workflows', desc: 'Connecting generative AI interfaces, ML basics, and reliable cloud backend services.' },
+    { icon: 'users', title: 'Collaborative student building', desc: 'Bringing interdisciplinary teams together to turn software concepts into working prototypes.' },
+    { icon: 'calendar', title: 'Workshops & learning sprints', desc: 'Scheduling recurring workshops, architecture walkthroughs, and skill-builder sprints.' },
+    { icon: 'heart', title: 'Peer mentorship culture', desc: 'Maintaining an open learning culture where older students help junior peers ship practical projects.' }
   ],
   responsibilities: [
     'Established the AWS Student Builder Group chapter charter at DYPCOEI under Department of AI & Data Science.',
-    'Directing and coordinating the 5-division core team (Events, Marketing, Technical, Multimedia, Documentation).',
-    'Serving as primary liaison between student developers and college faculty leadership.',
-    'Designing technical learning roadmaps, hands-on lab curriculums, and campus hackathon proposals.',
-    'Fostering peer participation, hands-on cloud adoption, and a sustainable student engineering culture.'
+    'Coordinating the 5-division core team (Events, Marketing, Technical, Multimedia, Documentation).',
+    'Serving as primary student liaison with college faculty advisors and mentors.',
+    'Designing workshop roadmaps, lab exercises, and student hackathon frameworks.',
+    'Encouraging peer participation in hands-on cloud learning across departments.'
   ],
   facultyAdvisors: [
     { name: 'Mr. Suraj Bhoite', title: 'Faculty Coordinator', dept: 'Department of AI & Data Science' },
@@ -836,160 +1169,160 @@ const awsProgressionTimeline = [
     phase: '01',
     id: 'discover',
     title: 'Discovering AWS & Cloud Infrastructure',
-    subtitle: 'Virtualization, Global Architecture & Fundamental Concepts',
-    period: 'Foundation Phase',
+    subtitle: 'Virtualization, global regions & core concepts',
+    period: 'Foundation phase',
     status: 'Completed',
-    statusBadge: 'COMPLETED',
-    statusColor: 'emerald',
-    icon: '🌐',
-    desc: 'Began exploring cloud primitives: AWS Global Infrastructure (Regions, Availability Zones, Edge Locations), virtualization models, compute instances, scalable object storage, and cloud security boundaries.',
+    statusBadge: 'Completed',
+    statusColor: 'teal',
+    icon: 'globe',
+    desc: 'Studied foundational cloud architecture: AWS Global Infrastructure (Regions, Availability Zones, Edge Locations), virtualization models, compute instances, scalable object storage, and security boundaries.',
     tags: ['Global Infrastructure', 'Regions & AZs', 'Cloud Primitives', 'Virtualization']
   },
   {
     phase: '02',
     id: 'skills',
     title: 'Developing Applied Cloud & Technical Skills',
-    subtitle: 'Hands-On Service Exploration & AWS Machine Learning Certification',
-    period: 'Skill Building Phase',
+    subtitle: 'Hands-on services & AWS ML/AI coursework',
+    period: 'Skill building phase',
     status: 'Completed',
-    statusBadge: 'COMPLETED',
-    statusColor: 'emerald',
-    icon: '📜',
-    desc: 'Completed official "Fundamentals of Machine Learning and Artificial Intelligence" from AWS Training & Certification. Gained practical experience configuring Amazon S3 buckets, EC2 compute instances, and IAM security policies.',
+    statusBadge: 'Completed',
+    statusColor: 'teal',
+    icon: 'file',
+    desc: 'Completed "Fundamentals of Machine Learning and Artificial Intelligence" from AWS Training & Certification alongside practical configuration of Amazon S3 buckets, EC2 instances, and IAM policies.',
     tags: ['AWS ML & AI', 'Amazon S3', 'Amazon EC2', 'AWS IAM', 'Python Boto3']
   },
   {
     phase: '03',
     id: 'ecosystem',
     title: 'Engaging with the AWS Student Ecosystem',
-    subtitle: 'Academic Mentorship & Community Networking',
-    period: 'Ecosystem Immersion',
+    subtitle: 'Faculty mentorship & AWS Academy guidance',
+    period: 'Ecosystem immersion',
     status: 'Completed',
-    statusBadge: 'COMPLETED',
-    statusColor: 'emerald',
-    icon: '🤝',
-    desc: 'Connected with AWS Academy educators and departmental mentors at DYPCOEI. Explored AWS Skill Builder curriculums, cloud practitioner learning pathways, and modern developer documentation.',
+    statusBadge: 'Completed',
+    statusColor: 'teal',
+    icon: 'users',
+    desc: 'Connected with AWS Academy educators and departmental mentors at DYPCOEI while completing structured cloud learning modules via AWS Skill Builder.',
     tags: ['AWS Academy', 'AWS Skill Builder', 'Faculty Mentorship', 'Student Community']
   },
   {
     phase: '04',
     id: 'responsibility',
     title: 'Assuming Community Responsibility',
-    subtitle: 'Identifying Campus Needs & Drafting the Group Charter',
-    period: 'Leadership Inception',
+    subtitle: 'Identifying campus needs & drafting the charter',
+    period: 'Leadership inception',
     status: 'Completed',
-    statusBadge: 'COMPLETED',
-    statusColor: 'emerald',
-    icon: '💡',
-    desc: 'Recognized that while students study computer science theory, few gain hands-on cloud deployment experience. Pitched and drafted the community charter for a student-led builder community at DYPCOEI.',
+    statusBadge: 'Completed',
+    statusColor: 'teal',
+    icon: 'target',
+    desc: 'Observed that undergraduate coursework often stays theoretical without cloud deployment practice. Drafted a focused community charter for hands-on cloud sessions at DYPCOEI.',
     tags: ['Community Charter', 'Student Empowerment', 'Needs Assessment', 'Leadership Initiative']
   },
   {
     phase: '05',
     id: 'establishment',
     title: 'Establishing AWS Student Builder Group at DYPCOEI',
-    subtitle: 'Official Campus Technical Community Inception',
+    subtitle: 'Campus technical chapter launch',
     period: 'AY 2026–2027 · Milestone',
     status: 'Completed',
-    statusBadge: 'ESTABLISHED',
-    statusColor: 'emerald',
-    icon: '🏛️',
-    desc: 'Officially established the AWS Student Builder Group at Dr. D. Y. Patil College of Engineering & Innovation, Pune, under the Department of Artificial Intelligence & Data Science with faculty advisory endorsement.',
-    tags: ['DYPCOEI Pune', 'AI & DS Dept', 'Student Builder Group', 'Academic Year 2026-27']
+    statusBadge: 'Established',
+    statusColor: 'amber',
+    icon: 'building',
+    desc: 'Launched the AWS Student Builder Group at Dr. D. Y. Patil College of Engineering & Innovation, Pune under the Department of Artificial Intelligence & Data Science with faculty advisory support.',
+    tags: ['DYPCOEI Pune', 'AI & DS Dept', 'Student Builder Group', 'AY 2026-27']
   },
   {
     phase: '06',
     id: 'team',
     title: 'Structuring & Leading the Core Team',
-    subtitle: '5 Functional Leadership Divisions & Operational Framework',
-    period: 'Active Operations',
+    subtitle: '5 operational divisions & shared calendar',
+    period: 'Active operations',
     status: 'Ongoing',
-    statusBadge: 'ACTIVE & ONGOING',
+    statusBadge: 'Active',
     statusColor: 'amber',
-    icon: '👥',
-    desc: 'Structured the 5 core leadership positions (Events, Marketing, Technical, Multimedia, Documentation) with dedicated student heads. Established collaborative workflows, meeting schedules, and technical agendas.',
-    tags: ['Core Team Leadership', 'Operations Management', 'Cross-Disciplinary Team', 'Calendar Planning']
+    icon: 'layers',
+    desc: 'Organized 5 leadership roles (Events, Marketing, Technical, Multimedia, Documentation) with dedicated student heads and structured weekly agendas.',
+    tags: ['Core Team Leadership', 'Operations', 'Cross-Disciplinary Team', 'Planning']
   },
   {
     phase: '07',
     id: 'initiatives',
     title: 'Workshops, Learning Sprints & Hackathons',
-    subtitle: 'Hands-on Cloud Labs, Architecture Challenges & Peer Learning',
-    period: 'Execution & Future Roadmaps',
-    status: 'Ongoing & Planned',
-    statusBadge: 'PLANNED & ROLLING',
-    statusColor: 'cyan',
-    icon: '🚀',
-    desc: 'Orchestrating practical hands-on workshops, cloud certification guidance sprints, collaborative architecture challenges, and student hackathons as they take place throughout the academic year.',
+    subtitle: 'Hands-on cloud labs & peer projects',
+    period: 'Execution roadmap',
+    status: 'Ongoing & planned',
+    statusBadge: 'Rolling',
+    statusColor: 'teal',
+    icon: 'code',
+    desc: 'Running practical cloud workshops, Skill Builder completion sprints, architecture reviews, and collaborative student hackathons through AY 2026–27.',
     tags: ['Cloud Bootcamps', 'Hackathons', 'Architecture Labs', 'Certification Sprints']
   }
 ];
 
 const awsCoreTeamMembers = [
   {
-    role: 'STUDENT BUILDER GROUP LEADER',
+    role: 'Student Builder Group Leader',
     position: 'Student Builder Group Leader',
     name: 'Mohit Mundke',
     academicYear: '2nd Year · AI & Data Science',
     institution: 'DYPCOEI Pune',
-    color: '#FF9900',
-    icon: '👑',
+    color: '#E8913C',
+    icon: 'award',
     responsibilities: 'Community vision, overall strategy, technical workshop curriculum, faculty liaison, and student developer empowerment across DYPCOEI.',
     isLeader: true
   },
   {
-    role: 'DIRECTOR OF EVENTS',
+    role: 'Director of Events',
     position: 'Director of Events',
     name: 'Dnyanada Dhavale',
     academicYear: '3rd Year · Computer Engineering',
     institution: 'DYPCOEI Pune',
-    color: '#FFA724',
-    icon: '📅',
+    color: '#5FA6AE',
+    icon: 'calendar',
     responsibilities: 'Planning, scheduling, logistics, and operational execution for technical workshops, cloud bootcamps, and student hackathons.',
     isLeader: false
   },
   {
-    role: 'DIRECTOR OF MARKETING',
+    role: 'Director of Marketing',
     position: 'Director of Marketing',
     name: 'Akanksha Mirge',
     academicYear: '3rd Year · Computer Engineering',
     institution: 'DYPCOEI Pune',
-    color: '#FF9900',
-    icon: '📢',
-    responsibilities: 'Directing community outreach, social presence, cross-departmental engagement, event registrations, and brand awareness.',
+    color: '#5FA6AE',
+    icon: 'globe',
+    responsibilities: 'Directing community outreach, social presence, cross-departmental engagement, event registrations, and awareness campaigns.',
     isLeader: false
   },
   {
-    role: 'TECHNICAL LEAD',
+    role: 'Technical Lead',
     position: 'Technical Lead',
     name: 'Mayuresh Thorve',
     academicYear: '3rd Year · Computer Engineering',
     institution: 'DYPCOEI Pune',
-    color: '#38BDF8',
-    icon: '⚡',
+    color: '#E8913C',
+    icon: 'terminal',
     responsibilities: 'Leading hands-on cloud architecture demonstrations, code walkthroughs, technical labs, and assisting students with debugging.',
     isLeader: false
   },
   {
-    role: 'MULTIMEDIA HEAD',
+    role: 'Multimedia Head',
     position: 'Multimedia Head',
     name: 'Ishwari Bhope',
     academicYear: '2nd Year · AI-ML',
     institution: 'DYPCOEI Pune',
-    color: '#A855F7',
-    icon: '🎨',
-    responsibilities: 'Designing visual brand identity, event posters, promotional digital graphics, reels, and video recap materials.',
+    color: '#9EA5A8',
+    icon: 'camera',
+    responsibilities: 'Designing visual event collateral, presentation graphics, short-form reels, and post-event visual documentation.',
     isLeader: false
   },
   {
-    role: 'DOCUMENTATION HEAD',
+    role: 'Documentation Head',
     position: 'Documentation Head',
     name: 'Vaishnavee Sutar',
     academicYear: '2nd Year · AI-ML',
     institution: 'DYPCOEI Pune',
-    color: '#818CF8',
-    icon: '📝',
-    responsibilities: 'Maintaining event registries, minutes of meetings, student resource archives, whitepapers, and official session records.',
+    color: '#9EA5A8',
+    icon: 'file',
+    responsibilities: 'Maintaining event registries, minutes of meetings, student resource archives, guides, and official session records.',
     isLeader: false
   }
 ];
@@ -1069,20 +1402,20 @@ const awsSkillsMatrix = {
     { name: 'Shared Responsibility Model', level: 'Foundational', proficiency: 'Theoretical & Practical', desc: 'Clear delineation of security OF the cloud (AWS) versus security IN the cloud (customer).' }
   ],
   cloudServices: [
-    { name: 'Amazon S3', level: 'Hands-on', tag: 'Storage', icon: '📦', desc: 'Creating buckets, managing object lifecycles, configuring bucket policies, and hosting static assets.' },
-    { name: 'Amazon EC2', level: 'Hands-on', tag: 'Compute', icon: '💻', desc: 'Launching virtual machine instances, configuring security groups, SSH key pairs, and instance sizing.' },
-    { name: 'AWS IAM', level: 'Hands-on', tag: 'Security & Access', icon: '🔐', desc: 'Configuring IAM users, user groups, custom permission policies, and adhering to the principle of least privilege.' },
-    { name: 'AWS Lambda', level: 'Learning', tag: 'Serverless', icon: '⚡', desc: 'Exploring event-driven serverless functions for asynchronous compute and lightweight backend tasks.' },
-    { name: 'Amazon CloudWatch', level: 'Learning', tag: 'Monitoring', icon: '📊', desc: 'Inspecting metrics, viewing application log streams, and understanding basic health alerts.' },
-    { name: 'Amazon VPC', level: 'Foundational', tag: 'Networking', icon: '🌐', desc: 'Conceptual grasp of virtual private clouds, public/private subnets, internet gateways, and CIDR blocks.' }
+    { name: 'Amazon S3', level: 'Hands-on', tag: 'Storage', icon: 'layers', desc: 'Creating buckets, managing object lifecycles, configuring bucket policies, and hosting static assets.' },
+    { name: 'Amazon EC2', level: 'Hands-on', tag: 'Compute', icon: 'terminal', desc: 'Launching virtual machine instances, configuring security groups, SSH key pairs, and instance sizing.' },
+    { name: 'AWS IAM', level: 'Hands-on', tag: 'Security & access', icon: 'shield', desc: 'Configuring IAM users, user groups, custom permission policies, and enforcing least privilege.' },
+    { name: 'AWS Lambda', level: 'Learning', tag: 'Serverless', icon: 'cpu', desc: 'Exploring event-driven serverless functions for asynchronous compute and lightweight backend tasks.' },
+    { name: 'Amazon CloudWatch', level: 'Learning', tag: 'Monitoring', icon: 'target', desc: 'Inspecting metrics, viewing application log streams, and tracking basic health alerts.' },
+    { name: 'Amazon VPC', level: 'Foundational', tag: 'Networking', icon: 'globe', desc: 'Conceptual grasp of virtual private clouds, public/private subnets, internet gateways, and CIDR blocks.' }
   ],
   developmentAi: [
-    { name: 'Python', level: 'Advanced', tag: 'Language', icon: '🐍', desc: 'Primary programming language for data structures, machine learning pipelines, automation scripts, and AWS Boto3 SDK.' },
-    { name: 'C / C++', level: 'Intermediate', tag: 'Systems', icon: '⚡', desc: 'Strong foundation in algorithmic thinking, memory management, and data structures (Grade A Certified).' },
-    { name: 'JavaScript & React', level: 'Proficient', tag: 'Frontend', icon: '⚛️', desc: 'Developing modern, accessible, responsive component architectures with React 18, state hooks, and client-side routing.' },
-    { name: 'HTML5, CSS3 & Tailwind', level: 'Advanced', tag: 'UI/UX', icon: '🎨', desc: 'Crafting clean, responsive, dark-mode interfaces, glassmorphism design tokens, and smooth micro-interactions.' },
-    { name: 'Machine Learning & AI', level: 'Specialization', tag: 'Core Discipline', icon: '🧠', desc: 'B.Tech academic specialization at DYPCOEI covering supervised/unsupervised algorithms, neural networks, and model evaluation.' },
-    { name: 'Generative AI & Gemini', level: 'Advanced', tag: 'Intelligence', icon: '✨', desc: 'Google Gemini AI Ambassador expertise: prompt design, multimodal models, and integrating AI into practical software.' }
+    { name: 'Python', level: 'Advanced', tag: 'Language', icon: 'code', desc: 'Primary programming language for data structures, machine learning pipelines, automation scripts, and AWS Boto3 SDK.' },
+    { name: 'C / C++', level: 'Intermediate', tag: 'Systems', icon: 'terminal', desc: 'Foundation in algorithmic thinking, memory management, and data structures (Grade A Certified).' },
+    { name: 'JavaScript & React', level: 'Proficient', tag: 'Frontend', icon: 'layers', desc: 'Developing responsive component architectures with React 18, state hooks, and client-side routing.' },
+    { name: 'HTML5, CSS3 & Tailwind', level: 'Advanced', tag: 'UI & layout', icon: 'globe', desc: 'Crafting structured, dark-surface interfaces with predictable spacing, clean contrast, and accessible keyboard states.' },
+    { name: 'Machine Learning & AI', level: 'Specialization', tag: 'Core discipline', icon: 'cpu', desc: 'B.Tech academic specialization at DYPCOEI covering supervised/unsupervised models, neural networks, and model evaluation.' },
+    { name: 'Generative AI & Gemini', level: 'Advanced', tag: 'Intelligence', icon: 'cpu', desc: 'Google Gemini AI Ambassador expertise: prompt design, multimodal models, and integrating AI into practical software.' }
   ]
 };
 
@@ -1092,15 +1425,15 @@ const awsCredentialsData = [
     title: 'Fundamentals of Machine Learning and Artificial Intelligence',
     issuer: 'AWS Training & Certification',
     issuedBy: 'Amazon Web Services (AWS)',
-    date: 'Verified Credential',
-    type: 'Official Technical Credential',
-    status: 'Verified & Completed',
-    badge: 'AWS Certified Learning ✓',
+    date: 'Verified credential',
+    type: 'Technical credential',
+    status: 'Verified & completed',
+    badge: 'AWS verified learning',
     badgeColor: 'amber',
-    icon: '📜',
+    icon: 'file',
     image: '/images/aws-ml-ai-certificate.webp',
     downloadName: 'Mohit-Mundke-AWS-ML-AI-Certificate.jpg',
-    desc: 'Official course completion certificate validating fundamental competencies in machine learning pipelines, supervised and unsupervised algorithms, artificial intelligence principles, and AWS cloud AI services.',
+    desc: 'Course completion certificate validating fundamental concepts in machine learning pipelines, supervised and unsupervised algorithms, AI principles, and AWS cloud AI services.',
     verified: true
   },
   {
@@ -1109,13 +1442,13 @@ const awsCredentialsData = [
     issuer: 'AWS Student Builder Group · DYPCOEI Pune',
     issuedBy: 'Dr. D. Y. Patil College of Engineering & Innovation, Pune',
     date: 'AY 2026–2027',
-    type: 'Campus Leadership Appointment',
-    status: 'Active Appointment',
-    badge: 'Leadership Milestone ✓',
+    type: 'Campus leadership appointment',
+    status: 'Active appointment',
+    badge: 'Leadership milestone',
     badgeColor: 'amber',
-    icon: '☁️',
+    icon: 'cloud',
     image: null,
-    desc: 'Appointed as Student Builder Group Leader for the 2026–2027 academic year, heading campus cloud initiatives, technical workshop coordination, and core team governance at DYPCOEI Pune.',
+    desc: 'Appointed as Student Builder Group Leader for Academic Year 2026–2027, directing campus cloud initiatives, workshop coordination, and core team operations at DYPCOEI Pune.',
     verified: true
   },
   {
@@ -1123,56 +1456,49 @@ const awsCredentialsData = [
     title: 'AWS Skill Builder Learning Pathways',
     issuer: 'AWS Skill Builder',
     issuedBy: 'Amazon Web Services (AWS)',
-    date: 'Ongoing Exploration',
-    type: 'Digital Learning Badges',
-    status: 'Continuous Learning',
-    badge: 'Skill Builder Track',
-    badgeColor: 'blue',
-    icon: '🎓',
+    date: 'Ongoing exploration',
+    type: 'Digital learning track',
+    status: 'Continuous learning',
+    badge: 'Skill Builder track',
+    badgeColor: 'teal',
+    icon: 'graduation',
     image: null,
-    desc: 'Continuous engagement with AWS Skill Builder curriculums, completing foundational learning modules across cloud architecture, security essentials, and developer tools.',
+    desc: 'Ongoing coursework via AWS Skill Builder covering foundational cloud architecture, security essentials, and developer primitives.',
     verified: true
   }
 ];
 
 const awsImpactHighlights = [
   {
-    icon: '🌐',
-    title: 'Demystifying the Cloud for Peers',
-    desc: 'Translating complex AWS terminology into approachable, practical concepts for 1st and 2nd-year engineering students through open discussions and beginner-friendly guides.'
+    icon: 'globe',
+    title: 'Demystifying cloud infrastructure',
+    desc: 'Translating AWS concepts into straightforward practical guides and open discussions for 1st and 2nd-year engineering peers.'
   },
   {
-    icon: '🛠️',
-    title: 'Hands-on Builder Culture',
-    desc: 'Replacing passive slide-reading with live console deployments, showing students that anyone can create an S3 bucket or launch a virtual server in minutes.'
+    icon: 'terminal',
+    title: 'Hands-on builder culture',
+    desc: 'Replacing passive slide presentations with live deployments so students practice launching S3 buckets and compute workloads directly.'
   },
   {
-    icon: '👥',
-    title: 'Empowering the 5 Core Leads',
-    desc: 'Creating an encouraging platform where student directors in events, marketing, technical instruction, media design, and documentation gain real leadership experience.'
+    icon: 'users',
+    title: 'Developing the 5-division team',
+    desc: 'Supporting student leads in events, marketing, technical instruction, media design, and documentation as they run real chapter operations.'
   },
   {
-    icon: '🤝',
-    title: 'Inclusive Cross-Department Community',
-    desc: 'Opening group initiatives across AI & Data Science, Computer Engineering, and related branches to foster collaborative student hackathon teams and peer mentoring.'
+    icon: 'layers',
+    title: 'Cross-department student network',
+    desc: 'Connecting students across AI & Data Science and Computer Engineering to collaborate on hackathon builds and peer mentoring.'
   }
-];
-
-const beyondTechData = [
-  { icon: '🎯', title: 'Problem Solver', desc: 'Love deconstructing complex challenges into simple, elegant systems.' },
-  { icon: '💡', title: 'Always Learning', desc: 'Consistently reading tech documentation, exploring AI papers, and experimenting.' },
-  { icon: '🗣️', title: 'Communicator', desc: 'Passionate about public speaking, presenting ideas, and mentoring peers.' },
-  { icon: '🌱', title: 'Growth Mindset', desc: 'Embracing constructive feedback to refine both code and character daily.' }
 ];
 
 /* ─── GALLERY DATA SOURCES (COMPETITIONS, CERTIFICATES, EVENTS & MEMORIES) ─── */
 const galleryCategories = [
-  { id: 'all', label: 'All Moments', icon: '✨' },
-  { id: 'ambassador', label: 'Google Ambassador', icon: '🌟' },
-  { id: 'certificate', label: 'Certifications', icon: '📜' },
-  { id: 'career', label: 'Career & Memberships', icon: '💼' },
-  { id: 'competition', label: 'Competitions', icon: '🏆' },
-  { id: 'community', label: 'Workshops & Community', icon: '🤝' },
+  { id: 'all', label: 'All moments', icon: 'layers' },
+  { id: 'ambassador', label: 'Google Ambassador', icon: 'award' },
+  { id: 'certificate', label: 'Certifications', icon: 'file' },
+  { id: 'career', label: 'Career & memberships', icon: 'briefcase' },
+  { id: 'competition', label: 'Competitions', icon: 'target' },
+  { id: 'community', label: 'Workshops & community', icon: 'users' },
 ];
 
 const galleryData = [
@@ -1180,13 +1506,13 @@ const galleryData = [
     id: 'gsa-silver-badge-navigator',
     title: 'Google Student Ambassador — Silver Badge "The Navigator"',
     category: 'ambassador',
-    categoryBadge: 'OFFICIAL GOOGLE BADGE',
-    specialBadge: '✦ SILVER BADGE MILESTONE',
-    secondaryBadge: '✦ THE NAVIGATOR',
-    cornerBadge: 'SILVER BADGE · GID: 5314',
+    categoryBadge: 'Official Google badge',
+    specialBadge: 'Silver Badge Milestone',
+    secondaryBadge: 'The Navigator',
+    cornerBadge: 'Silver Badge · GID: 5314',
     gidBadge: 'GID: 5314',
     date: '2026 Milestone',
-    dateFormatted: '2026 · Official Google Recognition',
+    dateFormatted: '2026 · Official Google recognition',
     organization: 'Google Student Ambassadors India · Team Gemini',
     role: 'Google Student Ambassador · Silver Badge (The Navigator)',
     program: 'Google Student Ambassador Program 2026',
@@ -1197,29 +1523,20 @@ const galleryData = [
     image: '/images/gsa-silver-badge-navigator.webp',
     imageAlt: 'Google Student Ambassador Silver Badge — The Navigator — Mohit Mundke (GID: 5314)',
     downloadName: 'Mohit-Mundke-GSA-Silver-Badge-The-Navigator.png',
-    badgeStyle: 'bg-gradient-to-r from-slate-200/25 via-blue-500/25 to-indigo-500/25 border border-slate-300/40 text-slate-100',
-    pulseColor: 'bg-blue-400',
-    cardBg: 'from-slate-900/40 via-[#0a1224] to-[#030610]',
-    cardBorder: 'hover:border-blue-400/50',
-    topGlow: 'bg-blue-500/20',
-    bottomGlow: 'bg-slate-300/15',
-    captionBg: 'bg-slate-900/50 border-blue-500/30',
-    captionLabel: 'text-blue-300',
-    tagColor: 'text-blue-200 hover:border-blue-400/50',
     isFeatured: true,
-    shortDescription: 'Earned the official Silver Badge — "The Navigator" as a Google Student Ambassador (GID: 5314), celebrating leadership in guiding student peers, conducting Google Gemini AI sessions, and community innovation.',
+    shortDescription: 'Earned the official Silver Badge — "The Navigator" as a Google Student Ambassador (GID: 5314), recognizing peer guidance, Google Gemini AI workshops, and campus initiatives.',
     highlightsList: [
-      'Official Google Student Ambassador Milestone',
+      'Official Google Student Ambassador milestone',
       'Silver Badge — The Navigator',
       'Issued to: Mohit Mundke',
       'GID: 5314 · Team Gemini',
-      'AI & Machine Learning Campus Evangelism',
-      'Community Guidance & Mentorship',
-      'Google Gemini AI Developer Advocacy'
+      'AI & Machine Learning campus sessions',
+      'Community guidance & mentorship',
+      'Google Gemini AI developer workshops'
     ],
-    caption: `Proud to achieve the official Silver Badge — "The Navigator" in the Google Student Ambassador Program 2026! 🌟
+    caption: `Achieved the official Silver Badge — "The Navigator" in the Google Student Ambassador Program 2026.
 
-This milestone reflects ongoing commitment to navigating and mentoring peers in modern AI tools, Google Gemini, and developer technologies, turning curiosity into real-world applications across campus.`,
+This milestone reflects months of guiding peers in modern AI tools, Google Gemini, and developer workflows across campus.`,
     tags: [
       '#GoogleStudentAmbassador',
       '#SilverBadge',
@@ -1237,68 +1554,42 @@ This milestone reflects ongoing commitment to navigating and mentoring peers in 
     id: 'gsa-amazon-gift-card-reward',
     title: 'Google Student Ambassador Contributor Reward — First Earned Milestone',
     category: 'ambassador',
-    categoryBadge: 'LEADERSHIP & REWARDS',
-    specialBadge: '✦ FIRST EARNED MILESTONE',
-    secondaryBadge: '✦ CONTRIBUTOR REWARD',
-    cornerBadge: 'AMAZON PAY REWARD · GID: 5314',
+    categoryBadge: 'Leadership & rewards',
+    specialBadge: 'First earned milestone',
+    secondaryBadge: 'Contributor reward',
+    cornerBadge: 'Amazon Pay Reward · GID: 5314',
     gidBadge: 'GID: 5314',
     date: '2026 Milestone',
-    dateFormatted: '2026 · Official Contributor Recognition',
+    dateFormatted: '2026 · Official contributor recognition',
     organization: 'Google Student Ambassadors India · Pine Labs',
     role: 'Google Student Ambassador (GID: 5314)',
     program: 'Google Student Ambassador Program 2026',
     institution: 'Dr. D. Y. Patil College of Engineering & Innovation (DYPCEI)',
     association: 'Team Gemini & Google Student Community',
     issuedTo: 'Mohit Yogeshkumar Mundke',
-    actionButtonText: 'View Reward Details',
+    actionButtonText: 'View reward details',
     image: '/images/gsa-amazon-gift-card-reward.webp',
     imageAlt: 'Google Student Ambassador Contributor Reward Amazon Gift Card — Mohit Yogeshkumar Mundke (GID: 5314)',
     downloadName: 'Mohit-Mundke-GSA-Amazon-Gift-Card-Reward.jpg',
-    badgeStyle: 'bg-gradient-to-r from-emerald-600/25 via-teal-600/25 to-blue-500/25 border border-emerald-400/40 text-emerald-300',
-    pulseColor: 'bg-emerald-400',
-    cardBg: 'from-emerald-950/20 via-[#040e16] to-[#030610]',
-    cardBorder: 'hover:border-emerald-500/40',
-    topGlow: 'bg-emerald-600/15',
-    bottomGlow: 'bg-teal-500/15',
-    captionBg: 'bg-emerald-950/25 border-emerald-500/25',
-    captionLabel: 'text-emerald-400',
-    tagColor: 'text-emerald-300 hover:border-emerald-500/40',
     isFeatured: true,
-    shortDescription: 'A deeply meaningful milestone — receiving an Amazon Pay reward for active community leadership, technical sessions, and hands-on participation as a Google Student Ambassador.',
+    shortDescription: 'Received an Amazon Pay contributor reward for community leadership, technical sessions, and active participation as a Google Student Ambassador (GID: 5314).',
     highlightsList: [
       'Official GSA Contributor Reward',
-      'First Independent Earnings Milestone',
+      'First independent earned milestone',
       'Google Student Ambassador Program 2026',
-      'Community Contributions & Event Participation',
-      'Value of Showing Up & Consistent Effort',
+      'Community contributions & event participation',
       'Issued to: Mohit Yogeshkumar Mundke',
       'Order: ARRS0000011847 via Pine Labs',
       'Team Gemini — GID: 5314'
     ],
-    caption: `A Small Win That Means the World — Celebrating My First Earned Milestone ✨🎁
+    caption: `Received a ₹500 Amazon Gift Card as an official contributor reward for active participation in the Google Student Ambassador Program 2026 (GID: 5314).
 
-Grateful and excited to share that I’ve received a ₹500 Amazon Gift Card as an official reward for my contributions as a Google Student Ambassador 2026 (GID: 5314).
-
-While ₹500 might seem like a modest number to some, to me it holds deep personal significance — because it represents my very first earned income. 🥹✨
-
-It isn’t about the monetary figure. It’s about the unforgettable feeling of earning something entirely through my own dedication, curiosity, participation, and the work I’ve poured into the student tech community over these past months.
-
-For me, this reward is a tangible reminder of a timeless truth:
-"Showing up consistently, experimenting boldly, creating value, and helping others always matters."
-
-Every small milestone is a stepping stone toward the bigger vision. I’m deeply grateful for the opportunities to build with Google Gemini, organize campus sessions, and collaborate with inspiring student developers across India.
-
-Here’s to continuous learning, embracing new challenges, and many more milestones ahead! 🌱🚀
-
-A heartfelt thank you to Google, Team Gemini, Google Student Ambassadors (India), and Ping Network for recognizing student efforts and making this journey so rewarding! ✨
-
-GID: 5314`,
+It represents my first independent earned recognition stemming from consistent student community work, campus workshops with Google Gemini, and collaborative developer events.`,
     tags: [
       '#GoogleStudentAmbassador',
       '#TeamGemini',
       '#GoogleGemini',
       '#FirstIncome',
-      '#SmallWins',
       '#ContributorReward',
       '#GSA2026',
       '#CampusLeadership',
@@ -1312,66 +1603,38 @@ GID: 5314`,
     id: 'team-gemini-explorer-rewards-600-points',
     title: 'Team Gemini Explorer Milestone — 600 Points & Rewards',
     category: 'ambassador',
-    categoryBadge: 'LEADERSHIP & AMBASSADORSHIP',
-    specialBadge: '✦ 600 POINTS MILESTONE',
-    secondaryBadge: '✦ EXPLORER REWARDS',
-    cornerBadge: 'BRONZE EXPLORER · 600 PTS',
+    categoryBadge: 'Leadership & ambassadorship',
+    specialBadge: '600 points milestone',
+    secondaryBadge: 'Explorer rewards',
+    cornerBadge: 'Bronze Explorer · 600 pts',
     gidBadge: 'GID: 5314',
     date: 'September 2026',
-    dateFormatted: 'September 2026 · 5-Month Ambassador Milestone',
+    dateFormatted: 'September 2026 · 5-month ambassador milestone',
     organization: 'Google Student Ambassadors India · Team Gemini',
     role: 'Google Student Ambassador · Team Gemini Explorer',
     program: 'Google Student Ambassador Program 2026',
     institution: 'Dr. D. Y. Patil College of Engineering & Innovation (DYPCEI)',
     association: 'Team Gemini & Google Student Community',
-    actionButtonText: 'View Milestone',
+    actionButtonText: 'View milestone',
     image: '/images/team-gemini-explorer-rewards-600-points.webp',
     imageAlt: 'Team Gemini Explorer 600 Points Milestone Rewards — Notebook, Pen & Bronze Box — Mohit Mundke (GID: 5314)',
     downloadName: 'Mohit-Mundke-Team-Gemini-Explorer-Rewards-600-Points.jpg',
-    badgeStyle: 'bg-gradient-to-r from-blue-600/25 via-violet-600/25 to-cyan-500/25 border border-cyan-400/40 text-cyan-300',
-    pulseColor: 'bg-cyan-400',
-    cardBg: 'from-blue-950/20 via-[#070e1c] to-[#030610]',
-    cardBorder: 'hover:border-cyan-500/40',
-    topGlow: 'bg-blue-600/15',
-    bottomGlow: 'bg-cyan-500/15',
-    captionBg: 'bg-blue-950/25 border-cyan-500/25',
-    captionLabel: 'text-cyan-400',
-    tagColor: 'text-cyan-300 hover:border-blue-500/40',
     isFeatured: true,
-    shortDescription: '600 points unlocked after 5 months of active ambassadorship — celebrating the official Team Gemini Bronze Explorer rewards, consistent AI experimentation, and community impact.',
+    shortDescription: '600 points reached after 5 months of ambassadorship — Team Gemini Bronze Explorer kit recognizing hands-on AI experimentation and community impact.',
     highlightsList: [
-      '600 Points Milestone Achieved',
-      '5 Months as Google Student Ambassador',
-      'Team Gemini Explorer Rewards Unlocked',
-      'Official Ambassador Hardcover Notebook',
-      'Engraved 2026 Ambassador Pen',
-      'Brainstorming & Structuring Ideas with Gemini',
-      'Hands-on AI Experimentation & Learning',
+      '600 points milestone achieved',
+      '5 months as Google Student Ambassador',
+      'Team Gemini Explorer rewards unlocked',
+      'Official ambassador hardcover notebook',
+      'Engraved 2026 ambassador pen',
       'Team Gemini — GID: 5314'
     ],
-    caption: `600 Points. 5 Months. Infinite Curiosity, Ideas & Memories. 🚀✨
+    caption: `Reached 600 points across 5 months as a Google Student Ambassador (GID: 5314), unlocking the Team Gemini Bronze Explorer kit.
 
-When I started my journey as a Google Student Ambassador (GID: 5314), I knew it would be an incredible opportunity to learn, explore, and connect with a passionate developer community. What I didn’t realize was just how deeply Google Gemini would become woven into my daily workflow.
-
-Over the past 5 months, Gemini has been my constant creative partner and technical catalyst:
-• 💡 Brainstorming innovative ideas & turning raw thoughts into structured roadmaps
-• 🔍 Deconstructing complex concepts & exploring cutting-edge AI technologies
-• 🛠️ Accelerating project development, refining code, and building smarter solutions
-• 🎨 Creating engaging content & empowering peers across campus
-
-One of the most rewarding aspects of the #TeamGemini journey is its milestone system. By actively participating, completing technical activities, and contributing to the student community, we earn points and unlock new achievements.
-
-Today, I’m thrilled to share that I have crossed 600 points and received these official Team Gemini Bronze Explorer rewards! 💙
-
-To me, this notebook, engraved 2026 Ambassador pen, and Explorer kit represent far more than just goodies — they stand for the consistency, curiosity, and effort invested over the past five months.
-
-The biggest lesson of this journey? The best way to understand technology isn’t just to use it, but to explore, experiment, build, and innovate with it.
-
-5 months down.
-600 points achieved.
-And honestly… this is just the beginning. 🚀
-
-Thank you, #TeamGemini, for making this journey so exciting! ✨`,
+Key areas throughout those months:
+- Structuring project roadmaps with Gemini
+- Exploring applied AI technologies with campus peers
+- Refining development workflows and organizing campus activities`,
     tags: [
       '#GoogleStudentAmbassador',
       '#TeamGemini',
@@ -1381,71 +1644,43 @@ Thank you, #TeamGemini, for making this journey so exciting! ✨`,
       '#ExplorerRewards',
       '#BronzeExplorer',
       '#GSA2026',
-      '#AI',
-      '#ArtificialIntelligence',
-      '#GenerativeAI',
-      '#CampusLeadership',
-      '#Innovation',
-      '#TechCommunity',
-      '#StudentAmbassador'
+      '#CampusLeadership'
     ]
   },
   {
     id: 'gsa-august-2026-highlights',
     title: 'August 2026 Monthly Highlights — Google Student Ambassador',
     category: 'ambassador',
-    categoryBadge: 'LEADERSHIP & MONTHLY HIGHLIGHTS',
-    specialBadge: '✦ MONTHLY IMPACT',
-    secondaryBadge: '✦ FUND MY CRAZY',
-    cornerBadge: 'FUND MY CRAZY · GID: 5314',
+    categoryBadge: 'Leadership & monthly highlights',
+    specialBadge: 'Monthly impact',
+    secondaryBadge: 'Fund My Crazy',
+    cornerBadge: 'Fund My Crazy · GID: 5314',
     gidBadge: 'GID: 5314',
     date: 'August 2026',
-    dateFormatted: 'August 2026 · Monthly Highlights',
+    dateFormatted: 'August 2026 · Monthly highlights',
     organization: 'Google Student Ambassadors · Team Gemini',
     role: 'Google Student Ambassador',
     program: 'Google Student Ambassador Program 2026',
-    monthBadge: 'AUGUST 2026',
+    monthBadge: 'August 2026',
     association: 'Team Gemini & Google Student Community',
-    actionButtonText: 'View Full Highlights',
+    actionButtonText: 'View full highlights',
     image: '/images/gsa-august-2026-highlights.webp',
     imageAlt: 'Google Student Ambassador August 2026 Monthly Highlights — Fund My Crazy — Mohit Mundke (GID: 5314)',
     downloadName: 'Mohit-Mundke-GSA-August-2026-Highlights.jpg',
-    badgeStyle: 'bg-gradient-to-r from-blue-600/25 via-violet-600/25 to-yellow-500/25 border border-blue-400/40 text-blue-300',
-    pulseColor: 'bg-yellow-400',
-    cardBg: 'from-blue-950/20 via-[#0c0a1a] to-[#030610]',
-    cardBorder: 'hover:border-blue-500/40',
-    topGlow: 'bg-blue-600/15',
-    bottomGlow: 'bg-violet-500/15',
-    captionBg: 'bg-blue-950/25 border-blue-500/25',
-    captionLabel: 'text-yellow-400',
-    tagColor: 'text-yellow-300 hover:border-blue-500/40',
     isFeatured: true,
-    shortDescription: 'Learning. Building. Inspiring. — August leadership highlights showcasing organizing Fund My Crazy, converting ideas into live demos, community collaboration, and personal growth as an Ambassador.',
+    shortDescription: 'August leadership highlights documenting the organization of Fund My Crazy, live student demos, and campus collaboration.',
     highlightsList: [
       'Organized and hosted Fund My Crazy',
-      'Collaborated with students, creators, and innovators',
-      'Turned creative ideas into real demos and experiences',
-      'Worked on planning, communication, and collaboration',
-      'Project and event execution',
-      'Built stronger leadership skills & adaptability',
-      'Key Takeaway: Empowering ideas and bringing people together',
+      'Collaborated with students, creators, and builders',
+      'Turned early ideas into live demos',
+      'Event planning, communication, and execution',
       'Team Gemini — GID: 5314'
     ],
-    caption: `This month pushed me far beyond my comfort zone as a Google Gemini Student Ambassador. 🚀
+    caption: `August summary as a Google Gemini Student Ambassador (GID: 5314):
 
-From organizing Fund My Crazy to connecting with incredible students, creators, and innovators, I got a glimpse of what campus leadership truly looks like.
+From organizing Fund My Crazy to coordinating student creators and builders, turning an event concept into live student demos required structured planning, clear communication, and adaptability.
 
-One of my biggest challenges was turning an idea into something people could actually see, experience, and connect with. At first, there were countless moving parts, uncertainties, and decisions to make. But the process taught me something valuable: great ideas need more than creativity. They need planning, communication, collaboration, and adaptability.
-
-The highlight of the month was seeing Fund My Crazy bring ideas to life, transforming concepts into demos, visuals, and experiences. It reminded me that student communities grow when people stay curious, collaborate openly, and have the courage to experiment.
-
-💡 My biggest takeaway:
-"Leadership isn’t about doing everything yourself. It’s about bringing the right people together, empowering their ideas, and creating an environment where everyone feels encouraged to build something meaningful."
-
-This month didn’t just help me create better.
-It taught me to lead better.
-
-GID: 5314`,
+Key takeaway: leadership is bringing peers together and giving strong ideas a real environment to ship.`,
     tags: [
       '#GoogleGeminiStudentAmbassador',
       '#GoogleStudentAmbassador',
@@ -1453,12 +1688,7 @@ GID: 5314`,
       '#TeamGemini',
       '#MonthlyHighlights',
       '#CampusLeadership',
-      '#Innovation',
-      '#StudentCommunity',
-      '#Collaboration',
-      '#Leadership',
       '#FundMyCrazy',
-      '#AI',
       '#GoogleGemini'
     ]
   },
@@ -1466,10 +1696,10 @@ GID: 5314`,
     id: 'thiranex-internship-offer',
     title: 'Internship in Full Stack Development',
     category: 'career',
-    categoryBadge: 'CAREER & PROFESSIONAL EXPERIENCE',
-    specialBadge: '✦ CAREER MILESTONE',
-    secondaryBadge: 'REMOTE INTERNSHIP',
-    cornerBadge: 'FULL STACK DEVELOPMENT',
+    categoryBadge: 'Career & professional experience',
+    specialBadge: 'Career milestone',
+    secondaryBadge: 'Remote internship',
+    cornerBadge: 'Full Stack Development',
     gidBadge: 'THX-AUG1126-479',
     date: '11 Aug 2026 — 10 Sept 2026',
     dateFormatted: '11 August 2026 — 10 September 2026',
@@ -1477,60 +1707,34 @@ GID: 5314`,
     role: 'Intern — Full Stack Development',
     program: 'Full Stack Development Internship',
     association: 'Thiranex Engineering Team · Remote / Project-Based',
-    actionButtonText: 'View Offer Letter',
+    actionButtonText: 'View offer letter',
     image: '/images/thiranex-internship-offer-letter.webp',
     imageAlt: 'Thiranex Offer Letter for Internship in Full Stack Development — Mohit Yogeshkumar Mundke (THX-AUG1126-479)',
     downloadName: 'Mohit-Mundke-Thiranex-Internship-Offer-Letter.jpg',
-    badgeStyle: 'bg-gradient-to-r from-blue-600/25 via-cyan-600/25 to-indigo-600/25 border border-cyan-400/40 text-cyan-300',
-    pulseColor: 'bg-cyan-400',
-    cardBg: 'from-blue-950/20 via-[#070e1c] to-[#030610]',
-    cardBorder: 'hover:border-cyan-500/40',
-    topGlow: 'bg-blue-600/15',
-    bottomGlow: 'bg-cyan-500/15',
-    captionBg: 'bg-blue-950/25 border-cyan-500/25',
-    captionLabel: 'text-cyan-400',
-    tagColor: 'text-cyan-300 hover:border-blue-500/40',
     isFeatured: true,
-    shortDescription: 'Selected for Internship in Full Stack Development at Thiranex — working on industry-oriented practical projects, component architecture, and real-world web applications under professional mentorship.',
+    shortDescription: 'Selected for the Internship in Full Stack Development at Thiranex — building industry-oriented web features, component architectures, and practical API integrations.',
     highlightsList: [
-      'Selected for Internship in Full Stack Development',
-      'Organization: Thiranex',
       'Role: Intern — Full Stack Development',
-      'Work Mode: Remote / Project-Based',
+      'Organization: Thiranex',
+      'Work mode: Remote / project-based',
       'Commencement: 11 August 2026',
       'Completion: 10 September 2026',
-      'Industry-oriented practical projects',
-      'Professional mentorship',
-      'Hands-on Full Stack Development experience'
+      'Hands-on full-stack software deliverables'
     ],
-    caption: `🚀 Excited to Begin a New Chapter!
+    caption: `Selected for the Full Stack Development Internship at Thiranex.
 
-I’m thrilled to share that I’ve been selected for an Internship in Full Stack Development at Thiranex. 💻✨
+Role: Intern — Full Stack Development
+Organization: Thiranex
+Duration: 11 August 2026 — 10 September 2026
+Mode: Remote / project-based
 
-This opportunity marks another step forward in my journey of turning knowledge into real-world skills and building practical solutions.
-
-Over the coming weeks, I’ll be working on industry-oriented projects, gaining hands-on experience in Full Stack Development, and learning under professional mentorship.
-
-📌 Role: Intern — Full Stack Development
-🏢 Organization: Thiranex
-📅 Duration: 11 August 2026 — 10 September 2026
-🌐 Mode: Remote / Project-Based
-
-I’m grateful for this opportunity and excited for the learning, challenges, and experiences ahead. Looking forward to building, learning, and growing! 🚀
-
-Here’s to the next chapter! 🌱💻`,
+Focused on translating coursework into practical web components and structured codebases under engineering mentorship.`,
     tags: [
       '#Internship',
       '#FullStackDevelopment',
       '#Thiranex',
       '#WebDevelopment',
       '#SoftwareDevelopment',
-      '#Learning',
-      '#CareerGrowth',
-      '#TechJourney',
-      '#StudentDeveloper',
-      '#ProfessionalGrowth',
-      '#FullStackDeveloper',
       '#RemoteInternship'
     ]
   },
@@ -1538,145 +1742,98 @@ Here’s to the next chapter! 🌱💻`,
     id: 'gsa-july-2026-highlights',
     title: 'Google Student Ambassador Highlights — July 2026',
     category: 'ambassador',
-    categoryBadge: 'LEADERSHIP & AMBASSADORSHIP',
-    specialBadge: '✦ BRONZE BADGE MILESTONE',
-    secondaryBadge: '✦ JULY HIGHLIGHTS',
-    cornerBadge: 'BRONZE BADGE · GID: 5314',
+    categoryBadge: 'Leadership & ambassadorship',
+    specialBadge: 'Bronze badge milestone',
+    secondaryBadge: 'July highlights',
+    cornerBadge: 'Bronze Badge · GID: 5314',
     gidBadge: 'GID: 5314',
     date: 'July 2026',
-    dateFormatted: 'July 2026 · Monthly Highlights',
+    dateFormatted: 'July 2026 · Monthly highlights',
     organization: 'Google Student Ambassadors India · Team Gemini',
     role: 'Google Student Ambassador · Bronze Badge',
     program: 'Google Student Ambassador Program 2026',
     institution: 'Dr. D. Y. Patil College of Engineering & Innovation (DYPCEI)',
     association: 'Team Gemini & Google Student Community',
-    actionButtonText: 'View July Highlights',
+    actionButtonText: 'View July highlights',
     image: '/images/gsa-july-2026-highlights.webp',
     imageAlt: 'Google Student Ambassador July Monthly Highlights — Bronze Badge — Mohit Yogeshkumar Mundke (GID: 5314)',
     downloadName: 'Mohit-Mundke-GSA-July-2026-Highlights.jpg',
-    badgeStyle: 'bg-gradient-to-r from-amber-600/25 via-violet-600/25 to-blue-500/25 border border-amber-400/40 text-amber-300',
-    pulseColor: 'bg-amber-400',
-    cardBg: 'from-amber-950/20 via-[#0a0718] to-[#030610]',
-    cardBorder: 'hover:border-amber-500/40',
-    topGlow: 'bg-amber-600/15',
-    bottomGlow: 'bg-violet-500/15',
-    captionBg: 'bg-amber-950/25 border-amber-500/25',
-    captionLabel: 'text-amber-400',
-    tagColor: 'text-amber-300 hover:border-violet-500/40',
     isFeatured: true,
-    shortDescription: 'Learning. Leading. Inspiring with Gemini ✨ — July progress dashboard showcasing product trials, content creation, analytics tracking, and earning the Bronze Badge.',
+    shortDescription: 'July progress summary covering product trials, content creation, analytics review, and earning the Bronze Badge.',
     highlightsList: [
       'Google Student Ambassador — July 2026',
-      'Bronze Badge Earned',
-      'Product Trials (Laboratory Flask)',
-      'Content Creation (Video / Clapper)',
-      'Monthly Highlights (Analytics / Dashboard)',
-      'Product Understanding (Search Exploration)',
-      'Boost Google Initiatives (Megaphone)',
+      'Bronze Badge earned',
+      'Product trials & testing',
+      'Technical video walkthroughs',
+      'Monthly progress analytics',
       'Team Gemini — GID: 5314'
     ],
-    caption: `Learning. Leading. Inspiring with Gemini ✨
-
-July was all about progress, passion, and purpose. As a Google Student Ambassador representing Team Gemini (GID: 5314), I engaged in hands-on product trials, video content creation, analytics tracking, and community tech initiatives.
-
-Honored to earn the Bronze Badge milestone this month! Grateful for every opportunity to learn, lead, and inspire. Let's keep building the future together 🚀`,
+    caption: `July highlights representing Team Gemini (GID: 5314): completed product trials, technical walkthroughs, and analytics tracking while earning the Bronze Badge milestone.`,
     tags: [
       '#GoogleStudentAmbassador',
       '#TeamGemini',
       '#GoogleGemini',
-      '#GeminiAI',
       '#BronzeBadge',
       '#GSA2026',
-      '#JulyHighlights',
-      '#AI',
-      '#Leadership',
-      '#ContentCreation',
-      '#Innovation',
-      '#TechCommunity'
+      '#JulyHighlights'
     ]
   },
   {
     id: 'brain-foundation-member',
     title: 'Bharat Research in AI and NextGen Foundation Membership 2026',
     category: 'career',
-    categoryBadge: 'MEMBERSHIP & COMMUNITY',
-    specialBadge: '✦ COMMUNITY ACHIEVEMENT',
-    secondaryBadge: 'MEMBER 2026',
-    cornerBadge: 'OFFICIAL CERTIFICATE OF MEMBERSHIP',
+    categoryBadge: 'Membership & community',
+    specialBadge: 'Community recognition',
+    secondaryBadge: 'Member 2026',
+    cornerBadge: 'Certificate of membership',
     gidBadge: 'BRAIN-DRY261-S024',
     date: '02 July 2026',
-    dateFormatted: '02 July 2026 · Valid Until 31 Dec 2026',
+    dateFormatted: '02 July 2026 · Valid until 31 Dec 2026',
     organization: 'Bharat Research in AI and NextGen Foundation (BRAIN)',
     role: 'Official Member',
     membership: 'BRAIN Academic Institution Membership',
     institution: 'Dr. D. Y. Patil College of Engineering & Innovation (DYPCEI)',
     association: 'AI & NextGen Research Community',
-    actionButtonText: 'View Full Certificate',
+    actionButtonText: 'View certificate',
     image: '/images/brain-certificate-membership.webp',
     imageAlt: 'Bharat Research in AI and NextGen Foundation Certificate of Membership — Mohit Yogeshkumar Mundke',
     downloadName: 'Mohit-Mundke-BRAIN-Membership-2026.jpg',
-    badgeStyle: 'bg-gradient-to-r from-blue-700/25 via-emerald-600/25 to-amber-500/25 border border-emerald-400/40 text-emerald-300',
-    pulseColor: 'bg-emerald-400',
-    cardBg: 'from-blue-950/20 via-[#05111b] to-[#030610]',
-    cardBorder: 'hover:border-emerald-500/40',
-    topGlow: 'bg-blue-600/15',
-    bottomGlow: 'bg-emerald-500/15',
-    captionBg: 'bg-blue-950/25 border-emerald-500/25',
-    captionLabel: 'text-emerald-400',
-    tagColor: 'text-emerald-300 hover:border-blue-500/40',
     isFeatured: true,
-    shortDescription: 'Official Academic Institution Membership with Bharat Research in AI and NextGen Foundation (BRAIN) — dedicated to AI research, emerging technologies, innovation, and impactful community initiatives.',
+    shortDescription: 'Academic Institution Membership with Bharat Research in AI and NextGen Foundation (BRAIN) supporting AI research collaboration and student technology initiatives.',
     highlightsList: [
       'Official BRAIN Member',
       'Bharat Research in AI and NextGen Foundation',
       'AI, Innovation & Technology Community',
-      'Academic Institution Membership',
       'Membership ID: BRAIN-DRY261-S024',
-      'Issued: 02 July 2026',
-      'Valid Until: 31 December 2026',
+      'Issued: 02 July 2026 · Valid until: 31 Dec 2026',
       'Dr. D. Y. Patil College of Engineering & Innovation'
     ],
-    caption: `Excited to share another meaningful milestone in my journey! 🎉
-
-I’m honored to officially become a member of the Bharat Research in AI and NextGen Foundation (BRAIN).
-
-Being part of a community dedicated to AI, innovation, and technology-driven impact is an incredible opportunity to learn, collaborate, and contribute alongside passionate changemakers.
-
-As an AI & Data Science student, I look forward to expanding my knowledge, working on meaningful initiatives, exploring new opportunities, and growing with this inspiring network.
-
-Grateful for this opportunity and excited for everything that lies ahead. Here’s to continuous learning, innovation, and making a difference! 🚀`,
+    caption: `Official member of the Bharat Research in AI and NextGen Foundation (BRAIN · ID: BRAIN-DRY261-S024), collaborating with student peers on applied AI research discussions and initiatives.`,
     tags: [
       '#ArtificialIntelligence',
       '#AI',
       '#MachineLearning',
-      '#Innovation',
-      '#TechCommunity',
-      '#Student',
-      '#AIResearch',
-      '#Leadership',
-      '#FutureReady',
-      '#Learning',
       '#BRAIN',
-      '#ProfessionalGrowth'
+      '#AIResearch'
     ]
   },
   {
     id: 'gsa-june-2026-insights',
     title: 'Google Student Ambassador Highlights — June 2026',
     category: 'ambassador',
-    categoryBadge: 'LEADERSHIP & AMBASSADORSHIP',
-    specialBadge: '✦ FEATURED JOURNEY',
-    secondaryBadge: '✦ MONTHLY HIGHLIGHTS',
-    cornerBadge: '📸 5 HIGHLIGHTS & PHOTOS',
+    categoryBadge: 'Leadership & ambassadorship',
+    specialBadge: 'Featured journey',
+    secondaryBadge: 'Monthly highlights',
+    cornerBadge: '5 highlights & photos',
     gidBadge: 'GID: 5314',
     date: 'June 2026',
-    dateFormatted: 'June 2026 · Monthly Milestone',
+    dateFormatted: 'June 2026 · Monthly milestone',
     organization: 'Google Student Ambassadors India · Team Gemini',
     role: 'Student Ambassador',
     program: 'Google Student Ambassador Program 2026',
     institution: 'Dr. D. Y. Patil College of Engineering & Innovation (DYPCEI)',
     association: 'Team Gemini & Google Student Community',
-    actionButtonText: 'View Journey',
+    actionButtonText: 'View journey',
     image: '/images/gsa-june-2026-insights.webp',
     imageAlt: 'Google Student Ambassador Highlights — June 2026 — Mohit Mundke (GID: 5314)',
     downloadName: 'Mohit-Mundke-GSA-June-2026-Highlights.jpg',
@@ -1707,69 +1864,36 @@ Grateful for this opportunity and excited for everything that lies ahead. Here�
         caption: 'Official Google Student Ambassador T-Shirt, Cap, Stickers & Kit'
       }
     ],
-    badgeStyle: 'bg-gradient-to-r from-blue-600/25 via-violet-600/25 to-amber-500/25 border border-blue-500/40 text-blue-300',
-    pulseColor: 'bg-amber-400',
-    cardBg: 'from-blue-950/20 via-[#0a0718] to-[#030610]',
-    cardBorder: 'hover:border-amber-500/40',
-    topGlow: 'bg-blue-600/15',
-    bottomGlow: 'bg-amber-500/15',
-    captionBg: 'bg-blue-950/25 border-blue-500/25',
-    captionLabel: 'text-blue-400',
-    tagColor: 'text-amber-300 hover:border-blue-500/40',
     isFeatured: true,
-    shortDescription: 'A documented journey and milestone of my first month as a Google Student Ambassador — pushing boundaries, exploring Gemini AI, creating content, and leading on campus.',
+    shortDescription: 'Documented record of my first month as a Google Student Ambassador — running Gemini demos, creating educational content, and collaborating with fellow ambassadors.',
     highlightsList: [
       'Google Student Ambassador — June 2026',
       'AI Demo Event — Gemini & Lyria Showcase',
-      'Tech Connections with Fellow Ambassadors',
-      'Video Content Creation',
-      'Creative Reel Creation',
-      'AI Exploration & Learning',
-      'Welcome Kit Received',
-      'Behind-the-Scenes Event Planning',
-      'Leadership Growth',
+      'Connections with fellow ambassadors',
+      'Video content creation',
+      'Welcome kit received',
       'Team Gemini — GID: 5314'
     ],
-    caption: `My journey as a Google Student Ambassador this month was all about pushing boundaries, embracing innovation, and transforming curiosity into action. 🚀✨
-
-From exploring Google's latest technologies and experimenting with powerful AI tools like Gemini, to creating content, collaborating with fellow ambassadors, and sharing ideas with the community — every experience became an opportunity to learn, innovate, and grow.
-
-This month also pushed me beyond my comfort zone. Through new challenges, creative projects, AI exploration, content creation, and meaningful connections, I strengthened my communication, creativity, leadership, and problem-solving skills.
-
-One of the most exciting parts of the journey was connecting with fellow ambassadors and becoming part of a community filled with curious minds, creators, innovators, and future tech leaders. 💙
-
-Grateful for the experiences, opportunities, and memories from my first month as a Google Student Ambassador.
-
-This is just the beginning. More learning, more creating, more innovation ahead. 🚀`,
+    caption: `First month summary as a Google Student Ambassador (GID: 5314): from Gemini & Lyria technical demos to onboarding milestones and connecting with student builders across India.`,
     tags: [
       '#GoogleStudentAmbassador',
       '#GSA2026',
-      '#Google',
       '#TeamGemini',
       '#GoogleGemini',
       '#GeminiAI',
-      '#ArtificialIntelligence',
-      '#GenerativeAI',
-      '#Leadership',
-      '#CampusLeadership',
-      '#TechCommunity',
-      '#Innovation',
-      '#StudentAmbassador',
-      '#ContentCreation',
-      '#AICommunity',
-      '#GoogleStudents'
+      '#CampusLeadership'
     ]
   },
   {
     id: 'google-gemini-ambassador-2026',
     title: 'Google Gemini AI Student Ambassador Program 2026',
     category: 'ambassador',
-    categoryBadge: 'LEADERSHIP & AMBASSADORSHIP',
-    specialBadge: '✦ FEATURED ACHIEVEMENT',
-    cornerBadge: 'OFFICIAL GSA APPOINTMENT',
+    categoryBadge: 'Leadership & ambassadorship',
+    specialBadge: 'Featured achievement',
+    cornerBadge: 'Official GSA appointment',
     gidBadge: 'GID: 5314',
     date: 'May 2026 – Present',
-    dateFormatted: 'May 2026 · Official Appointment',
+    dateFormatted: 'May 2026 · Official appointment',
     organization: 'Google Student Ambassadors India · Google Gemini',
     role: 'Campus Ambassador — 2026',
     institution: 'Dr. D. Y. Patil College of Engineering & Innovation (DYPCEI)',
@@ -1777,49 +1901,28 @@ This is just the beginning. More learning, more creating, more innovation ahead.
     image: '/images/google-gemini-ambassador-2026.webp',
     imageAlt: 'Google Gemini AI Student Ambassador Program 2026 Announcement Poster — Mohit Mundke (GID: 5314)',
     downloadName: 'Mohit-Mundke-Google-Gemini-Ambassador-2026.jpg',
-    badgeStyle: 'bg-gradient-to-r from-blue-600/25 via-violet-600/25 to-cyan-500/25 border border-blue-500/40 text-blue-300',
-    pulseColor: 'bg-blue-400',
-    cardBg: 'from-blue-950/20 via-[#070d1e] to-[#030610]',
-    cardBorder: 'hover:border-blue-500/50',
-    topGlow: 'bg-blue-600/15',
-    bottomGlow: 'bg-cyan-500/15',
-    captionBg: 'bg-blue-950/25 border-blue-500/25',
-    captionLabel: 'text-blue-400',
-    tagColor: 'text-cyan-300 hover:border-blue-500/40',
     isFeatured: true,
     highlights: [
       { label: 'Role', value: 'Campus Ambassador' },
       { label: 'Identity', value: 'GID: 5314' },
       { label: 'Focus', value: 'Google Gemini & AI Projects' }
     ],
-    caption: `Excited to announce that I’ve officially joined the Google Gemini AI Student Ambassador Program 2026 as a Campus Ambassador! 🚀✨
-
-Grateful for the opportunity to represent Gemini AI at my college and become part of a nationwide community of innovators, creators, and future tech leaders.
-
-Looking forward to building impactful AI projects, creating content around Gemini AI, organizing engaging activities on campus, and connecting with amazing creators and developers across India. 💙
-
-This is just the beginning of an incredible journey with AI and innovation! ✨`,
+    caption: `Joined the Google Gemini AI Student Ambassador Program 2026 as Campus Ambassador (GID: 5314) representing DYPCOEI Pune and building campus developer workshops around Gemini AI.`,
     tags: [
       '#GoogleStudentAmbassador',
       '#GSA2026',
       '#TeamGemini',
       '#GoogleGemini',
       '#GeminiAI',
-      '#GoogleGeminiAI',
-      '#AI',
-      '#ArtificialIntelligence',
-      '#Innovation',
-      '#TechCommunity',
-      '#CampusAmbassador',
-      '#GenerativeAI'
+      '#CampusAmbassador'
     ]
   },
   {
     id: 'imarticus-c-cpp-cert',
     title: 'C & C++ Programming',
     category: 'certificate',
-    categoryBadge: 'CERTIFICATION',
-    cornerBadge: 'CERTIFICATE OF PROFICIENCY',
+    categoryBadge: 'Certification',
+    cornerBadge: 'Certificate of proficiency',
     date: '08 May 2026',
     dateFormatted: '08 May 2026',
     organization: 'Imarticus Learning',
@@ -1828,43 +1931,17 @@ This is just the beginning of an incredible journey with AI and innovation! ✨`
     image: '/images/imarticus-c-cpp-certificate.webp',
     imageAlt: 'C & C++ Programming Certificate of Proficiency — Imarticus Learning — Grade A — Mohit Mundke',
     downloadName: 'Mohit-Mundke-Imarticus-C-CPP-Certificate.jpg',
-    badgeStyle: 'bg-gradient-to-r from-emerald-600/20 via-teal-500/20 to-cyan-500/20 border-emerald-500/40 text-emerald-300',
-    pulseColor: 'bg-emerald-400',
-    cardBg: 'from-emerald-950/15 via-[#060e10] to-[#030610]',
-    cardBorder: 'hover:border-emerald-500/40',
-    topGlow: 'bg-emerald-600/10',
-    bottomGlow: 'bg-teal-600/10',
-    captionBg: 'bg-emerald-950/20 border-emerald-500/20',
-    captionLabel: 'text-emerald-400',
-    tagColor: 'text-emerald-300 hover:border-emerald-500/40',
     isFeatured: false,
     scoreDetails: {
       consolidated: 'Grade: A',
       assignments: 'Certificate ID: 5RSQBQIZVOH',
       proctoredExam: 'NSDC & Skill India'
     },
-    caption: `Grateful to share that I’ve successfully completed the C & C++ Programming certification from Imarticus Learning with an A Grade 🎉
-
-This journey helped me strengthen my fundamentals in:
-
-• C Programming
-• C++ Concepts
-• Functions & Pointers
-• Object-Oriented Programming
-• Problem Solving & Logic Building
-
-A big thanks to everyone who supported and guided me throughout the learning process. Looking forward to applying these skills in more projects and real-world development 🚀`,
+    caption: `Completed the C & C++ Programming certification from Imarticus Learning with Grade A (NSDC & Skill India · Certificate ID: 5RSQBQIZVOH), covering pointers, memory model fundamentals, OOP, and core data structures.`,
     tags: [
-      '#Programming',
       '#CProgramming',
       '#CPP',
-      '#Coding',
-      '#Learning',
-      '#StudentDeveloper',
-      '#SkillDevelopment',
-      '#Tech',
       '#ImarticusLearning',
-      '#CPlusPlus',
       '#DYPCEOI'
     ]
   },
@@ -1873,9 +1950,9 @@ A big thanks to everyone who supported and guided me throughout the learning pro
     isAws: true,
     title: 'Fundamentals of Machine Learning and Artificial Intelligence',
     category: 'certificate',
-    categoryBadge: 'AWS CERTIFICATION',
-    cornerBadge: 'AWS CERTIFIED LEARNING',
-    specialBadge: '✦ AWS VERIFIED CREDENTIAL',
+    categoryBadge: 'AWS Certification',
+    cornerBadge: 'AWS verified credential',
+    specialBadge: 'AWS credential',
     date: 'April 13, 2026',
     dateFormatted: 'April 13, 2026',
     organization: 'AWS Training & Certification',
@@ -1884,28 +1961,12 @@ A big thanks to everyone who supported and guided me throughout the learning pro
     image: '/images/aws-ml-ai-certificate.webp',
     imageAlt: 'Fundamentals of Machine Learning and Artificial Intelligence Completion Certificate — AWS Training & Certification — Mohit Mundke',
     downloadName: 'Mohit-Mundke-AWS-ML-AI-Certificate.jpg',
-    badgeStyle: 'bg-gradient-to-r from-amber-500/20 to-orange-500/20 border-amber-500/40 text-amber-300',
-    pulseColor: 'bg-amber-400',
-    cardBg: 'from-amber-950/15 via-[#070a18] to-[#030610]',
-    cardBorder: 'hover:border-amber-500/40',
-    topGlow: 'bg-amber-500/10',
-    bottomGlow: 'bg-orange-500/10',
-    captionBg: 'bg-amber-950/20 border-amber-500/20',
-    captionLabel: 'text-amber-400',
-    tagColor: 'text-amber-300 hover:border-amber-500/40',
     isFeatured: false,
-    caption: `Excited to share that I’ve successfully completed my certification in “Fundamentals of Machine Learning and Artificial Intelligence” from AWS Training & Certification 🎓✨
-
-This journey helped me strengthen my understanding of core ML & AI concepts 🤖📊 and gave me valuable insights into how intelligent systems work in real-world applications 🌍💡
-
-Looking forward to diving deeper into this field and building something impactful 🚀🔥`,
+    caption: `Completed "Fundamentals of Machine Learning and Artificial Intelligence" from AWS Training & Certification, reinforcing supervised/unsupervised modeling fundamentals and cloud AI services.`,
     tags: [
       '#AWS',
       '#MachineLearning',
       '#ArtificialIntelligence',
-      '#Learning',
-      '#Upskilling',
-      '#FutureReady',
       '#AI',
       '#ML'
     ]
@@ -1914,7 +1975,7 @@ Looking forward to diving deeper into this field and building something impactfu
     id: 'pixel-war-2k26',
     title: 'Pixel War 2k26 — UI/UX Design Battle',
     category: 'competition',
-    categoryBadge: 'COMPETITION',
+    categoryBadge: 'Competition',
     date: '7th March 2026',
     dateFormatted: 'March 7, 2026',
     organization: 'Department of Artificial Intelligence & Data Science, Dr. D. Y. Patil College of Engineering & Innovation',
@@ -1922,60 +1983,32 @@ Looking forward to diving deeper into this field and building something impactfu
     image: '/images/pixel-war-2k26.webp',
     imageAlt: 'Pixel War 2k26 UI/UX Design Battle Certificate of Participation — Mohit Mundke',
     downloadName: 'Mohit-Mundke-Pixel-War-2k26.jpg',
-    badgeStyle: 'bg-gradient-to-r from-violet-600/20 to-blue-600/20 border-violet-500/40 text-violet-300',
-    pulseColor: 'bg-violet-400',
-    cardBg: 'from-violet-950/20 via-[#070b19] to-[#030610]',
-    cardBorder: 'hover:border-violet-500/40',
-    topGlow: 'bg-violet-600/10',
-    bottomGlow: 'bg-blue-600/10',
-    captionBg: 'bg-violet-950/20 border-violet-500/20',
-    captionLabel: 'text-violet-400',
-    tagColor: 'text-cyan-300 hover:border-violet-500/40',
     isFeatured: true,
-    caption: `Excited to share that I successfully participated in the UI/UX Pixel War 2k26 competition held on 7th March! ✨⭐
-
-Hence, gained a lot of experience by reviewing various tools used by participants like Framer, Stitch, Firebase AI Studio, Figma, Canva, and various other open-source AI tools were used!!
-
-It was a great opportunity to explore creativity, innovation, UI/UX design thinking, and problem-solving.
-
-Special thanks to BRAIN DYPCOEI for organizing the event successfully! 😁`,
+    caption: `Participated in the Pixel War 2k26 UI/UX Design Battle held on 7th March at DYPCOEI Pune, organized by the BRAIN Student Chapter. Reviewed design workflows across Figma, Framer, Stitch, and rapid prototyping tools.`,
     tags: [
       '#DYPCOEI',
       '#UIUX',
-      '#PUNE',
-      '#AI',
-      '#DS',
-      '#ML',
+      '#Pune',
       '#Design',
-      '#PIXEL_WAR',
-      '#Student'
+      '#PIXEL_WAR'
     ]
   },
   {
     id: 'team-collaboration-session',
     title: 'Team Collaboration & Learning Session',
     category: 'community',
-    categoryBadge: 'COMMUNITY & COLLABORATION',
-    cornerBadge: 'LIVE GOOGLE MEET SESSION',
+    categoryBadge: 'Community & collaboration',
+    cornerBadge: 'Live Google Meet session',
     date: 'March 2026',
-    dateFormatted: 'March 2026 · Online Session',
-    sessionType: 'Google Meet Session',
+    dateFormatted: 'March 2026 · Online session',
+    sessionType: 'Google Meet session',
     organization: 'DYPCOEI Student Tech Community',
     association: 'Student Peers & Project Collaborators',
     image: '/images/google-meet-team-collaboration.webp',
     imageAlt: 'Team Collaboration & Learning Session on Google Meet with Student Peers',
     downloadName: 'Mohit-Mundke-Team-Collaboration-Session.jpg',
-    badgeStyle: 'bg-gradient-to-r from-blue-600/20 via-cyan-600/20 to-teal-500/20 border border-cyan-500/40 text-cyan-300',
-    pulseColor: 'bg-cyan-400',
-    cardBg: 'from-blue-950/20 via-[#070e1a] to-[#030610]',
-    cardBorder: 'hover:border-cyan-500/40',
-    topGlow: 'bg-blue-600/10',
-    bottomGlow: 'bg-cyan-500/10',
-    captionBg: 'bg-blue-950/25 border-cyan-500/25',
-    captionLabel: 'text-cyan-400',
-    tagColor: 'text-cyan-300 hover:border-cyan-500/40',
     isFeatured: false,
-    shortDescription: 'A collaborative online session with fellow students and team members, focused on discussions, learning, knowledge sharing, and working together as a community.',
+    shortDescription: 'Collaborative online peer session focused on technical discussion, shared coursework insights, and project planning.',
     highlightsList: [
       'Team collaboration',
       'Online learning session',
@@ -1983,14 +2016,11 @@ Special thanks to BRAIN DYPCOEI for organizing the event successfully! 😁`,
       'Community interaction',
       'Peer learning'
     ],
-    caption: `Some of the best learning happens when ideas are shared. 🚀
-
-Collaborating with fellow students, exchanging perspectives, and learning together made this session a valuable experience. Every conversation brought new ideas, insights, and opportunities to grow. ✨`,
+    caption: `Collaborative Google Meet session with student teammates exchanging implementation approaches and organizing upcoming campus activities.`,
     tags: [
       '#Collaboration',
       '#Community',
       '#Teamwork',
-      '#LearningTogether',
       '#GoogleMeet',
       '#StudentCommunity'
     ]
@@ -1999,27 +2029,18 @@ Collaborating with fellow students, exchanging perspectives, and learning togeth
     id: 'product-presentation-discussion',
     title: 'Product Presentation & Team Discussion',
     category: 'community',
-    categoryBadge: 'WORKSHOPS & SESSIONS',
-    cornerBadge: 'PRODUCT PRESENTATION & DEMO',
+    categoryBadge: 'Workshops & sessions',
+    cornerBadge: 'Product presentation & demo',
     date: 'March 2026',
-    dateFormatted: 'March 2026 · Interactive Session',
-    sessionType: 'Interactive Learning Session',
+    dateFormatted: 'March 2026 · Interactive session',
+    sessionType: 'Interactive learning session',
     organization: 'DYPCOEI Tech & Design Discussion',
     association: 'Design & Innovation Group',
     image: '/images/product-presentation-discussion.webp',
     imageAlt: 'Product Presentation & Team Discussion during Online Session',
     downloadName: 'Mohit-Mundke-Product-Presentation-Discussion.jpg',
-    badgeStyle: 'bg-gradient-to-r from-indigo-600/20 via-violet-600/20 to-blue-500/20 border border-indigo-500/40 text-indigo-300',
-    pulseColor: 'bg-indigo-400',
-    cardBg: 'from-indigo-950/20 via-[#09081c] to-[#030610]',
-    cardBorder: 'hover:border-indigo-500/40',
-    topGlow: 'bg-violet-600/10',
-    bottomGlow: 'bg-blue-500/10',
-    captionBg: 'bg-indigo-950/25 border-indigo-500/25',
-    captionLabel: 'text-indigo-400',
-    tagColor: 'text-indigo-300 hover:border-indigo-500/40',
     isFeatured: false,
-    shortDescription: 'An interactive session involving product exploration, presentations, discussions, and collaborative learning with fellow participants.',
+    shortDescription: 'Interactive session reviewing product presentations, UI walkthroughs, and collaborative engineering feedback with student peers.',
     highlightsList: [
       'Product presentation',
       'Interactive discussion',
@@ -2027,43 +2048,30 @@ Collaborating with fellow students, exchanging perspectives, and learning togeth
       'Collaborative learning',
       'Knowledge exchange'
     ],
-    caption: `Exploring ideas beyond theory through discussions, presentations, and collaboration. 💡
-
-Sessions like these help transform learning into practical understanding and make the journey more engaging and meaningful.`,
+    caption: `Walked through product structure and frontend implementation tradeoffs with student peers during a collaborative design discussion.`,
     tags: [
       '#Workshop',
       '#Presentation',
       '#TeamCollaboration',
-      '#Learning',
-      '#Discussion',
-      '#KnowledgeSharing'
+      '#Discussion'
     ]
   },
   {
     id: 'nano-banana-tutorial-session',
     title: 'Nano Banana Tutorial Session',
     category: 'community',
-    categoryBadge: 'WORKSHOPS & TUTORIALS',
-    cornerBadge: 'HANDS-ON TUTORIAL & WORKSHOP',
+    categoryBadge: 'Workshops & tutorials',
+    cornerBadge: 'Hands-on tutorial & workshop',
     date: 'March 2026',
-    dateFormatted: 'March 2026 · Practical Workshop',
-    sessionType: 'Tutorial & Knowledge Sharing Session',
+    dateFormatted: 'March 2026 · Practical workshop',
+    sessionType: 'Tutorial & knowledge sharing session',
     organization: 'DYPCOEI AI & Tools Workshop',
     association: 'AI & Creative Tech Exploration',
     image: '/images/nano-banana-tutorial-session.webp',
     imageAlt: 'Nano Banana Tutorial Presentation Session during Online Workshop',
     downloadName: 'Mohit-Mundke-Nano-Banana-Tutorial-Session.jpg',
-    badgeStyle: 'bg-gradient-to-r from-violet-600/20 via-blue-600/20 to-purple-500/20 border border-violet-500/40 text-violet-300',
-    pulseColor: 'bg-violet-400',
-    cardBg: 'from-violet-950/20 via-[#070b19] to-[#030610]',
-    cardBorder: 'hover:border-violet-500/40',
-    topGlow: 'bg-blue-600/10',
-    bottomGlow: 'bg-purple-600/10',
-    captionBg: 'bg-violet-950/25 border-violet-500/25',
-    captionLabel: 'text-violet-400',
-    tagColor: 'text-violet-300 hover:border-violet-500/40',
     isFeatured: false,
-    shortDescription: 'A hands-on tutorial session focused on exploring Nano Banana, sharing knowledge, demonstrating its capabilities, and helping participants understand the tool through practical examples.',
+    shortDescription: 'Hands-on tutorial session demonstrating Nano Banana image workflow use cases and practical prompts for fellow student builders.',
     highlightsList: [
       'Nano Banana tutorial',
       'Live demonstration',
@@ -2071,83 +2079,63 @@ Sessions like these help transform learning into practical understanding and mak
       'Knowledge sharing',
       'Interactive session'
     ],
-    caption: `Sharing knowledge is one of the best ways to learn. 🚀
-
-This Nano Banana tutorial session was focused on exploring new tools, demonstrating practical use cases, and making technology easier and more engaging for everyone involved. ✨`,
+    caption: `Conducted a practical tutorial session walking peers through Nano Banana image generation workflows and reproducible prompt patterns.`,
     tags: [
       '#NanoBanana',
       '#Tutorial',
       '#Workshop',
-      '#Learning',
-      '#TechCommunity',
-      '#KnowledgeSharing'
+      '#TechCommunity'
     ]
   },
   {
     id: 'nptel-python-data-science',
     title: 'Python for Data Science',
     category: 'certificate',
-    categoryBadge: 'CERTIFICATION',
-    cornerBadge: 'NPTEL ONLINE CERTIFICATION',
+    categoryBadge: 'Certification',
+    cornerBadge: 'NPTEL online certification',
     date: 'Jan–Feb 2026',
-    dateFormatted: 'Jan–Feb 2026 · 4 Week Course',
+    dateFormatted: 'Jan–Feb 2026 · 4-week course',
     organization: 'NPTEL Online Certification · IIT Madras · SWAYAM',
     association: 'Ministry of Education (Govt. of India) & IIT Madras',
     issuedTo: 'Mohit Yogeshkumar Mundke',
     image: '/images/nptel-python-data-science.webp',
     imageAlt: 'Python for Data Science NPTEL Online Certification — IIT Madras — Mohit Yogeshkumar Mundke',
     downloadName: 'Mohit-Mundke-NPTEL-Python-Data-Science.jpg',
-    badgeStyle: 'bg-gradient-to-r from-rose-600/20 via-red-500/20 to-amber-500/20 border-rose-500/40 text-rose-300',
-    pulseColor: 'bg-rose-400',
-    cardBg: 'from-rose-950/15 via-[#090614] to-[#030610]',
-    cardBorder: 'hover:border-rose-500/40',
-    topGlow: 'bg-rose-600/10',
-    bottomGlow: 'bg-amber-600/10',
-    captionBg: 'bg-rose-950/20 border-rose-500/20',
-    captionLabel: 'text-rose-400',
-    tagColor: 'text-amber-300 hover:border-rose-500/40',
     isFeatured: false,
     scoreDetails: {
       consolidated: '52%',
       assignments: '21.67 / 25',
       proctoredExam: '30 / 75',
-      duration: 'Jan–Feb 2026 (4 Week Course)'
+      duration: 'Jan–Feb 2026 (4-week course)'
     },
-    caption: `I am pleased to share that I have successfully completed the NPTEL Online Certification in Python for Data Science 🎓 offered by IIT Madras.
-
-This course has strengthened my understanding of Python fundamentals, data handling, and key data science concepts 📊. It has been a valuable learning experience that contributed to building a strong foundation in this domain.
-
-I sincerely thank the instructors and NPTEL for this opportunity 🙏.
-
-I look forward to applying these skills in real-world projects and continuing my learning journey in data science 🚀.`,
+    caption: `Completed the NPTEL Online Certification in Python for Data Science offered by IIT Madras (52% consolidated score · Assignments 21.67/25 · Proctored Exam 30/75), covering Python data handling and core data science foundations.`,
     tags: [
       '#NPTEL',
       '#Python',
       '#DataScience',
       '#IITMadras',
-      '#SkillDevelopment',
-      '#ContinuousLearning'
+      '#SkillDevelopment'
     ]
   }
 ];
 
 /* ─── BRAND LOGO COMPONENT ─── */
-function Monogram({ size = 32, className = "" }) {
+function Monogram({ size = 30, className = "" }) {
   const [failed, setFailed] = useState(false);
 
   return (
     <div
-      className={`inline-flex items-center justify-center rounded-lg overflow-hidden border border-[#eef0f5]/12 bg-[#11141c] flex-shrink-0 ${className}`}
+      className={`inline-flex items-center justify-center rounded-[6px] overflow-hidden border border-[#EDE7DC]/15 bg-[#000000] flex-shrink-0 ${className}`}
       style={{ width: size, height: size, minWidth: size, minHeight: size }}
     >
       {!failed ? (
         <img
           src={getImageSrc('/images/mohit-mundke-logo-cropped-112.png')}
-          alt="Mohit Mundke monogram"
+          alt="Mohit Mundke MM monogram"
           width={size}
           height={size}
           decoding="async"
-          className="w-full h-full object-contain p-1"
+          className="w-full h-full object-contain"
           onError={(e) => {
             if (e.currentTarget.src.indexOf('mohit-mundke-logo-cropped.webp') === -1 && e.currentTarget.src.indexOf('mohit-mundke-logo.webp') === -1) {
               e.currentTarget.src = getImageSrc('/images/mohit-mundke-logo-cropped.webp');
@@ -2159,8 +2147,8 @@ function Monogram({ size = 32, className = "" }) {
           }}
         />
       ) : (
-        <span className="font-heading font-semibold text-[#eef0f5]" style={{ fontSize: `${Math.round(size * 0.4)}px` }}>
-          MM
+        <span className="font-heading font-semibold text-[#EDE7DC]" style={{ fontSize: `${Math.round(size * 0.4)}px` }}>
+          M.
         </span>
       )}
     </div>
@@ -2332,397 +2320,1053 @@ function Preloader({ onComplete }) {
   }, [onComplete]);
 
   return (
-    <div className="fixed inset-0 z-50 flex flex-col items-center justify-center bg-[#030508] text-white">
-      <Monogram size={56} className="mb-4 animate-pulse" />
-      <span className="font-heading font-extrabold text-lg gradient-text tracking-wider mb-2">
-        MOHIT MUNDKE
+    <div className="fixed inset-0 z-50 flex flex-col items-center justify-center bg-[#0A0C0E] text-[#EDE7DC]">
+      <Monogram size={56} className="mb-4" />
+      <span className="font-heading font-medium text-base text-[#EDE7DC] mb-3">
+        Mohit Mundke
       </span>
-      <div className="w-48 h-1 bg-white/10 rounded-full overflow-hidden mb-2">
+      <div className="w-48 h-1 bg-[#161A20] rounded-[4px] overflow-hidden mb-2">
         <div
-          className="h-full bg-gradient-to-r from-violet-600 via-blue-500 to-cyan-400 transition-all duration-100"
+          className="h-full bg-[#E8913C] transition-[width] duration-100"
           style={{ width: `${progress}%` }}
         />
       </div>
-      <span className="font-mono text-[11px] text-slate-500">{progress}%</span>
+      <span className="font-mono text-xs text-[#9EA5A8] tabular-nums">{progress}%</span>
     </div>
   );
 }
 
 /* ═══════════════════════════════════════════════════════════════════
-   PAGE 1: HOME (LANDING PAGE)
+   PAGE 1: HOME (CINEMATIC PORTAL ARCHITECTURE — MATCHING MONOLITH.)
    ═══════════════════════════════════════════════════════════════════ */
+function DeckGraphicArtwork({ type, color }) {
+  if (type === 'geometric-rings') {
+    return (
+      <svg className="w-full h-full" viewBox="0 0 400 400" fill="none" aria-hidden="true">
+        <circle cx="200" cy="200" r="158" stroke={color} strokeWidth="1.5" strokeDasharray="4 8" opacity="0.55" />
+        <circle cx="200" cy="200" r="108" stroke={color} strokeWidth="1.5" opacity="0.4" />
+        <circle cx="200" cy="200" r="58" stroke={color} strokeWidth="2" opacity="0.75" />
+        <line x1="40" y1="200" x2="360" y2="200" stroke={color} strokeWidth="1" opacity="0.45" />
+      </svg>
+    );
+  }
+  if (type === 'waveform-grid') {
+    return (
+      <svg className="w-full h-full" viewBox="0 0 400 400" fill="none" aria-hidden="true">
+        <path d="M40 200 Q 100 120, 160 200 T 280 200 T 360 200" stroke={color} strokeWidth="2" opacity="0.65" />
+        <path d="M40 220 Q 100 160, 160 220 T 280 220 T 360 220" stroke={color} strokeWidth="1" opacity="0.4" />
+        <path d="M40 180 Q 100 80, 160 180 T 280 180 T 360 180" stroke={color} strokeWidth="1" opacity="0.3" />
+        <circle cx="200" cy="200" r="136" stroke={color} strokeWidth="1" strokeDasharray="2 6" opacity="0.3" />
+      </svg>
+    );
+  }
+  if (type === 'architectural-lines') {
+    return (
+      <svg className="w-full h-full" viewBox="0 0 400 400" fill="none" aria-hidden="true">
+        <rect x="64" y="64" width="272" height="272" stroke={color} strokeWidth="1" opacity="0.5" />
+        <line x1="64" y1="64" x2="336" y2="336" stroke={color} strokeWidth="1.5" opacity="0.65" />
+        <line x1="64" y1="336" x2="336" y2="64" stroke={color} strokeWidth="1" opacity="0.3" />
+        <circle cx="200" cy="200" r="78" stroke={color} strokeWidth="1.5" opacity="0.55" />
+      </svg>
+    );
+  }
+  if (type === 'concentric-arcs') {
+    return (
+      <svg className="w-full h-full" viewBox="0 0 400 400" fill="none" aria-hidden="true">
+        <path d="M80 320 A 160 160 0 0 1 320 320" stroke={color} strokeWidth="2" opacity="0.65" />
+        <path d="M120 320 A 120 120 0 0 1 280 320" stroke={color} strokeWidth="1.5" opacity="0.5" />
+        <path d="M160 320 A 80 80 0 0 1 240 320" stroke={color} strokeWidth="1" opacity="0.35" />
+      </svg>
+    );
+  }
+  return (
+    <svg className="w-full h-full" viewBox="0 0 400 400" fill="none" aria-hidden="true">
+      <line x1="88" y1="104" x2="88" y2="296" stroke={color} strokeWidth="2" opacity="0.65" />
+      <line x1="128" y1="140" x2="128" y2="260" stroke={color} strokeWidth="3" opacity="0.55" />
+      <line x1="168" y1="84" x2="168" y2="316" stroke={color} strokeWidth="1.5" opacity="0.45" />
+      <line x1="208" y1="120" x2="208" y2="280" stroke={color} strokeWidth="4" opacity="0.75" />
+      <line x1="248" y1="160" x2="248" y2="240" stroke={color} strokeWidth="2" opacity="0.45" />
+      <line x1="288" y1="92" x2="288" y2="308" stroke={color} strokeWidth="1.5" opacity="0.55" />
+      <line x1="324" y1="132" x2="324" y2="268" stroke={color} strokeWidth="2" opacity="0.65" />
+    </svg>
+  );
+}
+
 function HomePage({ navigateTo }) {
-  const showcaseOrder = ['focusnext', 'soilosync', 'cinematic-portal'];
-  const showcaseProjects = showcaseOrder
-    .map((id) => projectsData.find((p) => p.id === id))
-    .filter(Boolean);
+  const heroTrackRef = useRef(null);
+  const panelLeftRef = useRef(null);
+  const panelRightRef = useRef(null);
+  const bgPhotoRef = useRef(null);
+  const duotoneRef = useRef(null);
+  const wordmarkWrapRef = useRef(null);
+  const wordmarkTextRef = useRef(null);
+  const wordmarkLeftRef = useRef(null);
+  const wordmarkRightRef = useRef(null);
+  const dotAmberRef = useRef(null);
+  const dotTealRef = useRef(null);
+  const statementRef = useRef(null);
 
-  const [selectedId, setSelectedId] = useState(showcaseProjects[0]?.id || 'focusnext');
-  const activeProject = showcaseProjects.find((p) => p.id === selectedId) || showcaseProjects[0];
+  const catalogueTrackRef = useRef(null);
+  const deckRef = useRef(null);
+  const deckCardRefs = useRef([]);
+  const deckProgressFillRef = useRef(null);
+  const deckSyncRef = useRef(null);
+  const activeIdxRef = useRef(0);
+  const dragStateRef = useRef({ active: false, pointerId: null, startX: 0, startY: 0 });
+  const [activeCardIndex, setActiveCardIndex] = useState(0);
 
-  const directoryItems = [
+  const focusNextProj = projectsData.find((p) => p.id === 'focusnext');
+  const savelqProj = projectsData.find((p) => p.id === 'savelq');
+  const soilOsyncProj = projectsData.find((p) => p.id === 'soilosync');
+  const monolithProj = projectsData.find((p) => p.id === 'cinematic-portal');
+
+  const catalogueDeck = [
     {
-      label: 'About & background',
-      detail: 'B.Tech AI & Data Science coursework and engineering focus at DYPCOEI Pune',
+      id: 'focusnext',
+      catalogueNumber: 'PRJ-01',
+      year: 'Oct 2026',
+      genre: 'Remote healthcare & Next.js',
+      title: 'FocusNext Health',
+      subtitle: 'Telehealth clinic, vitals telemetry & posture focus',
+      specLeft: 'Next.js 14, TypeScript, Zod',
+      specRight: 'Live on Vercel',
+      accentColor: '#E8913C',
+      palette: '#121519',
+      coverGraphic: 'geometric-rings',
+      route: '/projects',
+      externalUrl: focusNextProj?.liveUrl || 'https://focusnextwellness.vercel.app'
+    },
+    {
+      id: 'savelq',
+      catalogueNumber: 'PRJ-02',
+      year: 'Nov 2026',
+      genre: 'Personal finance & Groq AI',
+      title: 'SaveIQ (SavelQ)',
+      subtitle: 'Savings tracker, FastAPI PDF & automated Gmail audits',
+      specLeft: 'Apps Script, Python, Groq AI',
+      specRight: 'Live on Vercel',
+      accentColor: '#5FA6AE',
+      palette: '#111519',
+      coverGraphic: 'architectural-lines',
+      route: '/projects',
+      externalUrl: savelqProj?.liveUrl || 'https://savel-q.vercel.app'
+    },
+    {
+      id: 'soilosync',
+      catalogueNumber: 'PRJ-03',
+      year: 'Aug 2026',
+      genre: 'Smart agriculture & IoT',
+      title: 'soilOsync Telemetry',
+      subtitle: 'Real-time soil monitoring and Gemini assistant',
+      specLeft: 'React, TypeScript, Vite',
+      specRight: 'Gemini AI & Radix',
+      accentColor: '#5FA6AE',
+      palette: '#101517',
+      coverGraphic: 'waveform-grid',
+      route: '/projects',
+      externalUrl: soilOsyncProj?.githubUrl || 'https://github.com/mohitmundke/soilOsync'
+    },
+    {
+      id: 'cinematic-portal',
+      catalogueNumber: 'PRJ-04',
+      year: '2026',
+      genre: 'Editorial motion portal',
+      title: 'MONOLITH. Portal',
+      subtitle: 'Scroll-driven aperture and throwable deck',
+      specLeft: 'Syne, Sora, rAF engine',
+      specRight: 'Live demo (/portal/)',
+      accentColor: '#E8913C',
+      palette: '#121417',
+      coverGraphic: 'architectural-lines',
+      route: null,
+      externalUrl: monolithProj?.liveUrl || '/portal/'
+    },
+    {
+      id: 'aws-sbg',
+      catalogueNumber: 'LDR-05',
+      year: 'AY 26–27',
+      genre: 'Campus cloud chapter',
+      title: 'AWS Student Builder Group',
+      subtitle: 'DYPCOEI Pune chapter leadership',
+      specLeft: '5 core divisions',
+      specRight: '3 faculty mentors',
+      accentColor: '#E8913C',
+      palette: '#121418',
+      coverGraphic: 'concentric-arcs',
+      route: '/aws-journey',
+      externalUrl: null
+    },
+    {
+      id: 'google-ambassador',
+      catalogueNumber: 'AMB-06',
+      year: '2026',
+      genre: 'Campus AI initiatives',
+      title: 'Google Student Ambassador',
+      subtitle: 'Gemini AI workshops and peer sessions',
+      specLeft: 'DYPCOEI Pune campus',
+      specRight: 'Community archive',
+      accentColor: '#EDE7DC',
+      palette: '#111418',
+      coverGraphic: 'spectral-bars',
+      route: '/gallery',
+      externalUrl: null
+    }
+  ];
+
+  const rosterItems = [
+    {
+      category: 'Engineering profile',
+      title: 'About & focus',
+      metaLeft: 'B.Tech AI & Data Science · DYPCOEI Pune',
+      metaRight: '01 Overview',
       route: '/about'
     },
     {
-      label: 'Skills matrix',
-      detail: 'Python, Java, C/C++, React, Tailwind CSS, Gemini AI, and SQL',
+      category: 'Technical stack',
+      title: 'Skills matrix',
+      metaLeft: 'Python, Java, C/C++, React, Gemini AI, SQL',
+      metaRight: '10+ tools',
       route: '/skills'
     },
     {
-      label: 'Experience & Thiranex',
-      detail: 'Full Stack internship, Google Ambassador outreach, and BRAIN membership',
+      category: 'Applied experience',
+      title: 'Thiranex & community work',
+      metaLeft: 'Full Stack Intern · Google Ambassador · BRAIN',
+      metaRight: '3 roles',
       route: '/experience'
     },
     {
-      label: 'Education timeline',
-      detail: 'Academic progression from Dharangaon (SSC 87%, HSC 77.5%) to Pune',
+      category: 'Cloud leadership',
+      title: 'AWS Student Builder Group',
+      metaLeft: '5-division core governance · AY 2026–27',
+      metaRight: 'Chapter lead',
+      route: '/aws-journey'
+    },
+    {
+      category: 'Academic pathway',
+      title: 'Education timeline',
+      metaLeft: 'Dharangaon (SSC 87%, HSC 77.5%) to Pune',
+      metaRight: '2025–2029',
       route: '/education'
     },
     {
-      label: 'Gallery & credentials',
-      detail: 'Verified NPTEL, AWS, Imarticus certificates and workshop records',
+      category: 'Verified evidence',
+      title: 'Gallery & certificates',
+      metaLeft: 'NPTEL IIT Madras, AWS ML/AI, Imarticus, Pixel War',
+      metaRight: 'Archive',
       route: '/gallery'
     }
   ];
 
+  const milestoneSchedule = [
+    {
+      period: 'AY 2026–27',
+      code: 'AWS-SBG',
+      title: 'Student Builder Group Leader',
+      org: 'AWS SBG · DYPCOEI Pune',
+      scope: '5-division cloud chapter governance',
+      status: 'Active',
+      route: '/aws-journey'
+    },
+    {
+      period: '2026',
+      code: 'AMB-2026',
+      title: 'Google Student Ambassador',
+      org: 'Google · Campus Program',
+      scope: 'Gemini AI workshops & peer programs',
+      status: 'Campus lead',
+      route: '/gallery'
+    },
+    {
+      period: '2026',
+      code: 'THRNX-DEV',
+      title: 'Full Stack Development Internship',
+      org: 'Thiranex',
+      scope: 'Frontend architecture & REST APIs',
+      status: 'Completed',
+      route: '/experience'
+    },
+    {
+      period: '2026',
+      code: 'AWS-ML-AI',
+      title: 'Fundamentals of ML & AI',
+      org: 'AWS Training & Certification',
+      scope: 'Cloud AI services & pipelines',
+      status: 'Verified',
+      route: '/achievements'
+    },
+    {
+      period: 'Jan–Feb 2026',
+      code: 'NPTEL-PY',
+      title: 'Python for Data Science',
+      org: 'NPTEL · IIT Madras',
+      scope: 'Data handling & analytics (52%)',
+      status: 'Certified',
+      route: '/gallery'
+    },
+    {
+      period: '2025–2029',
+      code: 'BTECH-AIDS',
+      title: 'B.Tech CSE (AI & Data Science)',
+      org: 'Dr. D. Y. Patil COEI, Pune',
+      scope: 'Algorithms, ML & full-stack engineering',
+      status: 'In progress',
+      route: '/education'
+    }
+  ];
+
+  // Reversible Scroll-Driven Portal Engine (60fps rAF)
+  useEffect(() => {
+    if (typeof window === 'undefined') return;
+    const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduced) return;
+
+    let ticking = false;
+
+    const updatePortal = () => {
+      ticking = false;
+      const track = heroTrackRef.current;
+      if (!track) return;
+
+      const scrollTop = window.scrollY || document.documentElement.scrollTop || 0;
+      const trackTop = track.offsetTop;
+      const trackHeight = track.offsetHeight;
+      const winH = window.innerHeight || 900;
+      const winW = window.innerWidth || 1200;
+      const dist = Math.max(1, trackHeight - winH);
+      const progress = Math.max(0, Math.min(1, (scrollTop - trackTop) / dist));
+
+      const panelShift = progress * 105;
+      if (panelLeftRef.current) panelLeftRef.current.style.transform = `translateX(-${panelShift.toFixed(2)}%)`;
+      if (panelRightRef.current) panelRightRef.current.style.transform = `translateX(${panelShift.toFixed(2)}%)`;
+
+      const photoScale = 1.14 - 0.14 * progress;
+      if (bgPhotoRef.current) bgPhotoRef.current.style.transform = `scale(${photoScale.toFixed(4)})`;
+      if (duotoneRef.current) duotoneRef.current.style.opacity = (progress * 0.36).toFixed(3);
+
+      const wmScale = 1.0 + 0.05 * progress;
+      const wmSpacing = 0.01 - 0.01 * progress;
+      const mobileDropY = winW < 768 ? progress * 17 : 0;
+      if (wordmarkWrapRef.current) wordmarkWrapRef.current.style.transform = `translate(-50%, calc(-50% + ${mobileDropY.toFixed(2)}vh)) scale(${wmScale.toFixed(4)})`;
+      if (wordmarkTextRef.current) wordmarkTextRef.current.style.letterSpacing = `${wmSpacing.toFixed(4)}em`;
+
+      const maxHalf = winW >= 1024 ? 12 : (winW >= 640 ? 8 : 4);
+      const halfShift = progress * maxHalf;
+      if (wordmarkLeftRef.current) wordmarkLeftRef.current.style.transform = `translateX(-${halfShift.toFixed(2)}vw)`;
+      if (wordmarkRightRef.current) wordmarkRightRef.current.style.transform = `translateX(${halfShift.toFixed(2)}vw)`;
+
+      const dotX = progress * 40;
+      const dotY = progress * 36;
+      if (dotAmberRef.current) dotAmberRef.current.style.transform = `translate(-50%, -50%) translate(-${dotX.toFixed(2)}vw, -${dotY.toFixed(2)}vh)`;
+      if (dotTealRef.current) dotTealRef.current.style.transform = `translate(-50%, -50%) translate(${dotX.toFixed(2)}vw, ${dotY.toFixed(2)}vh)`;
+    };
+
+    const onScroll = () => {
+      if (!ticking) {
+        ticking = true;
+        window.requestAnimationFrame(updatePortal);
+      }
+    };
+
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll, { passive: true });
+    updatePortal();
+
+    return () => {
+      window.removeEventListener('scroll', onScroll);
+      window.removeEventListener('resize', onScroll);
+    };
+  }, []);
+
+  // System B: One-Time Reveal Animations
+  useEffect(() => {
+    if (typeof window === 'undefined') return;
+    const nodes = document.querySelectorAll('.reveal-item');
+    const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduced || typeof IntersectionObserver === 'undefined') {
+      nodes.forEach((n) => n.classList.add('revealed'));
+      return;
+    }
+
+    const observer = new IntersectionObserver(
+      (entries, obs) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('revealed');
+            obs.unobserve(entry.target);
+          }
+        });
+      },
+      { rootMargin: '0px 0px -40px 0px', threshold: 0.08 }
+    );
+    nodes.forEach((n) => observer.observe(n));
+
+    return () => observer.disconnect();
+  }, []);
+
+  // Bidirectional Scroll-Driven Deck Flip Helper (60fps GPU)
+  const computeCardFrame = (offset) => {
+    if (offset <= -1) {
+      return {
+        transform: 'translate3d(-118%, -32px, -160px) rotateY(-56deg) rotateZ(-14deg) scale(0.84)',
+        opacity: 0,
+        pointerEvents: 'none'
+      };
+    }
+    if (offset < 0) {
+      const t = -offset;
+      const ease = t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
+      const txPct = -ease * 118;
+      const tyPx = -Math.sin(t * Math.PI) * 34 - ease * 18;
+      const tzPx = -ease * 150;
+      const rotY = -ease * 56;
+      const rotZ = -1 - ease * 13;
+      const sc = 1 - ease * 0.14;
+      const op = t < 0.52 ? 1 : Math.max(0, 1 - (t - 0.52) / 0.48);
+      return {
+        transform: `translate3d(${txPct.toFixed(2)}%, ${tyPx.toFixed(2)}px, ${tzPx.toFixed(2)}px) rotateY(${rotY.toFixed(2)}deg) rotateZ(${rotZ.toFixed(2)}deg) scale(${sc.toFixed(4)})`,
+        opacity: Number(op.toFixed(3)),
+        pointerEvents: t < 0.35 ? 'auto' : 'none'
+      };
+    }
+
+    const stops = [
+      { x: 0, y: 0, r: -1, s: 1, o: 1 },
+      { x: 14, y: 10, r: 2.5, s: 0.95, o: 0.9 },
+      { x: -12, y: 18, r: -3, s: 0.9, o: 0.76 },
+      { x: 8, y: 26, r: 1.5, s: 0.85, o: 0.58 },
+      { x: -6, y: 34, r: -1.5, s: 0.8, o: 0.38 }
+    ];
+    const clamped = Math.min(offset, stops.length - 1);
+    const lo = Math.floor(clamped);
+    const hi = Math.min(stops.length - 1, lo + 1);
+    const frac = clamped - lo;
+    const a = stops[lo];
+    const b = stops[hi];
+
+    const x = a.x + (b.x - a.x) * frac;
+    const y = a.y + (b.y - a.y) * frac;
+    const r = a.r + (b.r - a.r) * frac;
+    const s = a.s + (b.s - a.s) * frac;
+    const o = a.o + (b.o - a.o) * frac;
+
+    return {
+      transform: `translate3d(${x.toFixed(2)}px, ${y.toFixed(2)}px, 0px) rotateY(0deg) rotateZ(${r.toFixed(2)}deg) scale(${s.toFixed(4)})`,
+      opacity: Number(o.toFixed(3)),
+      pointerEvents: offset < 0.35 ? 'auto' : 'none'
+    };
+  };
+
+  useEffect(() => {
+    if (typeof window === 'undefined') return;
+    const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduced) return;
+
+    let deckTicking = false;
+
+    const updateDeckFromScroll = () => {
+      deckTicking = false;
+      const track = catalogueTrackRef.current;
+      if (!track) return;
+
+      const scrollTop = window.scrollY || document.documentElement.scrollTop || 0;
+      const trackTop = track.offsetTop;
+      const winH = window.innerHeight || 900;
+      const dist = Math.max(1, track.offsetHeight - winH);
+      const rawProgress = Math.max(0, Math.min(1, (scrollTop - trackTop) / dist));
+      const totalSteps = Math.max(1, catalogueDeck.length - 1);
+      const exactStep = rawProgress * totalSteps;
+
+      if (deckProgressFillRef.current) {
+        deckProgressFillRef.current.style.width = `${Math.max(8, rawProgress * 100).toFixed(2)}%`;
+      }
+
+      catalogueDeck.forEach((_, idx) => {
+        const el = deckCardRefs.current[idx];
+        if (!el) return;
+        if (dragStateRef.current.active && idx === activeIdxRef.current) return;
+        const frame = computeCardFrame(idx - exactStep);
+        el.style.transform = frame.transform;
+        el.style.opacity = String(frame.opacity);
+        el.style.zIndex = String(Math.max(2, 30 - idx));
+        el.style.pointerEvents = frame.pointerEvents;
+      });
+
+      const nearestIdx = Math.max(0, Math.min(catalogueDeck.length - 1, Math.round(exactStep)));
+      if (nearestIdx !== activeIdxRef.current) {
+        activeIdxRef.current = nearestIdx;
+        setActiveCardIndex(nearestIdx);
+      }
+    };
+
+    const onDeckScroll = () => {
+      if (!deckTicking) {
+        deckTicking = true;
+        window.requestAnimationFrame(updateDeckFromScroll);
+      }
+    };
+
+    deckSyncRef.current = updateDeckFromScroll;
+
+    window.addEventListener('scroll', onDeckScroll, { passive: true });
+    window.addEventListener('resize', onDeckScroll, { passive: true });
+    updateDeckFromScroll();
+
+    return () => {
+      deckSyncRef.current = null;
+      window.removeEventListener('scroll', onDeckScroll);
+      window.removeEventListener('resize', onDeckScroll);
+    };
+  }, [catalogueDeck.length]);
+
+  const scrollToCard = (targetIdx) => {
+    const total = catalogueDeck.length;
+    const clamped = Math.max(0, Math.min(total - 1, targetIdx));
+    const track = catalogueTrackRef.current;
+    const reduced = typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (track && !reduced && typeof window !== 'undefined') {
+      const winH = window.innerHeight || 900;
+      const dist = Math.max(1, track.offsetHeight - winH);
+      const targetY = track.offsetTop + (clamped / Math.max(1, total - 1)) * dist;
+      window.scrollTo({ top: targetY, behavior: 'smooth' });
+    } else {
+      activeIdxRef.current = clamped;
+      setActiveCardIndex(clamped);
+    }
+  };
+
+  // Tactile Card Deck Interactions (Synced with Scroll Runway)
+  const advanceDeck = (step) => {
+    const total = catalogueDeck.length;
+    const nextIdx = (activeIdxRef.current + step + total) % total;
+    scrollToCard(nextIdx);
+  };
+
+  const handleDeckPointerDown = (e) => {
+    if (e.target && e.target.closest('a, button')) return;
+    dragStateRef.current = {
+      active: true,
+      pointerId: e.pointerId,
+      startX: e.clientX,
+      startY: e.clientY
+    };
+    const activeEl = deckCardRefs.current[activeIdxRef.current];
+    if (activeEl) activeEl.classList.add('dragging');
+    try {
+      e.currentTarget.setPointerCapture(e.pointerId);
+    } catch (_) {}
+  };
+
+  const handleDeckPointerMove = (e) => {
+    if (!dragStateRef.current.active || e.pointerId !== dragStateRef.current.pointerId) return;
+    const dx = e.clientX - dragStateRef.current.startX;
+    const dy = e.clientY - dragStateRef.current.startY;
+    const activeEl = deckCardRefs.current[activeIdxRef.current];
+    if (activeEl) {
+      const tilt = -1 + dx * 0.08;
+      activeEl.style.transform = `translate3d(${dx}px, ${dy}px, 0) rotateY(${(-dx * 0.06).toFixed(2)}deg) rotateZ(${tilt.toFixed(2)}deg) scale(1.03)`;
+    }
+  };
+
+  const handleDeckPointerUp = (e) => {
+    if (!dragStateRef.current.active || (dragStateRef.current.pointerId !== null && e.pointerId !== dragStateRef.current.pointerId)) {
+      return;
+    }
+    const dx = e.clientX - dragStateRef.current.startX;
+    dragStateRef.current.active = false;
+    dragStateRef.current.pointerId = null;
+
+    const activeEl = deckCardRefs.current[activeIdxRef.current];
+    if (activeEl) activeEl.classList.remove('dragging');
+
+    const width = deckRef.current?.offsetWidth || 400;
+    if (Math.abs(dx) > width * 0.1) {
+      advanceDeck(dx < 0 ? 1 : -1);
+    } else if (deckSyncRef.current) {
+      deckSyncRef.current();
+    } else if (activeEl) {
+      const frame = computeCardFrame(0);
+      activeEl.style.transform = frame.transform;
+    }
+  };
+
+  const scrollToStatement = () => {
+    const el = statementRef.current;
+    if (el) el.scrollIntoView({ behavior: 'smooth' });
+  };
+
   return (
-    <div className="max-w-6xl mx-auto px-4 sm:px-6 pt-8 sm:pt-12 lg:pt-16 pb-16 space-y-20">
-      {/* ─── 1. ASYMMETRIC SPLIT HERO ─── */}
-      <section className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-        <div className="lg:col-span-7 space-y-6 text-left">
-          <p className="index-rule font-mono text-[13px] leading-5 text-[#60a5fa] tracking-[0.01em]">
-            Mohit Mundke · DYPCOEI Pune
-          </p>
+    <div className="bg-[#0A0C0E] text-[#EDE7DC]">
+      {/* ─── 1. PORTAL HERO (220svh Scroll Track & Splitting Monolith Slabs) ─── */}
+      <section id="hero" ref={heroTrackRef} className="hero-scroll-track" aria-label="Mohit Mundke Portal Hero">
+        <div className="hero-sticky-stage">
+          {/* Layer 1: Full-Bleed Portrait Behind Portal */}
+          <img
+            ref={bgPhotoRef}
+            src={getImageSrc('/images/mohit-hero-portal.jpg')}
+            alt="Mohit Mundke — AI and Data Science Engineering Student at DYPCOEI Pune"
+            className="hero-bg-photo"
+            width="576"
+            height="1024"
+            fetchpriority="high"
+            decoding="sync"
+            onError={(e) => {
+              const target = e.currentTarget;
+              if (target.src.indexOf('mohit-profile.webp') === -1 && target.src.indexOf('mohit-avatar-fallback.svg') === -1) {
+                target.src = getImageSrc('/images/mohit-profile.webp');
+              } else if (target.src.indexOf('mohit-avatar-fallback.svg') === -1) {
+                target.src = getImageSrc('/images/mohit-avatar-fallback.svg');
+              }
+            }}
+          />
 
-          <h1 className="font-heading font-medium text-4xl sm:text-5xl lg:text-[56px] text-[#eef0f5] tracking-[-0.03em] leading-[1.06]">
-            Building web software, soil telemetry, and student cloud labs
-          </h1>
+          {/* Layer 2 & 3: Duotone Treatment & Vignette */}
+          <div ref={duotoneRef} className="hero-duotone-layer" aria-hidden="true" />
+          <div className="hero-vignette-layer" aria-hidden="true" />
 
-          <p className="text-[#a3a9b8] text-base sm:text-lg max-w-xl leading-[1.6] font-normal">
-            B.Tech Artificial Intelligence &amp; Data Science undergraduate. Google Student Ambassador (GID 5314) and AWS Student Builder Group Leader for AY 2026–27.
-          </p>
+          {/* Layer 4 & 5: Solid Obsidian Architectural Panels */}
+          <div ref={panelLeftRef} className="hero-panel-left" aria-hidden="true" />
+          <div ref={panelRightRef} className="hero-panel-right" aria-hidden="true" />
 
-          {/* Max 2 Hero CTAs: Primary off-white button + Secondary raised button */}
-          <div className="flex flex-wrap items-center gap-3 pt-2">
-            <button
-              type="button"
-              onClick={() => navigateTo('/projects')}
-              className="cta-primary h-11 px-5 text-sm cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#3b82f6]"
-            >
-              <span>View projects</span>
-              <UiIcon name="arrow-right" />
-            </button>
-            <button
-              type="button"
-              onClick={() => navigateTo('/contact')}
-              className="cta-secondary h-11 px-5 text-sm cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#3b82f6]"
-            >
-              <span>Get in touch</span>
-            </button>
-          </div>
+          {/* Layer 6: Accent Dots */}
+          <div ref={dotAmberRef} className="hero-dot hero-dot-amber" aria-hidden="true" />
+          <div ref={dotTealRef} className="hero-dot hero-dot-teal" aria-hidden="true" />
 
-          {/* Quiet text links */}
-          <nav aria-label="External profiles and resume" className="flex flex-wrap items-center gap-x-6 gap-y-2 pt-2 text-[13px] text-[#838b9f]">
-            <a
-              href={personalInfo.social.github}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hover:text-[#eef0f5] transition-colors inline-flex items-center gap-1"
-            >
-              <span>GitHub</span>
-              <UiIcon name="arrow-up-right" className="w-3.5 h-3.5" />
-            </a>
-            <a
-              href={personalInfo.social.linkedin}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hover:text-[#eef0f5] transition-colors inline-flex items-center gap-1"
-            >
-              <span>LinkedIn</span>
-              <UiIcon name="arrow-up-right" className="w-3.5 h-3.5" />
-            </a>
-            <a
-              href={getResumePdfSrc()}
-              target="_blank"
-              download="Mohit-Mundke-Resume.pdf"
-              className="hover:text-[#eef0f5] transition-colors inline-flex items-center gap-1"
-            >
-              <span>Resume (PDF)</span>
-              <UiIcon name="arrow-up-right" className="w-3.5 h-3.5" />
-            </a>
-            <button
-              type="button"
-              onClick={() => navigateTo('/about')}
-              className="hover:text-[#eef0f5] transition-colors cursor-pointer"
-            >
-              About Mohit
-            </button>
-          </nav>
-        </div>
-
-        {/* Right: Blended Portrait in Ink Surface */}
-        <div className="lg:col-span-5 flex justify-center lg:justify-end">
-          <div className="w-full max-w-[340px]">
-            <div className="hero-portrait-frame aspect-[320/380]">
-              <img
-                src={getImageSrc('/images/mohit-profile.webp')}
-                srcSet="/images/mohit-profile-360.jpg 360w, /images/mohit-profile.webp 576w"
-                sizes="340px"
-                alt="Mohit Mundke — AI and Data Science Engineering Student at DYPCOEI Pune"
-                className="hero-portrait-img"
-                width="340"
-                height="404"
-                fetchpriority="high"
-                decoding="sync"
-                onError={(e) => {
-                  const target = e.currentTarget;
-                  target.removeAttribute('srcset');
-                  if (target.src.indexOf('mohit-profile.jpg') === -1 && target.src.indexOf('mohit-avatar-fallback.svg') === -1) {
-                    target.src = getImageSrc('/images/mohit-profile.jpg');
-                  } else if (target.src.indexOf('mohit-avatar-fallback.svg') === -1) {
-                    target.src = getImageSrc('/images/mohit-avatar-fallback.svg');
-                  }
-                }}
-              />
-              <div className="hero-portrait-fade" aria-hidden="true" />
-              <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between gap-2 text-xs">
-                <span className="text-[#eef0f5] font-medium">B.Tech AI &amp; DS</span>
-                <span className="font-mono text-[#a3a9b8]">GID 5314 · Pune</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* ─── 2. TABULAR MILESTONE STRIP (UNSLOPPED STATS DASHBOARD) ─── */}
-      <section aria-labelledby="milestones-heading" className="space-y-4">
-        <div className="flex flex-wrap items-baseline justify-between gap-4">
-          <h2 id="milestones-heading" className="font-heading font-medium text-2xl sm:text-[28px] text-[#eef0f5] tracking-[-0.02em]">
-            Milestones
-          </h2>
-          <button
-            type="button"
-            onClick={() => navigateTo('/achievements')}
-            className="text-[13px] text-[#a3a9b8] hover:text-[#eef0f5] inline-flex items-center gap-1.5 transition-colors cursor-pointer"
-          >
-            <span>View all credentials</span>
-            <UiIcon name="arrow-right" className="w-3.5 h-3.5" />
-          </button>
-        </div>
-
-        <div className="ink-panel overflow-hidden grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 divide-y sm:divide-y-0 sm:divide-x divide-[#eef0f5]/8">
-          {statsData.map((stat) => (
-            <button
-              type="button"
-              key={stat.label}
-              onClick={() => stat.route && navigateTo(stat.route)}
-              className="p-5 text-left flex flex-col justify-between gap-3 hover:bg-[#1a1e28] transition-colors cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#3b82f6]"
-            >
-              <div className="flex items-center justify-between gap-2 w-full">
-                <span className={`text-xs ${stat.isAws ? 'text-[#fbbf24] font-medium' : 'text-[#838b9f]'}`}>
-                  {stat.label}
-                </span>
-                {stat.isAws && <span className="w-1.5 h-1.5 rounded-full bg-[#f59e0b]" aria-hidden="true" />}
-              </div>
-              <div className={`font-heading font-medium text-[28px] leading-none tracking-[-0.02em] tabular-nums ${
-                stat.isAws ? 'text-[#fbbf24]' : 'text-[#eef0f5]'
-              }`}>
-                {stat.value}
-              </div>
-              <span className="font-mono text-xs text-[#838b9f]">
-                {stat.desc}
+          {/* Layer 7: Split Display Wordmark (Syne) */}
+          <div ref={wordmarkWrapRef} className="hero-wordmark-container">
+            <h1 ref={wordmarkTextRef} className="hero-wordmark-text">
+              <span ref={wordmarkLeftRef} className="wordmark-half-left">MOHIT</span>
+              <span className="inline-block w-[0.18em]" aria-hidden="true" />
+              <span ref={wordmarkRightRef} className="wordmark-half-right">
+                MUNDKE<span className="wordmark-period">.</span>
               </span>
-            </button>
-          ))}
-        </div>
-      </section>
-
-      {/* ─── 3. CODED PRODUCT PROOF (INTERACTIVE SHIPPED WORK PREVIEW) ─── */}
-      <section aria-labelledby="shipped-work-heading" className="space-y-6">
-        <div className="flex flex-wrap items-baseline justify-between gap-4">
-          <div className="space-y-1">
-            <h2 id="shipped-work-heading" className="font-heading font-medium text-2xl sm:text-[28px] text-[#eef0f5] tracking-[-0.02em]">
-              Shipped work
-            </h2>
-            <p className="text-sm text-[#a3a9b8]">
-              Select a project to inspect architecture, target users, and stack
-            </p>
-          </div>
-          <button
-            type="button"
-            onClick={() => navigateTo('/projects')}
-            className="text-[13px] text-[#a3a9b8] hover:text-[#eef0f5] inline-flex items-center gap-1.5 transition-colors cursor-pointer"
-          >
-            <span>Open project archive</span>
-            <UiIcon name="arrow-right" className="w-3.5 h-3.5" />
-          </button>
-        </div>
-
-        <div className="ink-panel overflow-hidden grid grid-cols-1 lg:grid-cols-12">
-          {/* Left selector column */}
-          <div className="lg:col-span-4 bg-[#0b0d14]/60 border-b lg:border-b-0 lg:border-r border-[#eef0f5]/8 p-3 flex flex-col gap-2">
-            {showcaseProjects.map((project, idx) => {
-              const selected = project.id === activeProject.id;
-              return (
-                <button
-                  type="button"
-                  key={project.id}
-                  onClick={() => setSelectedId(project.id)}
-                  className={`p-4 rounded-lg text-left transition-colors cursor-pointer border ${
-                    selected
-                      ? 'bg-[#1a1e28] border-[#eef0f5]/12 text-[#eef0f5]'
-                      : 'bg-transparent border-transparent text-[#a3a9b8] hover:bg-[#11141c] hover:text-[#eef0f5]'
-                  }`}
-                >
-                  <div className="flex items-center justify-between gap-2 mb-1">
-                    <span className={`font-medium text-sm ${selected ? 'text-[#eef0f5]' : 'text-[#a3a9b8]'}`}>
-                      {project.name}
-                    </span>
-                    <span className="font-mono text-xs text-[#838b9f] tabular-nums">
-                      0{idx + 1}
-                    </span>
-                  </div>
-                  <p className="text-xs text-[#838b9f] line-clamp-1">
-                    {project.category}
-                  </p>
-                </button>
-              );
-            })}
+            </h1>
           </div>
 
-          {/* Right active product inspection panel */}
-          {activeProject && (
-            <div className="lg:col-span-8 flex flex-col justify-between bg-[#11141c]">
-              {/* Top workspace bar */}
-              <div className="px-6 py-4 bg-[#07080d] border-b border-[#eef0f5]/8 flex flex-wrap items-center justify-between gap-3">
-                <div className="index-rule">
-                  <span className="font-mono text-xs text-[#a3a9b8] block">
-                    {activeProject.visualHighlight}
-                  </span>
-                </div>
-                <div className="flex items-center gap-3">
-                  <a
-                    href={activeProject.liveUrl}
-                    target={activeProject.liveUrl.startsWith('/') ? undefined : '_blank'}
-                    rel={activeProject.liveUrl.startsWith('/') ? undefined : 'noopener noreferrer'}
-                    className="h-8 px-3 rounded-md bg-[#1a1e28] border border-[#eef0f5]/10 text-xs font-medium text-[#eef0f5] hover:border-[#eef0f5]/20 inline-flex items-center gap-1.5 transition-colors"
-                  >
-                    <span>{activeProject.id === 'cinematic-portal' ? 'Open live demo' : 'View repository'}</span>
-                    <UiIcon name="arrow-up-right" className="w-3.5 h-3.5" />
-                  </a>
-                </div>
-              </div>
+          {/* Layer 8: Perimeter Corner Metadata (Readable at y=0 and opened portal) */}
+          <div className="hero-corner-meta corner-top-left">
+            <span className="label-mono label-amber block mb-1">Identity</span>
+            <span className="text-xs text-[#EDE7DC] font-medium leading-tight block">
+              AI &amp; Data Science · Software Engineer
+            </span>
+          </div>
 
-              {/* Project detail body */}
-              <div className="p-6 space-y-6">
-                <div className="space-y-2">
-                  <h3 className="font-heading font-medium text-xl sm:text-2xl text-[#eef0f5] tracking-[-0.02em]">
-                    {activeProject.name}
-                  </h3>
-                  <p className="text-sm text-[#a3a9b8] leading-relaxed">
-                    {activeProject.solution}
-                  </p>
-                </div>
+          <div className="hero-corner-meta corner-top-right">
+            <span className="label-mono label-teal block mb-1">Campus &amp; location</span>
+            <span className="text-xs text-[#EDE7DC] font-medium leading-tight block">
+              DYPCOEI · Pune, India
+            </span>
+          </div>
 
-                {/* Problem -> Implemented Modules */}
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                  <div className="p-4 rounded-lg bg-[#0b0d14] border border-[#eef0f5]/8 space-y-1.5">
-                    <span className="font-mono text-xs text-[#838b9f] block">Problem addressed</span>
-                    <p className="text-[13px] text-[#a3a9b8] leading-relaxed">
-                      {activeProject.problem}
-                    </p>
-                  </div>
-                  <div className="p-4 rounded-lg bg-[#0b0d14] border border-[#eef0f5]/8 space-y-2">
-                    <span className="font-mono text-xs text-[#838b9f] block">Key capabilities</span>
-                    <ul className="space-y-1.5">
-                      {activeProject.highlights.slice(0, 3).map((item) => (
-                        <li key={item} className="text-[13px] text-[#eef0f5] flex items-start gap-2 leading-snug">
-                          <span className="w-1.5 h-1.5 rounded-full bg-[#3b82f6] mt-1.5 shrink-0" aria-hidden="true" />
-                          <span>{item}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                </div>
+          <div className="hero-corner-meta corner-bottom-left">
+            <span className="label-mono text-[#9EA5A8] block mb-1">Leadership</span>
+            <span className="text-xs text-[#EDE7DC] font-medium leading-tight block">
+              AWS SBG Leader · AY 26–27 · B.Tech AI &amp; DS
+            </span>
+          </div>
 
-                {/* Technology stack */}
-                <div className="flex flex-wrap items-center gap-2 pt-1">
-                  {activeProject.technologies.map((tech) => (
-                    <span key={tech} className="tech-tag">
-                      {tech}
-                    </span>
-                  ))}
-                </div>
-              </div>
-            </div>
-          )}
-        </div>
-      </section>
-
-      {/* ─── 4. DIRECTORY & AWS STUDENT BUILDER GROUP ─── */}
-      <section aria-labelledby="directory-heading" className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
-        <div className="lg:col-span-7 space-y-4">
-          <h2 id="directory-heading" className="font-heading font-medium text-xl text-[#eef0f5] tracking-[-0.01em]">
-            Explore the portfolio
-          </h2>
-          <div className="ink-card overflow-hidden divide-y divide-[#eef0f5]/8">
-            {directoryItems.map((item) => (
+          <div className="hero-corner-meta corner-bottom-right space-y-2">
+            <div className="flex items-center justify-end gap-3 text-xs font-mono">
               <button
                 type="button"
-                key={item.route}
-                onClick={() => navigateTo(item.route)}
-                className="w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-[#1a1e28] transition-colors cursor-pointer group"
+                onClick={() => navigateTo('/projects')}
+                className="text-[#EDE7DC] hover:text-[#E8913C] transition-colors cursor-pointer"
               >
-                <div className="space-y-0.5 min-w-0">
-                  <span className="block text-sm font-medium text-[#eef0f5]">
-                    {item.label}
-                  </span>
-                  <span className="block text-xs text-[#838b9f] truncate">
-                    {item.detail}
-                  </span>
-                </div>
-                <UiIcon name="arrow-right" className="w-4 h-4 text-[#838b9f] group-hover:text-[#eef0f5] shrink-0 transition-colors" />
+                Projects
+              </button>
+              <span className="text-[#8A9196]" aria-hidden="true">/</span>
+              <button
+                type="button"
+                onClick={() => navigateTo('/contact')}
+                className="text-[#EDE7DC] hover:text-[#E8913C] transition-colors cursor-pointer"
+              >
+                Contact
+              </button>
+            </div>
+            <button
+              type="button"
+              onClick={scrollToStatement}
+              className="label-mono label-amber hover:opacity-80 transition-opacity inline-flex items-center gap-1.5 ml-auto cursor-pointer whitespace-nowrap"
+            >
+              <span>Scroll to open portal</span>
+              <UiIcon name="arrow-down" className="w-3.5 h-3.5" />
+            </button>
+          </div>
+        </div>
+      </section>
+
+      {/* ─── 2. STATEMENT FOLD (01) + MILESTONES STRIP ─── */}
+      <section id="statement" ref={statementRef} className="statement-section px-4 sm:px-8">
+        <div className="max-w-7xl mx-auto w-full relative z-10 space-y-12">
+          <div className="flex items-baseline justify-between reveal-item revealed">
+            <span className="label-mono label-amber">Engineering focus</span>
+            <span className="statement-numeral">01</span>
+          </div>
+
+          <div className="max-w-3xl space-y-8">
+            <h2 className="statement-lead-text reveal-item revealed delay-100">
+              Turning sharp ideas into <span className="statement-highlight">shipped software</span> — engineering full-stack apps, applied AI systems, and developer communities.
+            </h2>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-8 pt-4 reveal-item revealed delay-200">
+              <div className="border-t border-hairline pt-4">
+                <span className="label-mono label-amber block mb-1.5">Applied full-stack &amp; AI</span>
+                <p className="text-xs text-[#9EA5A8] leading-relaxed">
+                  Shipping 9+ GitHub repositories including FocusNext Health, SaveIQ (Groq + FastAPI), soilOsync telemetry, CityPulse Pune routing, tv-girl-ascii shaders, and C/C++ persistent storage.
+                </p>
+              </div>
+              <div className="border-t border-hairline pt-4">
+                <span className="label-mono label-teal block mb-1.5">Cloud &amp; community leadership</span>
+                <p className="text-xs text-[#9EA5A8] leading-relaxed">
+                  Leading the 5-division AWS Student Builder Group at DYPCOEI (AY 2026–27) and facilitating Gemini AI developer workshops as a Google Student Ambassador.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          {/* Hairline Tabular Milestone Row */}
+          <div className="grid grid-cols-2 lg:grid-cols-5 border border-hairline rounded-[12px] overflow-hidden divide-y lg:divide-y-0 sm:divide-x divide-[#EDE7DC]/13 bg-[#101317] reveal-item revealed">
+            {[
+              { label: 'Shipped projects', value: '9+', desc: 'Repos & live builds', route: '/projects' },
+              { label: 'Hackathons', value: '2+', desc: 'Competed & presented', route: '/gallery' },
+              { label: 'Internship', value: 'Thiranex', desc: 'Full-stack engineering', route: '/experience' },
+              { label: 'AWS SBG Leader', value: 'AY 26–27', desc: 'DYPCOEI Pune chapter', isAws: true, route: '/aws-journey' },
+              { label: 'Technologies', value: '10+', desc: 'Core languages & tools', route: '/skills' }
+            ].map((stat, idx) => (
+              <button
+                type="button"
+                key={stat.label}
+                onClick={() => stat.route && navigateTo(stat.route)}
+                className={`p-5 text-left flex flex-col justify-between gap-2 hover:bg-[#161A20] transition-colors cursor-pointer ${
+                  idx === 4 ? 'col-span-2 lg:col-span-1' : ''
+                }`}
+              >
+                <span className={`font-mono text-xs ${stat.isAws ? 'text-[#E8913C]' : 'text-[#8A9196]'}`}>
+                  {stat.label}
+                </span>
+                <span className={`font-heading font-semibold text-2xl tabular-nums ${stat.isAws ? 'text-[#E8913C]' : 'text-[#EDE7DC]'}`}>
+                  {stat.value}
+                </span>
+                <span className="text-xs text-[#9EA5A8]">
+                  {stat.desc}
+                </span>
               </button>
             ))}
           </div>
         </div>
+      </section>
 
-        <div className="lg:col-span-5 space-y-4">
-          <h2 className="font-heading font-medium text-xl text-[#eef0f5] tracking-[-0.01em]">
-            Cloud community
-          </h2>
-          <div className="glass-card-aws p-6 space-y-5">
-            <div className="index-rule-aws space-y-1">
-              <span className="inline-flex items-center gap-1.5 font-mono text-xs text-[#fbbf24]">
-                <AwsLogo className="w-3.5 h-3.5" />
-                <span>AWS Student Builder Group · AY 2026–27</span>
-              </span>
-              <h3 className="font-heading font-medium text-lg text-[#eef0f5]">
-                DYPCOEI Pune Chapter Leadership
-              </h3>
-            </div>
+      {/* ─── 3. CATALOGUE & SCROLL-DRIVEN CARD FLIP RUNWAY ─── */}
+      <section id="catalogue" ref={catalogueTrackRef} className="catalogue-scroll-track" aria-label="Shipped software card deck">
+        <div className="catalogue-sticky-stage px-4 sm:px-8">
+          <div className="max-w-7xl mx-auto w-full">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-16 items-center">
+              {/* Left Editorial Info & Controls */}
+              <div className="lg:col-span-5 space-y-4 sm:space-y-6 reveal-item revealed">
+                <div className="flex items-center justify-between gap-4">
+                  <span className="label-mono label-amber">Catalogue · 2026 archive</span>
+                  <span className="font-mono text-xs text-[#8A9196] tabular-nums lg:hidden">
+                    {String(activeCardIndex + 1).padStart(2, '0')} / {String(catalogueDeck.length).padStart(2, '0')}
+                  </span>
+                </div>
+                <h2 className="heading-display text-2xl sm:text-4xl font-semibold text-[#EDE7DC] leading-tight">
+                  Shipped software and key initiatives
+                </h2>
+                <p className="text-xs sm:text-sm text-[#9EA5A8] leading-relaxed max-w-lg hidden sm:block">
+                  Each sleeve documents a complete software project or campus engineering initiative. Scroll down to flip forward through all cards, or scroll up to reverse back before continuing.
+                </p>
 
-            <p className="text-sm text-[#a3a9b8] leading-relaxed">
-              Leading a 5-division student chapter under the Department of AI &amp; Data Science alongside three faculty advisors to run hands-on cloud architecture workshops.
-            </p>
+                <div className="space-y-3 pt-1">
+                  <div className="flex flex-wrap items-center gap-3">
+                    <button
+                      type="button"
+                      onClick={() => advanceDeck(-1)}
+                      className="deck-btn-prev inline-flex items-center gap-2"
+                      aria-label="Previous sleeve"
+                    >
+                      <UiIcon name="arrow-left" className="w-4 h-4" />
+                      <span>Previous</span>
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => advanceDeck(1)}
+                      className="deck-btn-next inline-flex items-center gap-2"
+                      aria-label="Next sleeve"
+                    >
+                      <span>Next</span>
+                      <UiIcon name="arrow-right" className="w-4 h-4" />
+                    </button>
+                  </div>
 
-            <div className="pt-2 border-t border-[#eef0f5]/8 flex items-center justify-between gap-4">
-              <span className="font-mono text-xs text-[#838b9f]">
-                5 divisions · 3 faculty mentors
-              </span>
-              <button
-                type="button"
-                onClick={() => navigateTo('/aws-journey')}
-                className="cta-aws h-9 px-4 text-xs cursor-pointer"
-              >
-                <span>Explore AWS Journey</span>
-                <UiIcon name="arrow-right" className="w-3.5 h-3.5" />
-              </button>
+                  {/* Scroll Runway Progress Track */}
+                  <div className="w-full max-w-xs space-y-1.5 pt-2">
+                    <div className="h-[2px] w-full bg-[#161A20] rounded-[2px] overflow-hidden">
+                      <div
+                        ref={deckProgressFillRef}
+                        className="h-full bg-[#E8913C]"
+                        style={{ width: `${Math.max(8, (activeCardIndex / Math.max(1, catalogueDeck.length - 1)) * 100)}%` }}
+                      />
+                    </div>
+                  </div>
+                </div>
+
+                <p className="label-mono text-[#8A9196] pt-3 border-t border-hairline hidden sm:block">
+                  Scroll up/down to flip sequence · Drag or use arrow keys
+                </p>
+              </div>
+
+              {/* Right Tactile Scroll-Flip Card Deck */}
+              <div className="lg:col-span-7 flex flex-col items-center">
+                <div
+                  ref={deckRef}
+                  className="deck-container"
+                  tabIndex={0}
+                  role="region"
+                  aria-roledescription="Scroll-driven card deck"
+                  aria-label="Shipped portfolio project sleeves"
+                  onPointerDown={handleDeckPointerDown}
+                  onPointerMove={handleDeckPointerMove}
+                  onPointerUp={handleDeckPointerUp}
+                  onPointerCancel={handleDeckPointerUp}
+                  onKeyDown={(e) => {
+                    if (e.key === 'ArrowRight' || e.key === 'ArrowDown') {
+                      e.preventDefault();
+                      advanceDeck(1);
+                    } else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') {
+                      e.preventDefault();
+                      advanceDeck(-1);
+                    }
+                  }}
+                >
+                  {catalogueDeck.map((item, idx) => {
+                    const total = catalogueDeck.length;
+                    const frame = computeCardFrame(idx - activeCardIndex);
+                    const zIndex = Math.max(2, 30 - idx);
+
+                    return (
+                      <div
+                        key={item.id}
+                        ref={(el) => {
+                          deckCardRefs.current[idx] = el;
+                        }}
+                        className="sleeve-card"
+                        role="group"
+                        aria-label={`Archive ${idx + 1} of ${total}: ${item.title}`}
+                        style={{
+                          backgroundColor: item.palette,
+                          transform: frame.transform,
+                          zIndex,
+                          opacity: frame.opacity,
+                          pointerEvents: frame.pointerEvents
+                        }}
+                      >
+                        <div className="card-cover-artwork">
+                          <DeckGraphicArtwork type={item.coverGraphic} color={item.accentColor} />
+                        </div>
+
+                        <div className="card-content-wrap">
+                          <div className="flex items-center justify-between border-b border-hairline pb-3">
+                            <span className="label-mono tabular-nums" style={{ color: item.accentColor }}>{item.catalogueNumber}</span>
+                            <span className="label-mono text-[#9EA5A8] tabular-nums">{item.year}</span>
+                          </div>
+
+                          <div className="my-auto py-3 sm:py-5 space-y-2">
+                            <span className="label-mono text-[#8A9196] block">{item.genre}</span>
+                            <h3 className="font-display font-semibold text-xl sm:text-3xl text-[#EDE7DC] tracking-tight leading-tight">
+                              {item.title}
+                            </h3>
+                            <p className="font-display font-normal text-xs sm:text-sm text-[#9EA5A8]">
+                              {item.subtitle}
+                            </p>
+                            <div className="pt-2 flex flex-wrap gap-2">
+                              {item.route && (
+                                <button
+                                  type="button"
+                                  onClick={() => navigateTo(item.route)}
+                                  className="px-3 py-1.5 rounded-[8px] text-xs font-medium border border-hairline text-[#EDE7DC] hover:border-[#E8913C] hover:text-[#E8913C] transition-colors inline-flex items-center gap-1.5 cursor-pointer"
+                                >
+                                  <span>Inspect page</span>
+                                  <UiIcon name="arrow-right" className="w-3.5 h-3.5" />
+                                </button>
+                              )}
+                              {item.externalUrl && (
+                                <a
+                                  href={item.externalUrl}
+                                  target={item.externalUrl.startsWith('/') ? undefined : '_blank'}
+                                  rel={item.externalUrl.startsWith('/') ? undefined : 'noopener noreferrer'}
+                                  className="px-3 py-1.5 rounded-[8px] text-xs font-medium border border-hairline text-[#9EA5A8] hover:text-[#EDE7DC] hover:border-[#EDE7DC] transition-colors inline-flex items-center gap-1.5"
+                                >
+                                  <span>{item.externalUrl.startsWith('/') ? 'Open demo' : 'GitHub'}</span>
+                                  <UiIcon name="arrow-up-right" className="w-3.5 h-3.5" />
+                                </a>
+                              )}
+                            </div>
+                          </div>
+
+                          <div className="border-t border-hairline pt-3 flex items-center justify-between text-xs font-body text-[#9EA5A8]">
+                            <span>{item.specLeft}</span>
+                            <span className="label-mono" style={{ color: item.accentColor }}>{item.specRight}</span>
+                          </div>
+                        </div>
+                      </div>
+                    );
+                  })}
+                </div>
+
+                <div className="w-full max-w-[350px] lg:max-w-[440px] flex items-center justify-between mt-5 px-2">
+                  <span className="label-mono text-[#9EA5A8] tabular-nums">
+                    {String(activeCardIndex + 1).padStart(2, '0')} / {String(catalogueDeck.length).padStart(2, '0')}
+                  </span>
+
+                  <div className="flex items-center gap-2">
+                    {catalogueDeck.map((c, i) => (
+                      <button
+                        type="button"
+                        key={c.id}
+                        onClick={() => scrollToCard(i)}
+                        className={`deck-indicator-dot ${i === activeCardIndex ? 'active' : ''}`}
+                        aria-label={`View sleeve ${i + 1}`}
+                      />
+                    ))}
+                  </div>
+
+                  <span className="label-mono label-amber">Scroll to flip deck</span>
+                </div>
+              </div>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* ─── 4. HAIRLINE-SEPARATED INDEX ROSTER ─── */}
+      <section id="roster" className="roster-section px-4 sm:px-8">
+        <div className="max-w-7xl mx-auto w-full">
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10 pb-4 border-b border-hairline reveal-item revealed">
+            <div>
+              <span className="label-mono label-teal block mb-1">Domain index</span>
+              <h2 className="heading-display text-2xl sm:text-3xl font-semibold text-[#EDE7DC]">
+                Capabilities, cloud leadership, and background
+              </h2>
+            </div>
+            <span className="label-mono text-[#8A9196] tabular-nums">6 dedicated pages</span>
+          </div>
+
+          <div className="divide-y divide-[#EDE7DC]/13">
+            {rosterItems.map((row) => (
+              <button
+                type="button"
+                key={row.route}
+                onClick={() => navigateTo(row.route)}
+                className="roster-row"
+              >
+                <div className="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4">
+                  <span className="label-mono label-amber w-48 shrink-0">{row.category}</span>
+                  <h3 className="roster-artist-name">{row.title}</h3>
+                </div>
+                <div className="flex items-center gap-6">
+                  <span className="text-xs text-[#9EA5A8] hidden md:inline-block">{row.metaLeft}</span>
+                  <span className="label-mono text-[#EDE7DC] inline-flex items-center gap-1.5 tabular-nums">
+                    <span>{row.metaRight}</span>
+                    <UiIcon name="arrow-right" className="w-3.5 h-3.5 text-[#E8913C]" />
+                  </span>
+                </div>
+              </button>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ─── 5. CREDENTIALS & MILESTONES SCHEDULE TABLE ─── */}
+      <section id="dates" className="dates-section px-4 sm:px-8">
+        <div className="max-w-7xl mx-auto w-full">
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10 pb-4 border-b border-hairline reveal-item revealed">
+            <div>
+              <span className="label-mono label-amber block mb-1">Verified record</span>
+              <h2 className="heading-display text-2xl sm:text-3xl font-semibold text-[#EDE7DC]">
+                Academic, certification, and leadership timeline
+              </h2>
+            </div>
+            <span className="label-mono text-[#8A9196] tabular-nums">2025 – 2029 roadmap</span>
+          </div>
+
+          <div className="overflow-x-auto">
+            <table className="dates-table">
+              <thead>
+                <tr>
+                  <th>Period</th>
+                  <th>Record ID</th>
+                  <th>Milestone</th>
+                  <th>Organization</th>
+                  <th>Scope</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                {milestoneSchedule.map((row) => (
+                  <tr
+                    key={row.code}
+                    onClick={() => navigateTo(row.route)}
+                    className="cursor-pointer"
+                  >
+                    <td className="label-mono label-amber whitespace-nowrap tabular-nums">{row.period}</td>
+                    <td className="label-mono text-[#9EA5A8] whitespace-nowrap tabular-nums">{row.code}</td>
+                    <td>
+                      <span className="date-title">{row.title}</span>
+                    </td>
+                    <td className="font-display font-medium text-[#EDE7DC]">{row.org}</td>
+                    <td className="text-xs text-[#9EA5A8]">{row.scope}</td>
+                    <td>
+                      <span className="date-status-pill">{row.status}</span>
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      {/* ─── 6. CLOSING SECTION & ARCHITECTURAL CROPPED WORDMARK ─── */}
+      <section className="closing-section px-4 sm:px-8">
+        <div className="max-w-7xl mx-auto w-full">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start mb-12">
+            <div className="lg:col-span-8 space-y-4">
+              <span className="label-mono label-amber block">Direct access</span>
+              <h2 className="closing-headline">
+                Building practical software for real-world workflows
+              </h2>
+              <p className="text-sm text-[#9EA5A8] max-w-xl leading-relaxed">
+                Open to software engineering internships, AI product development, and campus developer collaborations in Pune and remotely.
+              </p>
+            </div>
+
+            <div className="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col gap-3 pt-2 lg:items-end">
+              <button
+                type="button"
+                onClick={() => navigateTo('/contact')}
+                className="closing-btn-primary"
+              >
+                <span>Start a conversation</span>
+                <UiIcon name="arrow-right" className="w-4 h-4" />
+              </button>
+              <button
+                type="button"
+                onClick={() => navigateTo('/projects')}
+                className="closing-btn-secondary"
+              >
+                <span>Open project archive</span>
+              </button>
+              <p className="text-xs text-[#8A9196] max-w-xs mt-1 lg:text-right font-mono tabular-nums">
+                {personalInfo.email} · {personalInfo.phone}
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div className="closing-wordmark-wrap" aria-hidden="true">
+          <span className="closing-wordmark-text">
+            MUNDKE<span className="text-[#E8913C]">.</span>
+          </span>
         </div>
       </section>
     </div>
@@ -2734,135 +3378,115 @@ function HomePage({ navigateTo }) {
    ═══════════════════════════════════════════════════════════════════ */
 function AboutPage({ navigateTo }) {
   return (
-    <div className="page-container max-w-6xl mx-auto px-4 py-10 space-y-16">
-      <div className="text-center reveal">
-        <div className="flex items-center justify-center gap-3 mb-2">
-          <span className="h-[1px] w-8 bg-gradient-to-r from-transparent to-violet-500/60" />
-          <span className="font-mono text-xs uppercase tracking-[0.25em] text-violet-400 font-semibold">
-            — WHO I AM —
-          </span>
-          <span className="h-[1px] w-8 bg-gradient-to-l from-transparent to-violet-500/60" />
-        </div>
-        <h1 className="font-heading font-extrabold text-3xl sm:text-5xl text-white tracking-tight mt-2">
-          About <span className="gradient-text">Me</span>
+    <div className="page-container max-w-6xl mx-auto px-4 py-12 space-y-14">
+      <div className="border-b border-hairline pb-8 reveal">
+        <span className="label-mono label-amber block mb-2">Profile · Who I am</span>
+        <h1 className="font-heading font-semibold text-3xl sm:text-5xl text-[#EDE7DC] tracking-tight">
+          About Mohit Mundke
         </h1>
-        <p className="text-slate-400 text-sm sm:text-base max-w-2xl mx-auto mt-3 leading-relaxed">
-          Engineering student bridging software development, AI fundamentals, and student community leadership.
+        <p className="text-[#9EA5A8] text-sm sm:text-base max-w-2xl mt-3 leading-relaxed">
+          Engineering student bridging software development, AI fundamentals, and student community leadership in Pune.
         </p>
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-12 gap-6">
-        <div className="md:col-span-7 glass-card p-8 rounded-3xl flex flex-col justify-between">
+        <div className="md:col-span-7 glass-card p-6 sm:p-8 flex flex-col justify-between">
           <div>
-            <span className="font-mono text-xs text-violet-400 uppercase tracking-widest font-semibold block mb-2">
-              BACKGROUND &amp; ASPIRATIONS
-            </span>
-            <h3 className="font-heading font-extrabold text-2xl text-white mb-4">
-              Building software with intent, empathy, and AI curiosity.
-            </h3>
-            <p className="text-slate-300 text-xs sm:text-sm leading-relaxed mb-4">
-              I am a B.Tech Computer Science Engineering student specializing in <strong>Artificial Intelligence &amp; Data Science</strong> at Dr. D. Y. Patil College of Engineering and Innovation, Varale, Pune (2025–2029).
+            <span className="label-mono label-amber block mb-2">Background &amp; goals</span>
+            <h2 className="font-heading font-semibold text-2xl text-[#EDE7DC] mb-4">
+              Building software with intent, clarity, and systems curiosity
+            </h2>
+            <p className="text-[#EDE7DC]/90 text-sm leading-relaxed mb-4">
+              I am a B.Tech Computer Science Engineering student specializing in <strong className="font-medium text-[#EDE7DC]">Artificial Intelligence &amp; Data Science</strong> at Dr. D. Y. Patil College of Engineering and Innovation, Varale, Pune (2025–2029).
             </p>
-            <p className="text-slate-400 text-xs sm:text-sm leading-relaxed">
-              My engineering philosophy revolves around solving human friction. Whether building wellness utilities like <em>FocusNext</em>, leading AI sessions as a <em>Google Student Ambassador</em>, or exploring full-stack web platforms, I strive to write code that makes a tangible difference.
+            <p className="text-[#9EA5A8] text-sm leading-relaxed">
+              My engineering work focuses on removing everyday friction. Whether building ergonomic timers like FocusNext, soil telemetry interfaces in soilOsync, or leading AI workshops as a Google Student Ambassador, I aim to ship software with clear architecture.
             </p>
           </div>
 
-          <div className="grid grid-cols-2 gap-3 pt-6 mt-6 border-t border-white/10 text-xs font-mono">
+          <div className="grid grid-cols-2 gap-6 pt-6 mt-6 border-t border-hairline text-xs font-mono">
             <div>
-              <p className="text-slate-500 uppercase text-[10px]">CURRENT FOCUS</p>
-              <p className="text-white font-semibold mt-0.5">AI, Full-Stack &amp; Data</p>
+              <p className="text-[#8A9196]">Current focus</p>
+              <p className="text-[#EDE7DC] font-medium mt-1">AI, Full-Stack &amp; Data</p>
             </div>
             <div>
-              <p className="text-slate-500 uppercase text-[10px]">CAMPUS</p>
-              <p className="text-white font-semibold mt-0.5">DYPCOEI, Pune</p>
+              <p className="text-[#8A9196]">Campus</p>
+              <p className="text-[#EDE7DC] font-medium mt-1">DYPCOEI, Pune</p>
             </div>
           </div>
         </div>
 
-        <div className="md:col-span-5 glass-card p-8 rounded-3xl flex flex-col justify-between bg-gradient-to-br from-violet-950/25 via-[#070b18] to-[#04060d]">
+        <div className="md:col-span-5 glass-card p-6 sm:p-8 flex flex-col justify-between">
           <div>
-            <span className="font-mono text-xs text-blue-400 uppercase tracking-widest font-semibold block mb-2">
-              SPECIALIZATIONS
-            </span>
-            <h3 className="font-heading font-extrabold text-xl text-white mb-4">
-              Key Focus Domains
-            </h3>
-            <ul className="space-y-3.5 text-xs text-slate-300">
-              <li className="flex items-start gap-2.5">
-                <span className="text-violet-400 text-sm mt-0.5 font-bold">✦</span>
-                <span><strong>AI &amp; Data Science:</strong> Practical generative AI workflows, predictive models, data analysis with Python.</span>
-              </li>
-              <li className="flex items-start gap-2.5">
-                <span className="text-blue-400 text-sm mt-0.5 font-bold">✦</span>
-                <span><strong>Modern Web Development:</strong> Responsive client architectures using React, Tailwind CSS, and asynchronous APIs.</span>
-              </li>
-              <li className="flex items-start gap-2.5">
-                <span className="text-cyan-400 text-sm mt-0.5 font-bold">✦</span>
-                <span><strong>Tech Community Leadership:</strong> Organizing developer sessions and empowering student peers.</span>
-              </li>
-            </ul>
+            <span className="label-mono label-teal block mb-2">Specializations</span>
+            <h2 className="font-heading font-semibold text-xl text-[#EDE7DC] mb-4">
+              Key focus domains
+            </h2>
+            <div className="divide-y divide-[#EDE7DC]/13 border-t border-hairline">
+              {[
+                { num: '01', title: 'AI & Data Science', detail: 'Generative AI workflows, predictive models, and Python analysis.' },
+                { num: '02', title: 'Modern Web Development', detail: 'Responsive React, TypeScript, Tailwind CSS, and REST APIs.' },
+                { num: '03', title: 'Community Leadership', detail: 'Cloud workshops and peer technical sessions across DYPCOEI.' }
+              ].map((domain) => (
+                <div key={domain.num} className="py-3.5 flex items-baseline gap-3">
+                  <span className="font-mono text-xs text-[#E8913C] tabular-nums shrink-0">{domain.num}</span>
+                  <p className="text-xs sm:text-sm text-[#9EA5A8]">
+                    <strong className="font-medium text-[#EDE7DC]">{domain.title}:</strong> {domain.detail}
+                  </p>
+                </div>
+              ))}
+            </div>
           </div>
 
-          <div className="pt-6 mt-6 border-t border-white/10 flex flex-wrap items-center gap-3">
-            <span className="font-mono text-[11px] text-emerald-400">
-              ● Active GSA Ambassador (GID: 5314)
+          <div className="pt-5 mt-4 border-t border-hairline flex flex-wrap items-center gap-4 text-xs font-mono">
+            <span className="text-[#5FA6AE] inline-flex items-center gap-1.5">
+              <span className="w-1.5 h-1.5 rounded-full bg-[#5FA6AE]" aria-hidden="true" />
+              <span>GSA Ambassador (GID: 5314)</span>
             </span>
-            <span className="font-mono text-[11px] text-[#FFA724] inline-flex items-center gap-1.5">
-              <AwsLogo className="w-3.5 h-3.5" /> AWS SBG Leader (AY 26-27)
+            <span className="text-[#E8913C] inline-flex items-center gap-1.5">
+              <AwsLogo className="w-3.5 h-3.5" />
+              <span>AWS SBG Leader (AY 26–27)</span>
             </span>
-          </div>
-        </div>
-
-        <div className="md:col-span-12 glass-card p-8 rounded-3xl">
-          <span className="font-mono text-xs text-purple-400 uppercase tracking-widest font-semibold block mb-3 text-center md:text-left">
-            ENGINEERING PHILOSOPHY
-          </span>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {coreBeliefs.map((b) => (
-              <div key={b.title} className="p-5 rounded-2xl bg-white/5 border border-white/5 space-y-2">
-                <span className="text-3xl block">{b.icon}</span>
-                <h4 className="font-heading font-bold text-sm text-white">{b.title}</h4>
-                <p className="text-xs text-slate-400 leading-relaxed">{b.desc}</p>
-              </div>
-            ))}
           </div>
         </div>
       </div>
 
-      <div className="space-y-8 pt-4">
-        <div className="text-center">
-          <span className="font-mono text-xs uppercase tracking-widest text-violet-400 font-semibold block mb-1">PERSONAL TRAITS</span>
-          <h2 className="font-heading font-extrabold text-2xl sm:text-3xl text-white">
-            More Than <span className="gradient-text">Just The Code</span>
+      {/* Hairline-divided engineering principles (replaces symmetric trait cards) */}
+      <div className="space-y-4">
+        <div>
+          <span className="label-mono label-amber block mb-1">Engineering principles</span>
+          <h2 className="font-heading font-semibold text-xl sm:text-2xl text-[#EDE7DC]">
+            How I approach technical work
           </h2>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4">
-          {beyondTechData.map((item) => (
-            <div key={item.title} className="glass-card p-6 rounded-3xl text-center flex flex-col justify-between items-center">
-              <span className="text-4xl mb-3">{item.icon}</span>
-              <div>
-                <h3 className="font-heading font-bold text-sm text-white mb-2">{item.title}</h3>
-                <p className="text-[11px] text-slate-400 leading-relaxed">{item.desc}</p>
-              </div>
+        <div className="grid grid-cols-1 md:grid-cols-3 border border-hairline rounded-xl overflow-hidden divide-y md:divide-y-0 md:divide-x divide-[#EDE7DC]/13 bg-[#101317]">
+          {coreBeliefs.map((b, idx) => (
+            <div key={b.title} className="p-6 space-y-2.5 flex flex-col justify-between">
+              <span className="font-mono text-xs text-[#E8913C] tabular-nums">0{idx + 1}</span>
+              <h3 className="font-heading font-semibold text-base text-[#EDE7DC]">{b.title}</h3>
+              <p className="text-xs sm:text-sm text-[#9EA5A8] leading-relaxed">{b.desc}</p>
             </div>
           ))}
         </div>
       </div>
 
-      <div className="pt-8 text-center flex flex-wrap justify-center gap-4">
+      <div className="pt-2 flex flex-wrap gap-3">
         <button
+          type="button"
           onClick={() => navigateTo('/skills')}
-          className="cta-primary px-7 py-3 rounded-xl text-xs font-bold"
+          className="cta-primary px-6 py-2.5 text-xs sm:text-sm cursor-pointer"
         >
-          Explore My Skills 🛠️ →
+          <span>Explore skills</span>
+          <UiIcon name="arrow-right" className="w-4 h-4" />
         </button>
         <button
+          type="button"
           onClick={() => navigateTo('/projects')}
-          className="cta-secondary px-7 py-3 rounded-xl text-xs font-semibold"
+          className="cta-secondary px-6 py-2.5 text-xs sm:text-sm cursor-pointer"
         >
-          View My Projects 💻 →
+          <span>View projects</span>
+          <UiIcon name="arrow-right" className="w-4 h-4" />
         </button>
       </div>
     </div>
@@ -2870,7 +3494,7 @@ function AboutPage({ navigateTo }) {
 }
 
 /* ═══════════════════════════════════════════════════════════════════
-   PAGE 3: SKILLS (DEDICATED SKILLS PAGE)
+   PAGE 3: SKILLS (DEDICATED SKILLS SPECIFICATION LEDGER)
    ═══════════════════════════════════════════════════════════════════ */
 function SkillsPage({ navigateTo }) {
   const [activeTab, setActiveTab] = useState('all');
@@ -2889,43 +3513,39 @@ function SkillsPage({ navigateTo }) {
     .filter((cat) => cat.skills.length > 0);
 
   return (
-    <div className="page-container max-w-6xl mx-auto px-4 py-10 space-y-12">
-      <div className="text-center reveal">
-        <div className="flex items-center justify-center gap-3 mb-2">
-          <span className="h-[1px] w-8 bg-gradient-to-r from-transparent to-violet-500/60" />
-          <span className="font-mono text-xs uppercase tracking-[0.25em] text-violet-400 font-semibold">
-            — TECHNICAL CAPABILITIES —
-          </span>
-          <span className="h-[1px] w-8 bg-gradient-to-l from-transparent to-violet-500/60" />
-        </div>
-        <h1 className="font-heading font-extrabold text-3xl sm:text-5xl text-white tracking-tight mt-2">
-          Skills &amp; <span className="gradient-text">Competencies</span>
+    <div className="page-container max-w-6xl mx-auto px-4 py-12 space-y-12">
+      <div className="border-b border-hairline pb-8 reveal">
+        <span className="label-mono label-amber block mb-2">Technical capabilities</span>
+        <h1 className="font-heading font-semibold text-3xl sm:text-5xl text-[#EDE7DC] tracking-tight">
+          Skills &amp; competencies
         </h1>
-        <p className="text-slate-400 text-sm sm:text-base max-w-2xl mx-auto mt-3 leading-relaxed">
-          A categorized exploration of my programming languages, frameworks, AI tools, and professional leadership skills.
+        <p className="text-[#9EA5A8] text-sm sm:text-base max-w-2xl mt-3 leading-relaxed">
+          Categorized index of programming languages, web frameworks, AI tools, AWS cloud primitives, and leadership competencies.
         </p>
       </div>
 
-      <div className="flex flex-col md:flex-row items-center justify-between gap-4 glass-card p-4 rounded-2xl border border-white/10">
-        <div className="flex flex-wrap items-center justify-center gap-1.5 text-xs font-mono">
+      <div className="flex flex-col md:flex-row items-stretch md:items-center justify-between gap-4 border-b border-hairline pb-6">
+        <div className="flex flex-wrap items-center gap-1.5 text-xs">
           <button
+            type="button"
             onClick={() => setActiveTab('all')}
-            className={`px-3 py-1.5 rounded-lg transition-all ${
+            className={`px-3 py-1.5 rounded-[8px] font-medium transition-colors cursor-pointer ${
               activeTab === 'all'
-                ? 'bg-violet-600 text-white font-bold shadow-md shadow-violet-600/30'
-                : 'text-slate-400 hover:text-white hover:bg-white/5'
+                ? 'bg-[#E8913C] text-[#0A0C0E]'
+                : 'bg-[#101317] border border-hairline text-[#9EA5A8] hover:text-[#EDE7DC]'
             }`}
           >
-            All Categories
+            All categories
           </button>
           {skillCategories.map((cat) => (
             <button
+              type="button"
               key={cat.id}
               onClick={() => setActiveTab(cat.id)}
-              className={`px-3 py-1.5 rounded-lg transition-all ${
+              className={`px-3 py-1.5 rounded-[8px] font-medium transition-colors cursor-pointer ${
                 activeTab === cat.id
-                  ? 'bg-violet-600 text-white font-bold shadow-md shadow-violet-600/30'
-                  : 'text-slate-400 hover:text-white hover:bg-white/5'
+                  ? 'bg-[#E8913C] text-[#0A0C0E]'
+                  : 'bg-[#101317] border border-hairline text-[#9EA5A8] hover:text-[#EDE7DC]'
               }`}
             >
               {cat.title}
@@ -2936,50 +3556,55 @@ function SkillsPage({ navigateTo }) {
         <div className="w-full md:w-64 relative">
           <input
             type="text"
-            placeholder="Search skill (e.g. Python, React)..."
+            placeholder="Filter skills (Python, React)"
             value={search}
             onChange={(e) => setSearch(e.target.value)}
-            className="w-full bg-white/5 border border-white/10 rounded-xl px-3.5 py-2 text-xs text-white placeholder-slate-500 focus:outline-none focus:border-violet-500 font-mono"
+            className="w-full bg-[#101317] border border-hairline rounded-[8px] px-3.5 py-2 text-xs text-[#EDE7DC] placeholder-[#8A9196] focus:outline-none focus:border-[#E8913C] font-mono"
           />
           {search && (
             <button
+              type="button"
               onClick={() => setSearch('')}
-              className="absolute right-3 top-2 text-slate-400 hover:text-white text-xs"
+              className="absolute right-2.5 top-2 text-[#9EA5A8] hover:text-[#EDE7DC] p-0.5 cursor-pointer"
+              aria-label="Clear search"
             >
-              ✕
+              <UiIcon name="x" className="w-3.5 h-3.5" />
             </button>
           )}
         </div>
       </div>
 
-      <div className="space-y-10">
-        {filteredCategories.map((cat) => (
-          <div key={cat.id} className="glass-card p-8 rounded-3xl border border-white/10 space-y-6">
-            <div>
-              <h2 className="font-heading font-extrabold text-xl text-white">{cat.title}</h2>
-              <p className="text-xs text-slate-400 mt-1">{cat.desc}</p>
+      {/* Archival Specification Ledgers (Zero stacked decorative icon boxes) */}
+      <div className="space-y-8">
+        {filteredCategories.map((cat, catIdx) => (
+          <div key={cat.id} className="glass-card p-6 sm:p-8 space-y-4">
+            <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 pb-4 border-b border-hairline">
+              <div>
+                <h2 className="font-heading font-semibold text-xl text-[#EDE7DC]">{cat.title}</h2>
+                <p className="text-xs text-[#9EA5A8] mt-1">{cat.desc}</p>
+              </div>
+              <span className="font-mono text-xs text-[#8A9196] tabular-nums shrink-0">
+                0{catIdx + 1} · {cat.skills.length} items
+              </span>
             </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-x-10 divide-y divide-[#EDE7DC]/10">
               {cat.skills.map((s) => (
                 <div
                   key={s.name}
-                  className="p-4 rounded-2xl bg-white/5 border border-white/5 hover:border-violet-500/40 hover:bg-white/10 transition-all group flex flex-col justify-between"
+                  className="py-3.5 flex items-baseline justify-between gap-4 border-b border-[#EDE7DC]/10"
                 >
-                  <div className="flex items-center justify-between mb-3">
-                    <span className="text-2xl group-hover:scale-110 transition-transform">{s.icon}</span>
-                    <span className="font-mono text-[10px] uppercase px-2 py-0.5 rounded-full bg-violet-600/15 border border-violet-500/30 text-violet-300 font-semibold">
-                      {s.level}
-                    </span>
-                  </div>
-                  <div>
-                    <h3 className="font-heading font-bold text-sm text-white group-hover:text-violet-300 transition-colors">
+                  <div className="min-w-0">
+                    <h3 className="font-heading font-medium text-sm text-[#EDE7DC]">
                       {s.name}
                     </h3>
-                    <p className="font-mono text-[11px] text-slate-400 mt-1">
+                    <p className="font-mono text-xs text-[#8A9196] mt-0.5">
                       {s.tag}
                     </p>
                   </div>
+                  <span className="font-mono text-xs text-[#E8913C] shrink-0">
+                    {s.level}
+                  </span>
                 </div>
               ))}
             </div>
@@ -2987,12 +3612,14 @@ function SkillsPage({ navigateTo }) {
         ))}
       </div>
 
-      <div className="text-center pt-6">
+      <div className="pt-2">
         <button
+          type="button"
           onClick={() => navigateTo('/projects')}
-          className="cta-primary px-8 py-3.5 rounded-xl text-xs sm:text-sm font-bold shadow-xl shadow-violet-600/30"
+          className="cta-primary px-6 py-2.5 text-xs sm:text-sm cursor-pointer"
         >
-          See Projects Built With These Skills 💻 →
+          <span>See projects built with these skills</span>
+          <UiIcon name="arrow-right" className="w-4 h-4" />
         </button>
       </div>
     </div>
@@ -3000,98 +3627,93 @@ function SkillsPage({ navigateTo }) {
 }
 
 /* ═══════════════════════════════════════════════════════════════════
-   PAGE 4: EXPERIENCE (DEDICATED EXPERIENCE PAGE)
+   PAGE 4: EXPERIENCE (EDITORIAL CHRONOLOGICAL DOSSIER)
    ═══════════════════════════════════════════════════════════════════ */
 function ExperiencePage({ navigateTo }) {
   return (
-    <div className="page-container max-w-6xl mx-auto px-4 py-10 space-y-16">
-      <div className="text-center reveal">
-        <div className="flex items-center justify-center gap-3 mb-2">
-          <span className="h-[1px] w-8 bg-gradient-to-r from-transparent to-violet-500/60" />
-          <span className="font-mono text-xs uppercase tracking-[0.25em] text-violet-400 font-semibold">
-            — CAREER PATHWAY —
-          </span>
-          <span className="h-[1px] w-8 bg-gradient-to-l from-transparent to-violet-500/60" />
-        </div>
-        <h1 className="font-heading font-extrabold text-3xl sm:text-5xl text-white tracking-tight mt-2">
-          Professional <span className="gradient-text">Experience</span>
+    <div className="page-container max-w-6xl mx-auto px-4 py-12 space-y-12">
+      <div className="border-b border-hairline pb-8 reveal">
+        <span className="label-mono label-amber block mb-2">Career pathway</span>
+        <h1 className="font-heading font-semibold text-3xl sm:text-5xl text-[#EDE7DC] tracking-tight">
+          Experience &amp; leadership
         </h1>
-        <p className="text-slate-400 text-sm sm:text-base max-w-2xl mx-auto mt-3 leading-relaxed">
-          Leadership milestones, applied software engineering internships, and tech community initiatives.
+        <p className="text-[#9EA5A8] text-sm sm:text-base max-w-2xl mt-3 leading-relaxed">
+          Leadership milestones, applied software engineering internships, and student community initiatives.
         </p>
       </div>
 
-      <div className="glass-card p-8 sm:p-10 rounded-3xl border-violet-500/30 bg-gradient-to-br from-violet-950/30 via-[#070b16] to-[#04060d]">
-        <div className="max-w-3xl">
-          <span className="font-mono text-xs uppercase tracking-widest text-blue-400 font-bold">FEATURED LEADERSHIP STORY</span>
-          <h2 className="font-heading font-extrabold text-2xl sm:text-3xl text-white mt-1 mb-4">
-            Empowering student developers as a <span className="gradient-text">Google Ambassador</span>.
+      <div className="glass-card p-6 sm:p-8 border-[#E8913C]/30 space-y-6">
+        <div className="max-w-3xl space-y-3">
+          <span className="label-mono label-teal block">Featured leadership story</span>
+          <h2 className="font-heading font-semibold text-2xl sm:text-3xl text-[#EDE7DC]">
+            Empowering student developers as a Google Student Ambassador
           </h2>
-          <p className="text-slate-300 text-xs sm:text-sm leading-relaxed mb-4">
-            Stepping up as a <strong>Google Student Ambassador (GID: 5314 · Silver Badge — The Navigator)</strong> transformed my perspective on technology. It taught me that impactful engineering is not only about writing clean code — it is about connecting with people, communicating possibilities, and empowering others to build.
+          <p className="text-[#EDE7DC]/90 text-xs sm:text-sm leading-relaxed">
+            Serving as a <strong className="font-medium text-[#EDE7DC]">Google Student Ambassador (GID: 5314 · Silver Badge — The Navigator)</strong> broadened my perspective on engineering: impactful technology work connects clean implementation with clear peer guidance.
           </p>
-          <p className="text-slate-400 text-xs sm:text-sm leading-relaxed mb-6">
-            Through campus initiatives like <em>Fund My Crazy</em> and <em>Career Glow-up Night</em>, I organized sessions where students explored Google Gemini, discussed real project ideas, and learned how to leverage modern AI developer tools.
+          <p className="text-[#9EA5A8] text-xs sm:text-sm leading-relaxed">
+            Through campus initiatives including Fund My Crazy and Career Glow-up Night, I facilitated sessions where students tested Google Gemini workflows, structured project ideas, and built with modern developer tools.
           </p>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs font-mono">
-            <div className="p-3 rounded-xl bg-white/5 border border-white/10">
-              <p className="text-blue-400 font-bold">GID: 5314</p>
-              <p className="text-slate-400 text-[11px] mt-0.5">Silver Badge Ambassador (The Navigator)</p>
-            </div>
-            <div className="p-3 rounded-xl bg-white/5 border border-white/10">
-              <p className="text-violet-400 font-bold">Key Initiatives</p>
-              <p className="text-slate-400 text-[11px] mt-0.5">Fund My Crazy · Glow-up Night</p>
-            </div>
-            <div className="p-3 rounded-xl bg-white/5 border border-white/10">
-              <p className="text-cyan-400 font-bold">Core Focus</p>
-              <p className="text-slate-400 text-[11px] mt-0.5">Gemini AI &amp; Developer Tools</p>
-            </div>
+        </div>
+
+        {/* Hairline 3-column metadata strip instead of nested mini-cards */}
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 pt-5 border-t border-hairline text-xs font-mono">
+          <div>
+            <p className="text-[#5FA6AE] font-medium tabular-nums">GID: 5314</p>
+            <p className="text-[#9EA5A8] mt-1">Silver Badge Ambassador (The Navigator)</p>
+          </div>
+          <div>
+            <p className="text-[#E8913C] font-medium">Key initiatives</p>
+            <p className="text-[#9EA5A8] mt-1">Fund My Crazy · Glow-up Night</p>
+          </div>
+          <div>
+            <p className="text-[#EDE7DC] font-medium">Core focus</p>
+            <p className="text-[#9EA5A8] mt-1">Gemini AI &amp; developer tools</p>
           </div>
         </div>
       </div>
 
-      <div className="space-y-8">
-        {experienceData.map((exp) => (
+      {/* Hairline Chronological Experience Dossier */}
+      <div className="divide-y divide-[#EDE7DC]/13 border-t border-b border-hairline">
+        {experienceData.map((exp, idx) => (
           <div
             key={exp.role}
-            className="glass-card p-8 rounded-3xl border border-white/10 hover:border-violet-500/30 transition-all flex flex-col md:flex-row gap-6 items-start"
+            className="py-8 grid grid-cols-1 lg:grid-cols-12 gap-6 items-start"
           >
-            <div className={`w-14 h-14 rounded-2xl border flex items-center justify-center shrink-0 ${
-              exp.isAws
-                ? 'bg-gradient-to-br from-[#FF9900]/25 via-amber-600/15 to-transparent border-[#FF9900]/40 shadow-lg shadow-[#FF9900]/20'
-                : 'bg-gradient-to-br from-violet-600/20 via-blue-600/15 to-transparent border-white/10 text-2xl'
-            }`}>
-              {exp.isAws ? <AwsLogo className="w-8 h-8" /> : exp.icon}
+            <div className="lg:col-span-4 space-y-2">
+              <div className="flex items-center gap-2 text-xs font-mono text-[#8A9196] tabular-nums">
+                <span>0{idx + 1}</span>
+                <span>·</span>
+                <span>{exp.period}</span>
+              </div>
+              <div className="flex items-center gap-2.5">
+                {exp.isAws && <AwsLogo className="w-5 h-5" />}
+                <p className={`text-sm font-medium ${exp.isAws ? 'text-[#E8913C]' : 'text-[#5FA6AE]'}`}>
+                  {exp.company}
+                </p>
+              </div>
+              <span className="inline-block font-mono text-xs px-2.5 py-0.5 rounded-[4px] bg-[#101317] border border-hairline text-[#EDE7DC]">
+                {exp.badge}
+              </span>
             </div>
 
-            <div className="flex-1 space-y-4">
-              <div className="flex flex-wrap items-start justify-between gap-2">
-                <div>
-                  <h3 className="font-heading font-extrabold text-lg sm:text-xl text-white">{exp.role}</h3>
-                  <p className="text-sm font-semibold text-violet-400 mt-0.5">{exp.company}</p>
-                </div>
-                <div className="flex flex-col items-end">
-                  <span className="font-mono text-xs px-3 py-1 rounded-full bg-violet-600/15 border border-violet-500/30 text-violet-300 font-semibold">
-                    {exp.badge}
-                  </span>
-                  <span className="font-mono text-[11px] text-slate-500 mt-1">{exp.period}</span>
-                </div>
-              </div>
+            <div className="lg:col-span-8 space-y-4">
+              <h3 className="font-heading font-semibold text-xl text-[#EDE7DC]">{exp.role}</h3>
 
-              <p className="text-slate-300 text-xs sm:text-sm leading-relaxed">
+              <p className="text-[#9EA5A8] text-xs sm:text-sm leading-relaxed">
                 {exp.description}
               </p>
 
-              <div className="space-y-1.5 text-xs text-slate-400">
+              <div className="space-y-2 text-xs text-[#EDE7DC]/85">
                 {exp.responsibilities.map((r, i) => (
-                  <div key={i} className="flex items-start gap-2">
-                    <span className="text-violet-400 font-bold">▸</span>
+                  <div key={i} className="flex items-start gap-2.5">
+                    <span className="w-1.5 h-1.5 rounded-full bg-[#E8913C] mt-1.5 shrink-0" aria-hidden="true" />
                     <span>{r}</span>
                   </div>
                 ))}
               </div>
 
-              <div className="flex flex-wrap gap-2 pt-2">
+              <div className="flex flex-wrap gap-1.5 pt-1">
                 {exp.skills.map((t) => (
                   <span key={t} className="tech-pill">{t}</span>
                 ))}
@@ -3100,10 +3722,12 @@ function ExperiencePage({ navigateTo }) {
               {exp.ctaRoute && (
                 <div className="pt-2">
                   <button
+                    type="button"
                     onClick={() => navigateTo(exp.ctaRoute)}
-                    className="cta-aws px-5 py-2.5 rounded-xl text-xs font-bold inline-flex items-center gap-1.5 shadow-md shadow-[#FF9900]/20 hover:scale-105 transition-all cursor-pointer"
+                    className="cta-aws px-5 py-2.5 text-xs cursor-pointer"
                   >
-                    <span>{exp.ctaText || 'Explore More →'}</span>
+                    <span>{exp.ctaText || 'Explore AWS journey'}</span>
+                    <UiIcon name="arrow-right" className="w-4 h-4" />
                   </button>
                 </div>
               )}
@@ -3112,12 +3736,14 @@ function ExperiencePage({ navigateTo }) {
         ))}
       </div>
 
-      <div className="text-center pt-6">
+      <div className="pt-2">
         <button
+          type="button"
           onClick={() => navigateTo('/contact')}
-          className="cta-primary px-8 py-3.5 rounded-xl text-xs sm:text-sm font-bold shadow-xl shadow-violet-600/30"
+          className="cta-primary px-6 py-2.5 text-xs sm:text-sm cursor-pointer"
         >
-          Discuss Engineering Roles &amp; Opportunities →
+          <span>Discuss engineering roles</span>
+          <UiIcon name="arrow-right" className="w-4 h-4" />
         </button>
       </div>
     </div>
@@ -3141,89 +3767,79 @@ function AwsJourneyPage({ navigateTo }) {
   });
 
   return (
-    <div className="page-container max-w-6xl mx-auto px-4 py-10 space-y-20">
-      
-      {/* ─── 1. HERO & STRATEGIC OVERVIEW ─── */}
+    <div className="page-container max-w-6xl mx-auto px-4 py-12 space-y-16">
+      {/* ─── 1. HEADER & OVERVIEW ─── */}
       <div className="space-y-8 reveal">
-        <div className="text-center space-y-4">
-          <div className="flex justify-center mb-1">
-            <div className="w-20 h-20 rounded-3xl bg-gradient-to-br from-[#FF9900]/20 via-[#070c18] to-black border-2 border-[#FF9900]/40 shadow-[0_0_35px_rgba(255,153,0,0.3)] flex items-center justify-center p-3.5 group hover:scale-105 transition-transform duration-300">
-              <AwsLogo className="w-full h-full drop-shadow-[0_2px_10px_rgba(255,153,0,0.4)]" />
+        <div className="border-b border-hairline pb-8 space-y-4">
+          <div className="flex items-center gap-4">
+            <div className="w-12 h-12 rounded-[8px] bg-[#161A20] border border-[#E8913C]/40 flex items-center justify-center p-2.5 shrink-0">
+              <AwsLogo className="w-full h-full" />
+            </div>
+            <div>
+              <span className="label-mono label-amber block">
+                AWS Student Builder Group · DYPCOEI · AY 2026–27
+              </span>
+              <h1 className="font-heading font-semibold text-3xl sm:text-5xl text-[#EDE7DC] tracking-tight mt-1">
+                AWS journey
+              </h1>
             </div>
           </div>
-          <div className="flex items-center justify-center gap-3">
-            <span className="h-[1px] w-8 bg-gradient-to-r from-transparent to-[#FF9900]/60" />
-            <span className="font-mono text-xs uppercase tracking-[0.25em] text-[#FFA724] font-semibold">
-              — AWS STUDENT BUILDER GROUP · DYPCOEI · AY 2026–27 —
-            </span>
-            <span className="h-[1px] w-8 bg-gradient-to-l from-transparent to-[#FF9900]/60" />
-          </div>
-          <h1 className="font-heading font-extrabold text-3xl sm:text-5xl lg:text-6xl text-white tracking-tight">
-            My <span className="gradient-text-aws">AWS Journey</span>
-          </h1>
-          <p className="font-heading font-medium text-lg sm:text-xl text-slate-300 italic">
-            Building, Leading, and Innovating in the Cloud.
+          <p className="font-heading font-medium text-base sm:text-lg text-[#E8913C]">
+            Building, leading, and innovating in the cloud
           </p>
-          <p className="text-slate-400 text-sm sm:text-base max-w-3xl mx-auto leading-relaxed pt-2">
-            From discovering the fundamental architecture of cloud infrastructure to establishing and leading the <strong>AWS Student Builder Group at Dr. D. Y. Patil College of Engineering &amp; Innovation, Pune</strong>. This journey reflects a dedicated commitment to hands-on cloud skills, peer collaboration, and student community empowerment.
+          <p className="text-[#9EA5A8] text-sm sm:text-base max-w-3xl leading-relaxed">
+            From studying core cloud infrastructure concepts to launching and leading the <strong className="font-medium text-[#EDE7DC]">AWS Student Builder Group at Dr. D. Y. Patil College of Engineering &amp; Innovation, Pune</strong> — focused on hands-on technical labs, peer mentorship, and collaborative cloud projects.
           </p>
         </div>
 
-        {/* Quick Identity Pills Grid */}
-        <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-center">
-          <div className="p-4 rounded-2xl glass-card border border-[#FF9900]/25 bg-[#FF9900]/5 flex flex-col justify-between items-center">
-            <div className="flex justify-center mb-1.5"><AwsLogo className="w-6 h-6" /></div>
-            <span className="font-mono text-[10px] text-slate-400 uppercase font-semibold block">LEADERSHIP ROLE</span>
-            <span className="font-heading font-bold text-xs sm:text-sm text-white">Student Builder Leader</span>
+        {/* Identity Metadata Strip (Numbers/Specs Only) */}
+        <div className="grid grid-cols-2 sm:grid-cols-4 border border-hairline rounded-xl overflow-hidden divide-y sm:divide-y-0 sm:divide-x divide-[#EDE7DC]/13 bg-[#101317]">
+          <div className="p-5 flex flex-col justify-between gap-1.5">
+            <span className="font-mono text-xs text-[#8A9196]">Leadership role</span>
+            <span className="font-heading font-semibold text-sm sm:text-base text-[#EDE7DC]">Student Builder Leader</span>
           </div>
-          <div className="p-4 rounded-2xl glass-card border border-[#FF9900]/25 bg-[#FF9900]/5">
-            <span className="text-2xl block mb-1">📅</span>
-            <span className="font-mono text-[10px] text-slate-400 uppercase font-semibold block">ACADEMIC YEAR</span>
-            <span className="font-heading font-bold text-xs sm:text-sm text-white">AY 2026–2027</span>
+          <div className="p-5 flex flex-col justify-between gap-1.5">
+            <span className="font-mono text-xs text-[#8A9196]">Academic year</span>
+            <span className="font-heading font-semibold text-sm sm:text-base text-[#E8913C] tabular-nums">AY 2026–2027</span>
           </div>
-          <div className="p-4 rounded-2xl glass-card border border-[#FF9900]/25 bg-[#FF9900]/5">
-            <span className="text-2xl block mb-1">🏛️</span>
-            <span className="font-mono text-[10px] text-slate-400 uppercase font-semibold block">CAMPUS CHAPTER</span>
-            <span className="font-heading font-bold text-xs sm:text-sm text-white">DYPCOEI Pune</span>
+          <div className="p-5 flex flex-col justify-between gap-1.5">
+            <span className="font-mono text-xs text-[#8A9196]">Campus chapter</span>
+            <span className="font-heading font-semibold text-sm sm:text-base text-[#EDE7DC]">DYPCOEI Pune</span>
           </div>
-          <div className="p-4 rounded-2xl glass-card border border-[#FF9900]/25 bg-[#FF9900]/5">
-            <span className="text-2xl block mb-1">🚀</span>
-            <span className="font-mono text-[10px] text-slate-400 uppercase font-semibold block">TECHNICAL FOCUS</span>
-            <span className="font-heading font-bold text-xs sm:text-sm text-white">Cloud Architecture &amp; AI</span>
+          <div className="p-5 flex flex-col justify-between gap-1.5">
+            <span className="font-mono text-xs text-[#8A9196]">Technical focus</span>
+            <span className="font-heading font-semibold text-sm sm:text-base text-[#5FA6AE]">Cloud architecture &amp; AI</span>
           </div>
         </div>
 
-        {/* Official Distinction & Integrity Notice */}
-        <div className="p-4 rounded-2xl glass-card border border-white/10 bg-white/[0.02] flex items-start gap-3.5 text-xs text-slate-400 leading-relaxed">
-          <span className="text-base text-amber-400 shrink-0 mt-0.5">ℹ️</span>
-          <div>
-            <strong className="text-slate-200">Campus Student Community Leadership:</strong> The AWS Student Builder Group at DYPCOEI is an authentic student-led technical chapter focused on peer learning, workshops, and student innovation. My role as Student Builder Group Leader represents campus student leadership and developer enablement, distinct from official AWS corporate employment or certification.
-          </div>
+        {/* Distinction Notice */}
+        <div className="p-4 rounded-[8px] border border-hairline bg-[#101317] text-xs text-[#9EA5A8] leading-relaxed">
+          <strong className="font-medium text-[#EDE7DC]">Campus student community role:</strong> The AWS Student Builder Group at DYPCOEI is an independent student-led technical chapter for peer cloud education and student innovation, distinct from corporate AWS employment.
         </div>
 
-        {/* Interactive In-Page Navigation Strip */}
-        <div className="flex flex-wrap items-center justify-center gap-2 pt-2 text-xs font-mono">
+        {/* In-Page Navigation Strip */}
+        <div className="flex flex-wrap items-center gap-2 text-xs">
           {[
-            { id: 'all', label: 'All Sections', icon: '✦' },
-            { id: 'timeline', label: 'Timeline', icon: '⏳' },
-            { id: 'leadership', label: 'Leadership', icon: '👑' },
-            { id: 'team', label: 'Core Team', icon: '👥' },
-            { id: 'events', label: 'Events', icon: '📅' },
-            { id: 'skills', label: 'Cloud Skills', icon: '🛠️' },
-            { id: 'credentials', label: 'Credentials', icon: '📜' },
-            { id: 'impact', label: 'Impact', icon: '🌱' },
+            { id: 'all', label: 'All sections' },
+            { id: 'timeline', label: 'Timeline' },
+            { id: 'leadership', label: 'Leadership' },
+            { id: 'team', label: 'Core team' },
+            { id: 'events', label: 'Events' },
+            { id: 'skills', label: 'Cloud skills' },
+            { id: 'credentials', label: 'Credentials' },
+            { id: 'impact', label: 'Impact' },
           ].map((tab) => (
             <button
+              type="button"
               key={tab.id}
               onClick={() => setActiveTab(tab.id)}
-              className={`px-3.5 py-1.5 rounded-xl transition-all cursor-pointer flex items-center gap-1.5 ${
+              className={`px-3.5 py-2 rounded-[8px] font-medium transition-colors cursor-pointer ${
                 activeTab === tab.id
-                  ? 'bg-[#FF9900] text-black font-extrabold shadow-lg shadow-[#FF9900]/25 scale-105'
-                  : 'bg-white/[0.04] border border-white/10 text-slate-400 hover:text-white hover:border-[#FF9900]/40'
+                  ? 'bg-[#E8913C] text-[#0A0C0E]'
+                  : 'bg-[#101317] border border-hairline text-[#9EA5A8] hover:text-[#EDE7DC] hover:border-[#E8913C]/45'
               }`}
             >
-              <span>{tab.icon}</span>
-              <span>{tab.label}</span>
+              {tab.label}
             </button>
           ))}
         </div>
@@ -3232,64 +3848,55 @@ function AwsJourneyPage({ navigateTo }) {
       {/* ─── 2. THE PROGRESSION TIMELINE ─── */}
       {(activeTab === 'all' || activeTab === 'timeline') && (
         <section className="space-y-8">
-          <div className="text-center">
-            <span className="font-mono text-xs uppercase tracking-widest text-[#FFA724] font-semibold block mb-1">
-              CHRONOLOGICAL EVOLUTION
-            </span>
-            <h2 className="font-heading font-extrabold text-2xl sm:text-4xl text-white">
-              The <span className="gradient-text-aws">Progression Timeline</span>
+          <div>
+            <span className="label-mono label-amber block mb-1">Chronological evolution</span>
+            <h2 className="font-heading font-semibold text-2xl sm:text-3xl text-[#EDE7DC]">
+              Progression timeline
             </h2>
-            <p className="text-slate-400 text-xs sm:text-sm max-w-xl mx-auto mt-2">
-              From discovering the cloud to establishing and leading an active campus community.
+            <p className="text-[#9EA5A8] text-xs sm:text-sm max-w-xl mt-2">
+              From studying core cloud primitives to launching and structuring a five-division campus chapter.
             </p>
           </div>
 
-          <div className="relative pl-6 sm:pl-8 border-l-2 border-[#FF9900]/30 space-y-8 max-w-4xl mx-auto">
+          <div className="relative pl-6 sm:pl-8 border-l border-[#EDE7DC]/15 space-y-6 max-w-4xl">
             {awsProgressionTimeline.map((item) => (
-              <div
-                key={item.id}
-                className="relative group"
-              >
-                {/* Node indicator */}
-                <div className={`absolute -left-[31px] sm:-left-[39px] top-6 w-8 h-8 rounded-full border-2 flex items-center justify-center text-xs transition-all ${
-                  item.status === 'Completed'
-                    ? 'bg-[#030508] border-emerald-400 text-emerald-400 shadow-lg shadow-emerald-500/20'
-                    : item.status === 'Ongoing'
-                    ? 'bg-[#030508] border-[#FF9900] text-[#FF9900] shadow-lg shadow-[#FF9900]/30 animate-pulse'
-                    : 'bg-[#030508] border-cyan-400 text-cyan-400'
+              <div key={item.id} className="relative">
+                <div className={`absolute -left-[33px] sm:-left-[41px] top-6 w-8 h-8 rounded-[8px] border font-mono text-xs font-medium tabular-nums flex items-center justify-center ${
+                  item.status === 'Ongoing'
+                    ? 'bg-[#101317] border-[#E8913C] text-[#E8913C]'
+                    : item.status === 'Completed'
+                    ? 'bg-[#101317] border-[#5FA6AE]/60 text-[#5FA6AE]'
+                    : 'bg-[#101317] border-hairline text-[#9EA5A8]'
                 }`}>
-                  <span>{item.icon}</span>
+                  {item.phase}
                 </div>
 
-                <div className="glass-card-aws p-6 sm:p-7 rounded-2xl space-y-3 transition-all hover:translate-x-1">
+                <div className="glass-card-aws p-6 space-y-3">
                   <div className="flex flex-wrap items-center justify-between gap-2">
-                    <div className="flex items-center gap-2">
-                      <span className="font-mono text-xs px-2.5 py-0.5 rounded-full bg-white/5 border border-white/10 text-slate-300 font-bold">
-                        PHASE {item.phase}
-                      </span>
-                      <span className="font-mono text-[11px] text-slate-400">{item.period}</span>
+                    <div className="flex items-center gap-2.5">
+                      <span className="font-mono text-xs text-[#8A9196] tabular-nums">Phase {item.phase}</span>
+                      <span className="text-[#8A9196]">·</span>
+                      <span className="font-mono text-xs text-[#9EA5A8]">{item.period}</span>
                     </div>
-                    <span className={`font-mono text-[11px] px-2.5 py-0.5 rounded-full font-bold border ${
-                      item.statusColor === 'emerald'
-                        ? 'bg-emerald-500/15 border-emerald-500/30 text-emerald-300'
-                        : item.statusColor === 'amber'
-                        ? 'bg-amber-500/15 border-amber-500/30 text-amber-300'
-                        : 'bg-cyan-500/15 border-cyan-500/30 text-cyan-300'
+                    <span className={`font-mono text-xs px-2 py-0.5 rounded-[4px] border ${
+                      item.statusColor === 'amber'
+                        ? 'bg-[#E8913C]/12 border-[#E8913C]/40 text-[#E8913C]'
+                        : 'bg-[#161A20] border-hairline text-[#5FA6AE]'
                     }`}>
                       {item.statusBadge}
                     </span>
                   </div>
 
                   <div>
-                    <h3 className="font-heading font-extrabold text-lg sm:text-xl text-white">
+                    <h3 className="font-heading font-semibold text-lg text-[#EDE7DC]">
                       {item.title}
                     </h3>
-                    <p className="font-heading font-semibold text-xs sm:text-sm text-[#FFA724] mt-0.5">
+                    <p className="font-medium text-xs sm:text-sm text-[#E8913C] mt-0.5">
                       {item.subtitle}
                     </p>
                   </div>
 
-                  <p className="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                  <p className="text-[#9EA5A8] text-xs sm:text-sm leading-relaxed">
                     {item.desc}
                   </p>
 
@@ -3308,40 +3915,37 @@ function AwsJourneyPage({ navigateTo }) {
       {/* ─── 3. AWS STUDENT BUILDER GROUP LEADERSHIP ─── */}
       {(activeTab === 'all' || activeTab === 'leadership') && (
         <section className="space-y-8">
-          <div className="text-center">
-            <span className="font-mono text-xs uppercase tracking-widest text-[#FFA724] font-semibold block mb-1">
-              OFFICIAL MANDATE &amp; RESPONSIBILITIES
-            </span>
-            <h2 className="font-heading font-extrabold text-2xl sm:text-4xl text-white">
-              Student Builder Group <span className="gradient-text-aws">Leadership</span>
+          <div>
+            <span className="label-mono label-amber block mb-1">Charter &amp; governance</span>
+            <h2 className="font-heading font-semibold text-2xl sm:text-3xl text-[#EDE7DC]">
+              Student Builder Group leadership
             </h2>
-            <p className="text-slate-400 text-xs sm:text-sm max-w-2xl mx-auto mt-2">
-              Empowering peers through technical vision, structured roadmaps, and sustainable builder culture.
+            <p className="text-[#9EA5A8] text-xs sm:text-sm max-w-2xl mt-2">
+              Empowering peers through technical direction, hands-on workshops, and sustainable chapter governance.
             </p>
           </div>
 
-          <div className="glass-card-aws p-8 sm:p-10 rounded-3xl border border-[#FF9900]/30 bg-gradient-to-br from-[#FF9900]/10 via-[#070c18] to-[#04060d] space-y-8 shadow-2xl">
+          <div className="glass-card-aws p-6 sm:p-8 space-y-8">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
               <div className="lg:col-span-8 space-y-4">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#FF9900]/20 border border-[#FF9900]/40 text-xs font-mono text-[#FFA724] font-bold">
-                  <span>👑</span>
-                  <span>{awsLeadershipInfo.role} · {awsLeadershipInfo.academicYear}</span>
-                </div>
-                <h3 className="font-heading font-extrabold text-2xl sm:text-3xl text-white">
-                  Leading the Technical Community at <span className="text-[#FF9900]">DYPCOEI Pune</span>
+                <span className="inline-block px-2.5 py-0.5 rounded-[4px] bg-[#161A20] border border-[#E8913C]/40 text-xs font-mono text-[#E8913C]">
+                  {awsLeadershipInfo.role} · {awsLeadershipInfo.academicYear}
+                </span>
+                <h3 className="font-heading font-semibold text-2xl sm:text-3xl text-[#EDE7DC]">
+                  Leading the community at DYPCOEI Pune
                 </h3>
-                <p className="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                <p className="text-[#9EA5A8] text-xs sm:text-sm leading-relaxed">
                   {awsLeadershipInfo.mission}
                 </p>
 
-                <div className="space-y-2 pt-2">
-                  <h4 className="font-mono text-xs text-[#FFA724] uppercase font-bold tracking-wider">
-                    Core Leadership Responsibilities:
+                <div className="space-y-2.5 pt-2">
+                  <h4 className="font-mono text-xs text-[#E8913C]">
+                    Core leadership responsibilities
                   </h4>
-                  <div className="space-y-1.5 text-xs text-slate-300">
+                  <div className="space-y-2 text-xs text-[#EDE7DC]/85">
                     {awsLeadershipInfo.responsibilities.map((resp, i) => (
                       <div key={i} className="flex items-start gap-2.5">
-                        <span className="text-[#FF9900] font-bold">▸</span>
+                        <span className="w-1.5 h-1.5 rounded-full bg-[#E8913C] mt-1.5 shrink-0" aria-hidden="true" />
                         <span>{resp}</span>
                       </div>
                     ))}
@@ -3349,39 +3953,36 @@ function AwsJourneyPage({ navigateTo }) {
                 </div>
               </div>
 
-              {/* Faculty Advisory Card */}
-              <div className="lg:col-span-4 p-6 rounded-2xl bg-black/40 border border-white/10 space-y-4">
-                <div className="flex items-center gap-2 border-b border-white/10 pb-3">
-                  <span className="text-lg">🏛️</span>
-                  <div>
-                    <h4 className="font-heading font-bold text-xs text-white uppercase tracking-wider">FACULTY ADVISORY</h4>
-                    <p className="font-mono text-[10px] text-slate-400">Department of AI &amp; Data Science</p>
-                  </div>
+              {/* Faculty Advisory Column */}
+              <div className="lg:col-span-4 p-5 rounded-[8px] bg-[#161A20] border border-hairline space-y-4">
+                <div className="border-b border-hairline pb-3">
+                  <h4 className="font-heading font-semibold text-xs text-[#EDE7DC]">Faculty advisory</h4>
+                  <p className="font-mono text-xs text-[#8A9196]">Dept. of AI &amp; Data Science</p>
                 </div>
 
-                <div className="space-y-3 text-xs">
+                <div className="divide-y divide-[#EDE7DC]/10">
                   {awsLeadershipInfo.facultyAdvisors.map((fac) => (
-                    <div key={fac.name} className="p-2.5 rounded-xl bg-white/[0.03] border border-white/5">
-                      <p className="font-heading font-bold text-white text-xs">{fac.name}</p>
-                      <p className="font-mono text-[11px] text-[#FFA724]">{fac.title}</p>
-                      <p className="font-mono text-[10px] text-slate-400">{fac.dept}</p>
+                    <div key={fac.name} className="py-2.5 first:pt-0 last:pb-0">
+                      <p className="font-heading font-medium text-[#EDE7DC] text-xs">{fac.name}</p>
+                      <p className="font-mono text-xs text-[#E8913C] mt-0.5">{fac.title}</p>
+                      <p className="font-mono text-xs text-[#8A9196]">{fac.dept}</p>
                     </div>
                   ))}
                 </div>
               </div>
             </div>
 
-            {/* 6 Core Mission Pillars */}
-            <div className="pt-6 border-t border-white/10 space-y-4">
-              <span className="font-mono text-xs uppercase tracking-widest text-slate-400 font-bold block text-center">
-                COMMUNITY MISSION &amp; STRATEGIC PILLARS
+            {/* 6 Strategic Pillars in Clean Hairline Grid */}
+            <div className="pt-6 border-t border-hairline space-y-4">
+              <span className="label-mono text-[#9EA5A8] block">
+                Strategic community pillars
               </span>
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-                {awsLeadershipInfo.pillars.map((pill) => (
-                  <div key={pill.title} className="p-5 rounded-2xl bg-white/[0.02] border border-white/10 hover:border-[#FF9900]/30 transition-all">
-                    <span className="text-2xl block mb-2">{pill.icon}</span>
-                    <h4 className="font-heading font-bold text-sm text-white">{pill.title}</h4>
-                    <p className="text-slate-400 text-xs mt-1 leading-relaxed">{pill.desc}</p>
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 border border-hairline rounded-[8px] overflow-hidden divide-y sm:divide-x divide-[#EDE7DC]/13 bg-[#0A0C0E]">
+                {awsLeadershipInfo.pillars.map((pill, idx) => (
+                  <div key={pill.title} className="p-5 space-y-2">
+                    <span className="font-mono text-xs text-[#E8913C] tabular-nums block">0{idx + 1}</span>
+                    <h4 className="font-heading font-semibold text-sm text-[#EDE7DC]">{pill.title}</h4>
+                    <p className="text-[#9EA5A8] text-xs leading-relaxed">{pill.desc}</p>
                   </div>
                 ))}
               </div>
@@ -3393,85 +3994,63 @@ function AwsJourneyPage({ navigateTo }) {
       {/* ─── 4. CORE TEAM AND COMMUNITY BUILDING ─── */}
       {(activeTab === 'all' || activeTab === 'team') && (
         <section className="space-y-8">
-          <div className="text-center">
-            <span className="font-mono text-xs uppercase tracking-widest text-[#FFA724] font-semibold block mb-1">
-              LEADERSHIP STRUCTURE
-            </span>
-            <h2 className="font-heading font-extrabold text-2xl sm:text-4xl text-white">
-              Core Team &amp; <span className="gradient-text-aws">Community Building</span>
+          <div>
+            <span className="label-mono label-amber block mb-1">Leadership structure</span>
+            <h2 className="font-heading font-semibold text-2xl sm:text-3xl text-[#EDE7DC]">
+              Core team &amp; 5 functional divisions
             </h2>
-            <p className="text-slate-400 text-xs sm:text-sm max-w-2xl mx-auto mt-2">
-              An elegant visual representation of the AWS Student Builder Group&apos;s organizational structure.
+            <p className="text-[#9EA5A8] text-xs sm:text-sm max-w-2xl mt-2">
+              Organizational structure connecting chapter coordination across engineering, events, outreach, media, and documentation.
             </p>
           </div>
 
-          <div className="space-y-6 max-w-5xl mx-auto">
-            {/* Group Leader Node (Top of Hierarchy) */}
+          <div className="space-y-6">
             <div className="flex justify-center">
-              <div className="w-full max-w-xl glass-card-aws p-6 sm:p-7 rounded-3xl border-2 border-[#FF9900] bg-gradient-to-r from-[#FF9900]/15 via-[#070c18] to-[#FF9900]/10 shadow-2xl relative overflow-hidden">
-                <div className="absolute top-0 right-0 w-32 h-32 bg-[#FF9900]/15 rounded-full blur-2xl pointer-events-none" />
+              <div className="w-full max-w-xl glass-card-aws p-6">
                 <div className="flex flex-col sm:flex-row items-center sm:items-start gap-5 text-center sm:text-left">
-                  <div className="w-16 h-16 rounded-2xl bg-[#FF9900] flex items-center justify-center shrink-0 shadow-lg shadow-[#FF9900]/30 p-2">
+                  <div className="w-12 h-12 rounded-[8px] bg-[#E8913C] flex items-center justify-center shrink-0 p-2">
                     <AwsLogo white={false} className="w-full h-full" />
                   </div>
                   <div className="space-y-1.5 flex-1">
-                    <div className="inline-flex items-center gap-2 px-2.5 py-0.5 rounded-full bg-[#FF9900]/20 text-[#FFA724] text-[10px] font-mono font-bold uppercase">
-                      STUDENT BUILDER GROUP LEADER
-                    </div>
-                    <h3 className="font-heading font-extrabold text-xl sm:text-2xl text-white">
+                    <span className="inline-block px-2 py-0.5 rounded-[4px] bg-[#161A20] border border-[#E8913C]/40 text-[#E8913C] text-xs font-mono">
+                      Student Builder Group Leader
+                    </span>
+                    <h3 className="font-heading font-semibold text-xl text-[#EDE7DC]">
                       Mohit Mundke
                     </h3>
-                    <p className="font-mono text-xs text-slate-300">
+                    <p className="font-mono text-xs text-[#9EA5A8]">
                       2nd Year · AI &amp; Data Science · DYPCOEI Pune
                     </p>
-                    <p className="text-slate-400 text-xs leading-relaxed pt-1">
-                      Directing community vision, coordinating the 5 functional divisions, liaising with faculty coordinators, and empowering campus builders.
+                    <p className="text-[#9EA5A8] text-xs leading-relaxed pt-1">
+                      Directing community vision, coordinating the 5 functional divisions, liaising with faculty coordinators, and mentoring campus builders.
                     </p>
                   </div>
                 </div>
               </div>
             </div>
 
-            {/* Connector line */}
             <div className="flex justify-center">
-              <div className="w-0.5 h-8 bg-gradient-to-b from-[#FF9900] to-white/20" />
+              <div className="w-px h-6 bg-[#EDE7DC]/20" aria-hidden="true" />
             </div>
 
-            {/* 5 Core Positions Grid */}
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-              {awsCoreTeamMembers.filter((m) => !m.isLeader).map((mem) => (
+            <div className="border border-hairline rounded-xl overflow-hidden divide-y divide-[#EDE7DC]/13 bg-[#101317]">
+              {awsCoreTeamMembers.filter((m) => !m.isLeader).map((mem, idx) => (
                 <div
                   key={mem.name}
-                  className="glass-card p-6 rounded-2xl border border-white/10 hover:border-[#FF9900]/40 transition-all flex flex-col justify-between group"
+                  className="p-5 sm:p-6 grid grid-cols-1 md:grid-cols-12 gap-4 items-baseline"
                 >
-                  <div className="space-y-3">
-                    <div className="flex items-center justify-between">
-                      <span className="text-2xl">{mem.icon}</span>
-                      <span className="font-mono text-[10px] uppercase font-bold px-2 py-0.5 rounded-full bg-white/5 border border-white/10 text-slate-300">
-                        CORE LEAD
-                      </span>
-                    </div>
-
+                  <div className="md:col-span-4 flex items-baseline gap-3">
+                    <span className="font-mono text-xs text-[#8A9196] tabular-nums">0{idx + 1}</span>
                     <div>
-                      <span className="font-mono text-[11px] text-[#FFA724] font-bold block uppercase tracking-wider">
-                        {mem.position}
-                      </span>
-                      <h4 className="font-heading font-extrabold text-base sm:text-lg text-white mt-0.5">
-                        {mem.name}
-                      </h4>
-                      <p className="font-mono text-[11px] text-slate-400">
-                        {mem.academicYear}
-                      </p>
+                      <span className="font-mono text-xs text-[#E8913C] block">{mem.position}</span>
+                      <h4 className="font-heading font-semibold text-base text-[#EDE7DC] mt-0.5">{mem.name}</h4>
                     </div>
-
-                    <p className="text-slate-300 text-xs leading-relaxed pt-1">
-                      {mem.responsibilities}
-                    </p>
                   </div>
-
-                  <div className="pt-4 border-t border-white/5 mt-4 flex items-center justify-between text-[11px] font-mono text-slate-400">
-                    <span>{mem.institution}</span>
-                    <span className="text-[#FF9900]">AY 2026–27</span>
+                  <div className="md:col-span-3 font-mono text-xs text-[#9EA5A8]">
+                    {mem.academicYear}
+                  </div>
+                  <div className="md:col-span-5 text-xs text-[#9EA5A8] leading-relaxed">
+                    {mem.responsibilities}
                   </div>
                 </div>
               ))}
@@ -3483,104 +4062,86 @@ function AwsJourneyPage({ navigateTo }) {
       {/* ─── 5. EVENTS & INITIATIVES ─── */}
       {(activeTab === 'all' || activeTab === 'events') && (
         <section className="space-y-8">
-          <div className="text-center">
-            <span className="font-mono text-xs uppercase tracking-widest text-[#FFA724] font-semibold block mb-1">
-              CAMPUS ACTIVITIES &amp; WORKSHOPS
-            </span>
-            <h2 className="font-heading font-extrabold text-2xl sm:text-4xl text-white">
-              Events &amp; <span className="gradient-text-aws">Initiatives</span>
-            </h2>
-            <p className="text-slate-400 text-xs sm:text-sm max-w-2xl mx-auto mt-2">
-              Interactive technical workshops, hands-on bootcamps, and student innovation sprints.
-            </p>
-          </div>
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+            <div>
+              <span className="label-mono label-amber block mb-1">Campus activities</span>
+              <h2 className="font-heading font-semibold text-2xl sm:text-3xl text-[#EDE7DC]">
+                Events &amp; initiatives
+              </h2>
+            </div>
 
-          {/* Event Filter Pills */}
-          <div className="flex items-center justify-center gap-2 text-xs font-mono">
-            {[
-              { id: 'all', label: 'All Initiatives' },
-              { id: 'upcoming', label: 'Upcoming' },
-              { id: 'planning', label: 'In Planning' },
-              { id: 'ongoing', label: 'Ongoing Sprints' },
-            ].map((f) => (
-              <button
-                key={f.id}
-                onClick={() => setEventFilter(f.id)}
-                className={`px-3 py-1.5 rounded-xl transition-all cursor-pointer ${
-                  eventFilter === f.id
-                    ? 'bg-[#FF9900] text-black font-bold shadow-md shadow-[#FF9900]/20'
-                    : 'bg-white/5 border border-white/10 text-slate-400 hover:text-white'
-                }`}
-              >
-                {f.label}
-              </button>
-            ))}
+            <div className="flex flex-wrap items-center gap-1.5 text-xs">
+              {[
+                { id: 'all', label: 'All initiatives' },
+                { id: 'upcoming', label: 'Upcoming' },
+                { id: 'planning', label: 'In planning' },
+                { id: 'ongoing', label: 'Ongoing sprints' },
+              ].map((f) => (
+                <button
+                  type="button"
+                  key={f.id}
+                  onClick={() => setEventFilter(f.id)}
+                  className={`px-3 py-1.5 rounded-[8px] font-medium transition-colors cursor-pointer ${
+                    eventFilter === f.id
+                      ? 'bg-[#E8913C] text-[#0A0C0E]'
+                      : 'bg-[#101317] border border-hairline text-[#9EA5A8] hover:text-[#EDE7DC]'
+                  }`}
+                >
+                  {f.label}
+                </button>
+              ))}
+            </div>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {filteredEvents.map((ev) => (
               <div
                 key={ev.id}
-                className="glass-card-aws p-7 rounded-3xl border border-white/10 hover:border-[#FF9900]/40 transition-all flex flex-col justify-between space-y-5"
+                className="glass-card-aws p-6 flex flex-col justify-between space-y-5"
               >
                 <div className="space-y-3">
                   <div className="flex flex-wrap items-center justify-between gap-2">
-                    <span className="font-mono text-[11px] text-[#FFA724] font-semibold uppercase">
+                    <span className="font-mono text-xs text-[#E8913C]">
                       {ev.category}
                     </span>
-                    <span className={`font-mono text-[10px] px-2.5 py-0.5 rounded-full font-bold border ${
-                      ev.statusColor === 'amber'
-                        ? 'bg-amber-500/15 border-amber-500/30 text-amber-300'
-                        : ev.statusColor === 'cyan'
-                        ? 'bg-cyan-500/15 border-cyan-500/30 text-cyan-300'
-                        : 'bg-emerald-500/15 border-emerald-500/30 text-emerald-300'
-                    }`}>
+                    <span className="font-mono text-xs px-2 py-0.5 rounded-[4px] border border-hairline bg-[#161A20] text-[#EDE7DC]">
                       {ev.statusBadge}
                     </span>
                   </div>
 
-                  <h3 className="font-heading font-extrabold text-lg sm:text-xl text-white">
+                  <h3 className="font-heading font-semibold text-lg text-[#EDE7DC]">
                     {ev.title}
                   </h3>
 
-                  <div className="grid grid-cols-2 gap-2 text-xs font-mono text-slate-400 bg-white/[0.02] p-3 rounded-xl border border-white/5">
+                  <div className="grid grid-cols-2 gap-3 text-xs font-mono bg-[#161A20] p-3 rounded-[8px] border border-hairline">
                     <div>
-                      <span className="text-[10px] uppercase text-slate-500 block">TIMELINE</span>
-                      <span className="text-slate-300 font-semibold">{ev.date}</span>
+                      <span className="text-[#8A9196] block">Timeline</span>
+                      <span className="text-[#EDE7DC] mt-0.5 block">{ev.date}</span>
                     </div>
                     <div>
-                      <span className="text-[10px] uppercase text-slate-500 block">VENUE</span>
-                      <span className="text-slate-300 font-semibold">{ev.venue}</span>
+                      <span className="text-[#8A9196] block">Venue</span>
+                      <span className="text-[#EDE7DC] mt-0.5 block">{ev.venue}</span>
                     </div>
                   </div>
 
-                  <div className="space-y-1 text-xs text-slate-300">
-                    <p><strong className="text-white">Role:</strong> {ev.role}</p>
-                    <p className="text-slate-400 leading-relaxed">{ev.description}</p>
+                  <div className="space-y-1.5 text-xs text-[#9EA5A8]">
+                    <p><strong className="font-medium text-[#EDE7DC]">Role:</strong> {ev.role}</p>
+                    <p className="leading-relaxed">{ev.description}</p>
                   </div>
 
-                  <div className="space-y-1.5 pt-1">
-                    <span className="font-mono text-[10px] uppercase tracking-wider text-slate-500 font-bold block">
-                      KEY TOPICS:
-                    </span>
-                    <div className="flex flex-wrap gap-1.5">
-                      {ev.keyTopics.map((top) => (
-                        <span key={top} className="tech-tag-aws">{top}</span>
-                      ))}
-                    </div>
+                  <div className="flex flex-wrap gap-1.5 pt-1">
+                    {ev.keyTopics.map((top) => (
+                      <span key={top} className="tech-tag-aws">{top}</span>
+                    ))}
                   </div>
                 </div>
 
-                <div className="pt-4 border-t border-white/10 flex items-center justify-between text-xs font-mono">
-                  <span className="text-slate-500">AY 2026–27 Series</span>
-                  <span className="text-[#FFA724] font-semibold">{ev.linkText}</span>
+                <div className="pt-4 border-t border-hairline flex items-center justify-between text-xs font-mono">
+                  <span className="text-[#8A9196]">AY 2026–27 series</span>
+                  <span className="text-[#E8913C]">{ev.linkText}</span>
                 </div>
               </div>
             ))}
-          </div>
-
-          <div className="p-6 rounded-2xl glass-card border border-white/10 text-center text-xs text-slate-400 max-w-2xl mx-auto">
-            🚀 <strong>Dynamic Community Calendar:</strong> More technical workshops, guest speaker sessions, and cloud hackathons will be published here as they take place throughout the academic year.
           </div>
         </section>
       )}
@@ -3588,97 +4149,69 @@ function AwsJourneyPage({ navigateTo }) {
       {/* ─── 6. AWS SKILLS & TECHNICAL GROWTH ─── */}
       {(activeTab === 'all' || activeTab === 'skills') && (
         <section className="space-y-8">
-          <div className="text-center">
-            <span className="font-mono text-xs uppercase tracking-widest text-[#FFA724] font-semibold block mb-1">
-              HONEST PROFICIENCY MATRIX
-            </span>
-            <h2 className="font-heading font-extrabold text-2xl sm:text-4xl text-white">
-              AWS Skills &amp; <span className="gradient-text-aws">Technical Growth</span>
+          <div>
+            <span className="label-mono label-amber block mb-1">Proficiency matrix</span>
+            <h2 className="font-heading font-semibold text-2xl sm:text-3xl text-[#EDE7DC]">
+              AWS skills &amp; technical progression
             </h2>
-            <p className="text-slate-400 text-xs sm:text-sm max-w-2xl mx-auto mt-2">
-              Distinguishing between foundational concepts, hands-on console experience, and continuous learning.
+            <p className="text-[#9EA5A8] text-xs sm:text-sm max-w-2xl mt-2">
+              Separating conceptual foundations, hands-on service usage, and ongoing learning areas.
             </p>
           </div>
 
-          <div className="space-y-8">
-            {/* Category A: Cloud Computing */}
-            <div className="glass-card-aws p-7 rounded-3xl border border-white/10 space-y-4">
-              <div className="flex items-center gap-2.5">
-                <span className="text-2xl">🏛️</span>
-                <div>
-                  <h3 className="font-heading font-extrabold text-lg text-white">Cloud Computing Foundations</h3>
-                  <p className="font-mono text-xs text-slate-400">Core architectural concepts and global cloud paradigms</p>
-                </div>
+          <div className="space-y-6">
+            <div className="glass-card-aws p-6 space-y-4">
+              <div className="flex items-baseline justify-between gap-2 border-b border-hairline pb-3">
+                <h3 className="font-heading font-semibold text-base text-[#EDE7DC]">Cloud computing foundations</h3>
+                <p className="font-mono text-xs text-[#8A9196]">Architectural primitives</p>
               </div>
-
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-x-8 divide-y divide-[#EDE7DC]/10">
                 {awsSkillsMatrix.cloudComputing.map((item) => (
-                  <div key={item.name} className="p-4 rounded-2xl bg-white/[0.03] border border-white/5 space-y-2">
-                    <div className="flex items-center justify-between">
-                      <span className="font-mono text-[10px] px-2 py-0.5 rounded-full bg-[#FF9900]/15 text-[#FFA724] font-bold">
-                        {item.level}
-                      </span>
+                  <div key={item.name} className="py-3.5 space-y-1 border-b border-[#EDE7DC]/10">
+                    <div className="flex items-baseline justify-between gap-2">
+                      <h4 className="font-heading font-medium text-sm text-[#EDE7DC]">{item.name}</h4>
+                      <span className="font-mono text-xs text-[#E8913C] shrink-0">{item.level}</span>
                     </div>
-                    <h4 className="font-heading font-bold text-sm text-white">{item.name}</h4>
-                    <p className="text-slate-400 text-xs leading-relaxed">{item.desc}</p>
+                    <p className="text-[#9EA5A8] text-xs leading-relaxed">{item.desc}</p>
                   </div>
                 ))}
               </div>
             </div>
 
-            {/* Category B: Cloud Services */}
-            <div className="glass-card-aws p-7 rounded-3xl border border-white/10 space-y-4">
-              <div className="flex items-center gap-2.5">
-                <AwsLogo className="w-7 h-7" />
-                <div>
-                  <h3 className="font-heading font-extrabold text-lg text-white">AWS Cloud Services</h3>
-                  <p className="font-mono text-xs text-slate-400">Practically explored and utilized service components</p>
-                </div>
+            <div className="glass-card-aws p-6 space-y-4">
+              <div className="flex items-baseline justify-between gap-2 border-b border-hairline pb-3">
+                <h3 className="font-heading font-semibold text-base text-[#EDE7DC] inline-flex items-center gap-2">
+                  <AwsLogo className="w-4 h-4" />
+                  <span>AWS cloud services</span>
+                </h3>
+                <p className="font-mono text-xs text-[#8A9196]">Core primitives practiced</p>
               </div>
-
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-x-8 divide-y divide-[#EDE7DC]/10">
                 {awsSkillsMatrix.cloudServices.map((srv) => (
-                  <div key={srv.name} className="p-4 rounded-2xl bg-white/[0.03] border border-white/5 space-y-2">
-                    <div className="flex items-center justify-between">
-                      <span className="text-xl">{srv.icon}</span>
-                      <span className={`font-mono text-[10px] px-2 py-0.5 rounded-full font-bold ${
-                        srv.level === 'Hands-on'
-                          ? 'bg-emerald-500/15 text-emerald-300 border border-emerald-500/30'
-                          : srv.level === 'Learning'
-                          ? 'bg-amber-500/15 text-amber-300 border border-amber-500/30'
-                          : 'bg-cyan-500/15 text-cyan-300 border border-cyan-500/30'
-                      }`}>
-                        {srv.level}
-                      </span>
+                  <div key={srv.name} className="py-3.5 space-y-1 border-b border-[#EDE7DC]/10">
+                    <div className="flex items-baseline justify-between gap-2">
+                      <h4 className="font-heading font-medium text-sm text-[#EDE7DC]">{srv.name}</h4>
+                      <span className="font-mono text-xs text-[#5FA6AE] shrink-0">{srv.level}</span>
                     </div>
-                    <h4 className="font-heading font-bold text-sm text-white">{srv.name}</h4>
-                    <p className="text-slate-400 text-xs leading-relaxed">{srv.desc}</p>
+                    <p className="text-[#9EA5A8] text-xs leading-relaxed">{srv.desc}</p>
                   </div>
                 ))}
               </div>
             </div>
 
-            {/* Category C: Development & AI */}
-            <div className="glass-card-aws p-7 rounded-3xl border border-white/10 space-y-4">
-              <div className="flex items-center gap-2.5">
-                <span className="text-2xl">⚡</span>
-                <div>
-                  <h3 className="font-heading font-extrabold text-lg text-white">Development &amp; AI Integration</h3>
-                  <p className="font-mono text-xs text-slate-400">Languages, machine learning, and frontend integration stack</p>
-                </div>
+            <div className="glass-card-aws p-6 space-y-4">
+              <div className="flex items-baseline justify-between gap-2 border-b border-hairline pb-3">
+                <h3 className="font-heading font-semibold text-base text-[#EDE7DC]">Development &amp; AI integration</h3>
+                <p className="font-mono text-xs text-[#8A9196]">Languages &amp; application stack</p>
               </div>
-
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-x-8 divide-y divide-[#EDE7DC]/10">
                 {awsSkillsMatrix.developmentAi.map((dev) => (
-                  <div key={dev.name} className="p-4 rounded-2xl bg-white/[0.03] border border-white/5 space-y-2">
-                    <div className="flex items-center justify-between">
-                      <span className="text-xl">{dev.icon}</span>
-                      <span className="font-mono text-[10px] px-2 py-0.5 rounded-full bg-violet-500/15 border border-violet-500/30 text-violet-300 font-bold">
-                        {dev.level}
-                      </span>
+                  <div key={dev.name} className="py-3.5 space-y-1 border-b border-[#EDE7DC]/10">
+                    <div className="flex items-baseline justify-between gap-2">
+                      <h4 className="font-heading font-medium text-sm text-[#EDE7DC]">{dev.name}</h4>
+                      <span className="font-mono text-xs text-[#E8913C] shrink-0">{dev.level}</span>
                     </div>
-                    <h4 className="font-heading font-bold text-sm text-white">{dev.name}</h4>
-                    <p className="text-slate-400 text-xs leading-relaxed">{dev.desc}</p>
+                    <p className="text-[#9EA5A8] text-xs leading-relaxed">{dev.desc}</p>
                   </div>
                 ))}
               </div>
@@ -3690,78 +4223,69 @@ function AwsJourneyPage({ navigateTo }) {
       {/* ─── 7. CERTIFICATIONS, BADGES & ACHIEVEMENTS ─── */}
       {(activeTab === 'all' || activeTab === 'credentials') && (
         <section className="space-y-8">
-          <div className="text-center">
-            <span className="font-mono text-xs uppercase tracking-widest text-[#FFA724] font-semibold block mb-1">
-              OFFICIAL VERIFIED CREDENTIALS
-            </span>
-            <h2 className="font-heading font-extrabold text-2xl sm:text-4xl text-white">
-              Certifications &amp; <span className="gradient-text-aws">Achievements</span>
+          <div>
+            <span className="label-mono label-amber block mb-1">Verified credentials</span>
+            <h2 className="font-heading font-semibold text-2xl sm:text-3xl text-[#EDE7DC]">
+              Certifications &amp; appointments
             </h2>
-            <p className="text-slate-400 text-xs sm:text-sm max-w-2xl mx-auto mt-2">
-              Official learning certificates, campus appointments, and Skill Builder milestones.
-            </p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {awsCredentialsData.map((cred) => (
               <div
                 key={cred.id}
-                className="glass-card-aws p-7 rounded-3xl border border-white/10 hover:border-[#FF9900]/40 transition-all flex flex-col justify-between space-y-5"
+                className="glass-card-aws p-6 flex flex-col justify-between space-y-5"
               >
-                <div className="space-y-4">
+                <div className="space-y-3">
                   <div className="flex items-center justify-between">
-                    <span className="text-3xl flex items-center">{cred.id.includes('aws') || cred.id.includes('sbg') ? <AwsLogo className="w-8 h-8" /> : cred.icon}</span>
-                    <span className="font-mono text-[10px] px-2.5 py-0.5 rounded-full bg-amber-500/15 border border-amber-500/30 text-amber-300 font-bold">
+                    <span className="font-mono text-xs text-[#8A9196]">{cred.date}</span>
+                    <span className="font-mono text-xs px-2 py-0.5 rounded-[4px] bg-[#161A20] border border-[#E8913C]/35 text-[#E8913C]">
                       {cred.badge}
                     </span>
                   </div>
 
                   <div>
-                    <h3 className="font-heading font-extrabold text-base sm:text-lg text-white">
+                    <h3 className="font-heading font-semibold text-base text-[#EDE7DC]">
                       {cred.title}
                     </h3>
-                    <p className="font-mono text-xs text-[#FFA724] mt-0.5">
+                    <p className="font-mono text-xs text-[#E8913C] mt-1">
                       {cred.issuer}
-                    </p>
-                    <p className="font-mono text-[10px] text-slate-400 mt-0.5">
-                      {cred.date}
                     </p>
                   </div>
 
-                  <p className="text-slate-300 text-xs leading-relaxed">
+                  <p className="text-[#9EA5A8] text-xs leading-relaxed">
                     {cred.desc}
                   </p>
 
-                  {/* Certificate Image Thumbnail Preview if available */}
                   {cred.image && (
-                    <div
+                    <button
+                      type="button"
                       onClick={() => setSelectedCertModal(cred)}
-                      className="relative rounded-xl overflow-hidden border border-white/15 bg-black/40 cursor-pointer group/img aspect-[16/10] flex items-center justify-center"
+                      className="w-full relative rounded-[8px] overflow-hidden border border-hairline bg-[#0A0C0E] cursor-pointer aspect-[16/10] block"
                     >
                       <img
                         src={getImageSrc(cred.image)}
                         alt={cred.title}
                         loading="lazy"
                         decoding="async"
-                        className="w-full h-full object-cover group-hover/img:scale-105 transition-transform duration-300"
+                        className="w-full h-full object-cover"
                       />
-                      <div className="absolute inset-0 bg-black/50 opacity-0 group-hover/img:opacity-100 transition-opacity flex items-center justify-center gap-2 text-white text-xs font-mono font-bold">
-                        <span>🔍 Inspect Certificate</span>
-                      </div>
-                    </div>
+                    </button>
                   )}
                 </div>
 
-                <div className="pt-4 border-t border-white/10 flex items-center justify-between text-xs font-mono">
+                <div className="pt-4 border-t border-hairline flex items-center justify-between text-xs font-mono">
                   {cred.image ? (
                     <button
+                      type="button"
                       onClick={() => setSelectedCertModal(cred)}
-                      className="text-[#FFA724] hover:text-white font-bold flex items-center gap-1 cursor-pointer"
+                      className="text-[#E8913C] hover:text-[#EDE7DC] transition-colors inline-flex items-center gap-1.5 cursor-pointer"
                     >
-                      <span>View Verified Credential ✦</span>
+                      <UiIcon name="search" className="w-4 h-4" />
+                      <span>Inspect certificate</span>
                     </button>
                   ) : (
-                    <span className="text-slate-400">{cred.type}</span>
+                    <span className="text-[#8A9196]">{cred.type}</span>
                   )}
                 </div>
               </div>
@@ -3770,32 +4294,24 @@ function AwsJourneyPage({ navigateTo }) {
         </section>
       )}
 
-      {/* ─── 8. AWS COMMUNITY IMPACT ("BUILDING BEYOND MYSELF") ─── */}
+      {/* ─── 8. COMMUNITY IMPACT ─── */}
       {(activeTab === 'all' || activeTab === 'impact') && (
         <section className="space-y-8">
-          <div className="text-center">
-            <span className="font-mono text-xs uppercase tracking-widest text-[#FFA724] font-semibold block mb-1">
-              STUDENT COMMUNITY CONTRIBUTION
-            </span>
-            <h2 className="font-heading font-extrabold text-2xl sm:text-4xl text-white">
-              Building <span className="gradient-text-aws">Beyond Myself</span>
+          <div>
+            <span className="label-mono label-amber block mb-1">Student contribution</span>
+            <h2 className="font-heading font-semibold text-2xl sm:text-3xl text-[#EDE7DC]">
+              Building beyond coursework
             </h2>
-            <p className="text-slate-400 text-xs sm:text-sm max-w-2xl mx-auto mt-2">
-              How student leadership contributes to peer learning, collaboration, and real community growth.
-            </p>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-4xl mx-auto">
-            {awsImpactHighlights.map((imp) => (
-              <div
-                key={imp.title}
-                className="glass-card-aws p-7 rounded-3xl border border-white/10 hover:border-[#FF9900]/30 transition-all space-y-3"
-              >
-                <span className="text-3xl block">{imp.icon}</span>
-                <h3 className="font-heading font-bold text-base sm:text-lg text-white">
+          <div className="grid grid-cols-1 sm:grid-cols-2 border border-hairline rounded-xl overflow-hidden divide-y sm:divide-x divide-[#EDE7DC]/13 bg-[#101317]">
+            {awsImpactHighlights.map((imp, idx) => (
+              <div key={imp.title} className="p-6 space-y-2.5">
+                <span className="font-mono text-xs text-[#E8913C] tabular-nums block">0{idx + 1}</span>
+                <h3 className="font-heading font-semibold text-base text-[#EDE7DC]">
                   {imp.title}
                 </h3>
-                <p className="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                <p className="text-[#9EA5A8] text-xs sm:text-sm leading-relaxed">
                   {imp.desc}
                 </p>
               </div>
@@ -3804,88 +4320,82 @@ function AwsJourneyPage({ navigateTo }) {
         </section>
       )}
 
-      {/* ─── 9. BOTTOM CONNECT & INVOLVEMENT BANNER ─── */}
-      <section className="pt-6">
-        <div className="glass-card-aws p-8 sm:p-12 rounded-3xl border border-[#FF9900]/30 bg-gradient-to-r from-[#FF9900]/15 via-[#070b16] to-[#04060d] text-center space-y-4 shadow-2xl relative overflow-hidden">
-          <div className="flex justify-center mb-1">
-            <div className="w-12 h-12 rounded-2xl bg-[#FF9900]/20 border border-[#FF9900]/40 flex items-center justify-center p-2 shadow-lg shadow-[#FF9900]/20">
-              <AwsLogo className="w-full h-full" />
-            </div>
-          </div>
-          <div className="max-w-2xl mx-auto space-y-3">
-            <span className="font-mono text-xs uppercase tracking-widest text-[#FFA724] font-bold block">
-              JOIN THE BUILDER COMMUNITY
+      {/* ─── 9. CONNECT BANNER ─── */}
+      <section className="pt-2">
+        <div className="glass-card-aws p-6 sm:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+          <div className="max-w-xl space-y-2">
+            <span className="label-mono label-amber block">
+              Join the builder community
             </span>
-            <h2 className="font-heading font-extrabold text-2xl sm:text-4xl text-white tracking-tight">
-              Ready to collaborate or <span className="gradient-text-aws">learn together?</span>
+            <h2 className="font-heading font-semibold text-2xl sm:text-3xl text-[#EDE7DC] tracking-tight">
+              Collaborate or learn with the DYPCOEI AWS chapter
             </h2>
-            <p className="text-slate-300 text-xs sm:text-sm leading-relaxed">
-              Whether you are an engineering student at DYPCOEI looking to explore the cloud, a fellow developer, or an industry mentor interested in supporting student builders, let&apos;s connect!
+            <p className="text-[#9EA5A8] text-xs sm:text-sm leading-relaxed">
+              Reach out if you are an engineering student at DYPCOEI exploring cloud fundamentals, or a speaker interested in mentoring student builders.
             </p>
           </div>
 
-          <div className="flex flex-wrap items-center justify-center gap-3.5 pt-4">
+          <div className="flex flex-wrap gap-3 shrink-0">
             <button
+              type="button"
               onClick={() => navigateTo('/contact')}
-              className="cta-aws px-8 py-3.5 rounded-full text-xs sm:text-sm font-bold shadow-lg shadow-[#FF9900]/30 cursor-pointer flex items-center gap-2"
+              className="cta-aws px-5 py-2.5 text-xs sm:text-sm cursor-pointer"
             >
               <AwsLogo className="w-4 h-4" />
-              <span>Get in Touch Directly →</span>
+              <span>Get in touch</span>
+              <UiIcon name="arrow-right" className="w-4 h-4" />
             </button>
             <a
               href={personalInfo.social.linkedin}
               target="_blank"
               rel="noopener noreferrer"
-              className="cta-secondary px-7 py-3.5 rounded-full text-xs sm:text-sm font-semibold hover:border-[#FF9900]/50"
+              className="cta-secondary px-5 py-2.5 text-xs sm:text-sm"
             >
-              Connect on LinkedIn ↗
-            </a>
-            <a
-              href={`mailto:${personalInfo.email}`}
-              className="px-6 py-3.5 rounded-full bg-white/5 border border-white/10 text-xs font-mono text-slate-300 hover:text-white hover:bg-white/10 transition-all"
-            >
-              Email Mohit ✉️
+              <span>LinkedIn</span>
+              <UiIcon name="arrow-up-right" className="w-4 h-4" />
             </a>
           </div>
         </div>
       </section>
 
-      {/* ─── CERTIFICATE INSPECTION LIGHTBOX MODAL ─── */}
+      {/* ─── CERTIFICATE LIGHTBOX MODAL ─── */}
       {selectedCertModal && (
         <div
-          className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/85 backdrop-blur-md animate-fadeIn"
+          className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/85 backdrop-blur-md"
           onClick={() => setSelectedCertModal(null)}
         >
           <div
-            className="relative max-w-4xl w-full glass-card p-6 sm:p-8 rounded-3xl border border-[#FF9900]/40 bg-[#060914] space-y-5 shadow-2xl max-h-[90vh] overflow-y-auto"
+            className="relative max-w-4xl w-full rounded-xl border border-[#E8913C]/40 bg-[#101317] p-6 sm:p-8 space-y-5 max-h-[90vh] overflow-y-auto"
             onClick={(e) => e.stopPropagation()}
           >
-            <div className="flex items-start justify-between gap-4 border-b border-white/10 pb-4">
+            <div className="flex items-start justify-between gap-4 border-b border-hairline pb-4">
               <div>
                 <div className="flex items-center gap-2 mb-1">
                   <AwsLogo className="w-4 h-4" />
-                  <span className="font-mono text-xs text-[#FFA724] font-bold uppercase">
+                  <span className="font-mono text-xs text-[#E8913C]">
                     {selectedCertModal.issuer}
                   </span>
                 </div>
-                <h3 className="font-heading font-extrabold text-lg sm:text-2xl text-white mt-1">
+                <h3 className="font-heading font-semibold text-lg sm:text-2xl text-[#EDE7DC] mt-1">
                   {selectedCertModal.title}
                 </h3>
-                <p className="font-mono text-xs text-slate-400 mt-0.5">
-                  Issued to: <strong>Mohit Mundke</strong> · {selectedCertModal.date}
+                <p className="font-mono text-xs text-[#9EA5A8] mt-1">
+                  Issued to: <strong className="font-medium text-[#EDE7DC]">Mohit Mundke</strong> · {selectedCertModal.date}
                 </p>
               </div>
 
               <button
+                type="button"
                 onClick={() => setSelectedCertModal(null)}
-                className="w-10 h-10 rounded-xl bg-white/5 hover:bg-white/10 text-slate-300 hover:text-white flex items-center justify-center text-lg transition-colors cursor-pointer shrink-0"
+                className="w-9 h-9 rounded-[8px] bg-[#161A20] border border-hairline text-[#9EA5A8] hover:text-[#EDE7DC] flex items-center justify-center transition-colors cursor-pointer shrink-0"
+                aria-label="Close modal"
               >
-                ✕
+                <UiIcon name="x" className="w-4 h-4" />
               </button>
             </div>
 
             {selectedCertModal.image && (
-              <div className="rounded-2xl overflow-hidden border border-white/10 bg-black/50 shadow-inner">
+              <div className="rounded-[8px] overflow-hidden border border-hairline bg-[#0A0C0E]">
                 <img
                   src={getImageSrc(selectedCertModal.image)}
                   alt={selectedCertModal.title}
@@ -3896,8 +4406,8 @@ function AwsJourneyPage({ navigateTo }) {
             )}
 
             <div className="flex flex-col sm:flex-row items-center justify-between gap-4 pt-2">
-              <p className="text-xs text-slate-400">
-                Official credential verified in Mohit&apos;s achievement portfolio.
+              <p className="text-xs text-[#9EA5A8]">
+                Verified credential record from AWS Training &amp; Certification.
               </p>
 
               <div className="flex items-center gap-3">
@@ -3906,15 +4416,16 @@ function AwsJourneyPage({ navigateTo }) {
                     href={getDownloadImageSrc(selectedCertModal.image, selectedCertModal.downloadName)}
                     download={selectedCertModal.downloadName || 'certificate.jpg'}
                     target="_blank"
-                    className="cta-aws px-5 py-2.5 rounded-xl text-xs font-bold inline-flex items-center gap-1.5 shadow-md shadow-[#FF9900]/20"
+                    className="cta-aws px-4 py-2 text-xs"
                   >
-                    <span>Download Official Image</span>
-                    <span>📥</span>
+                    <UiIcon name="download" className="w-4 h-4" />
+                    <span>Download image</span>
                   </a>
                 )}
                 <button
+                  type="button"
                   onClick={() => setSelectedCertModal(null)}
-                  className="cta-secondary px-5 py-2.5 rounded-xl text-xs font-semibold"
+                  className="cta-secondary px-4 py-2 text-xs cursor-pointer"
                 >
                   Close
                 </button>
@@ -3923,7 +4434,6 @@ function AwsJourneyPage({ navigateTo }) {
           </div>
         </div>
       )}
-
     </div>
   );
 }
@@ -3934,8 +4444,31 @@ function AwsJourneyPage({ navigateTo }) {
 function ProjectsPage({ navigateTo }) {
   const [projectIndex, setProjectIndex] = useState(0);
   const [projectTab, setProjectTab] = useState('overview');
+  const [trackFilter, setTrackFilter] = useState('all');
 
   const currentProject = projectsData[projectIndex] || projectsData[0];
+
+  const graphicByProjectId = {
+    focusnext: 'geometric-rings',
+    savelq: 'architectural-lines',
+    soilosync: 'waveform-grid',
+    poromptwarr: 'concentric-arcs',
+    'tv-girl-ascii': 'spectral-bars',
+    'smart-inventory': 'architectural-lines',
+    'cinematic-portal': 'concentric-arcs',
+    portfolio: 'geometric-rings',
+    'mohitmundke-profile': 'spectral-bars',
+    promptwar: 'waveform-grid',
+    'prompt-war': 'architectural-lines'
+  };
+  const tealGraphicIds = new Set(['savelq', 'soilosync', 'tv-girl-ascii', 'portfolio', 'promptwar']);
+  const activeGraphic = graphicByProjectId[currentProject.id] || 'architectural-lines';
+  const graphicColor = tealGraphicIds.has(currentProject.id) ? '#5FA6AE' : '#E8913C';
+  const hasSeparateDemo = Boolean(
+    currentProject.hasLiveDemo &&
+    currentProject.liveUrl &&
+    currentProject.liveUrl !== currentProject.githubUrl
+  );
 
   const handlePrev = () => {
     setProjectIndex((prev) => (prev - 1 + projectsData.length) % projectsData.length);
@@ -3943,151 +4476,170 @@ function ProjectsPage({ navigateTo }) {
   const handleNext = () => {
     setProjectIndex((prev) => (prev + 1) % projectsData.length);
   };
+  const handleInspectProject = (id) => {
+    const idx = projectsData.findIndex((item) => item.id === id);
+    if (idx !== -1) {
+      setProjectIndex(idx);
+      setProjectTab('overview');
+      if (typeof window !== 'undefined' && window.scrollTo) {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    }
+  };
+
+  const trackTabs = [
+    { id: 'all', label: `All (${projectsData.length})` },
+    { id: 'deployed', label: 'Deployed & AI' },
+    { id: 'creative', label: 'Graphics & systems' },
+    { id: 'archive', label: 'Profile & sprint repos' }
+  ];
+  const filteredProjects = trackFilter === 'all'
+    ? projectsData
+    : projectsData.filter((p) => p.track === trackFilter);
 
   return (
-    <div className="page-container max-w-6xl mx-auto px-4 py-10 space-y-16">
-      <div className="text-center reveal">
-        <div className="flex items-center justify-center gap-3 mb-2">
-          <span className="h-[1px] w-8 bg-gradient-to-r from-transparent to-violet-500/60" />
-          <span className="font-mono text-xs uppercase tracking-[0.25em] text-violet-400 font-semibold">
-            — FEATURED WORK —
-          </span>
-          <span className="h-[1px] w-8 bg-gradient-to-l from-transparent to-violet-500/60" />
+    <div className="page-container max-w-6xl mx-auto px-4 py-12 space-y-12">
+      <div className="border-b border-hairline pb-8 reveal">
+        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+          <div>
+            <span className="label-mono label-amber block mb-2">GitHub repositories &amp; case studies</span>
+            <h1 className="font-heading font-semibold text-3xl sm:text-5xl text-[#EDE7DC] tracking-tight">
+              Projects built
+            </h1>
+            <p className="text-[#9EA5A8] text-sm sm:text-base max-w-2xl mt-3 leading-relaxed">
+              Complete index of all 9 public repositories on github.com/mohitmundke alongside deployed Vercel builds, systems experiments, and this obsidian portal.
+            </p>
+          </div>
+          <a
+            href={personalInfo.social.github}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="cta-secondary px-4 py-2 text-xs shrink-0"
+          >
+            <UiIcon name="code" className="w-4 h-4" />
+            <span>github.com/mohitmundke</span>
+            <UiIcon name="arrow-up-right" className="w-3.5 h-3.5" />
+          </a>
         </div>
-        <h1 className="font-heading font-extrabold text-3xl sm:text-5xl text-white tracking-tight mt-2">
-          Projects I&apos;ve <span className="gradient-text-pink">Built</span>
-        </h1>
-        <p className="text-slate-400 text-sm sm:text-base max-w-2xl mx-auto mt-3 leading-relaxed">
-          Real projects designed to solve meaningful problems through technology, AI, and user-centric thinking.
-        </p>
       </div>
 
-      <div className="glass-card rounded-3xl overflow-hidden border border-white/15 shadow-2xl bg-[#060914]/95">
-        <div className="grid grid-cols-1 lg:grid-cols-12 min-h-[540px]">
-          
-          <div className="lg:col-span-7 p-6 sm:p-8 lg:p-10 flex flex-col justify-between relative bg-gradient-to-br from-[#070b18] via-[#050814] to-[#03050c] border-b lg:border-b-0 lg:border-r border-white/10 overflow-hidden group">
-            <div className="corner-accent corner-tl" />
-            <div className="corner-accent corner-tr" />
-            <div className="corner-accent corner-bl" />
-            <div className="corner-accent corner-br" />
-
-            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-80 h-80 bg-violet-600/15 rounded-full blur-3xl pointer-events-none" />
-
-            <div className="flex items-center justify-between text-xs font-mono relative z-10">
-              <span className="px-3 py-1 rounded-full bg-violet-600/15 border border-violet-500/30 text-violet-300 font-semibold tracking-wide">
-                {currentProject.badge1}
-              </span>
-              <div className="flex items-center gap-2">
-                <span className="w-2 h-2 rounded-full bg-emerald-400 animate-ping" />
-                <span className="text-[11px] text-emerald-400 font-bold tracking-wider uppercase">FEATURED WORK</span>
-              </div>
+      <div className="glass-card overflow-hidden">
+        <div className="grid grid-cols-1 lg:grid-cols-12 min-h-[500px]">
+          <div className="lg:col-span-7 p-6 sm:p-8 flex flex-col justify-between bg-[#0E1115] border-b lg:border-b-0 lg:border-r border-hairline relative overflow-hidden">
+            {/* Architectural Vector Schematic Backdrop */}
+            <div className="absolute inset-0 opacity-30 pointer-events-none" aria-hidden="true">
+              <DeckGraphicArtwork type={activeGraphic} color={graphicColor} />
             </div>
 
-            <div className="my-auto py-8 text-center relative z-10">
-              <div className="w-24 h-24 mx-auto rounded-3xl bg-gradient-to-br from-violet-600/30 to-blue-600/30 border border-violet-500/40 flex items-center justify-center text-5xl mb-5 shadow-2xl shadow-violet-600/30 group-hover:scale-105 transition-transform duration-500">
-                {currentProject.visualIcon || '💻'}
-              </div>
-              <h3 className="font-heading font-extrabold text-2xl sm:text-3xl lg:text-4xl text-white tracking-tight">
+            <div className="flex flex-wrap items-center justify-between gap-2 text-xs font-mono relative z-10">
+              <span className="text-[#E8913C]">
+                {currentProject.category}
+              </span>
+              <span className="text-[#8A9196] tabular-nums break-all">
+                {currentProject.repo} · {currentProject.year} · PRJ-{String(projectIndex + 1).padStart(2, '0')}
+              </span>
+            </div>
+
+            <div className="my-auto py-12 relative z-10 space-y-3 max-w-lg">
+              <span className="font-mono text-xs text-[#5FA6AE] block">
+                {currentProject.visualHighlight}
+              </span>
+              <h2 className="font-heading font-semibold text-2xl sm:text-4xl text-[#EDE7DC] tracking-tight leading-tight">
                 {currentProject.name}
-              </h3>
-              <p className="font-space text-xs sm:text-sm text-slate-300 font-medium italic mt-2 max-w-md mx-auto">
-                "{currentProject.tagline}"
+              </h2>
+              <p className="text-sm text-[#9EA5A8] leading-relaxed">
+                {currentProject.tagline}
               </p>
             </div>
 
-            <div className="relative z-10 pt-4 border-t border-white/10 flex flex-wrap items-center justify-between gap-3">
-              <div className="flex flex-wrap gap-2">
-                {currentProject.technologies.map((t) => (
-                  <span
-                    key={t}
-                    className="font-mono text-[11px] px-3 py-1 rounded-full bg-white/5 border border-white/10 text-violet-300"
-                  >
-                    {t}
-                  </span>
-                ))}
-              </div>
-              <span className="font-mono text-[11px] text-slate-400">
-                {currentProject.visualHighlight}
-              </span>
+            <div className="relative z-10 pt-4 border-t border-hairline flex flex-wrap gap-1.5">
+              {currentProject.technologies.map((t) => (
+                <span key={t} className="tech-tag">
+                  {t}
+                </span>
+              ))}
             </div>
           </div>
 
-          <div className="lg:col-span-5 p-6 sm:p-8 lg:p-10 flex flex-col justify-between bg-[#080d1e]/90">
+          <div className="lg:col-span-5 p-6 sm:p-8 flex flex-col justify-between bg-[#101317]">
             <div>
-              <div className="flex items-center justify-between mb-4 pb-3 border-b border-white/10">
-                <span className="font-space font-extrabold text-2xl sm:text-3xl gradient-text-pink tracking-tight">
-                  0{projectIndex + 1} <span className="text-slate-600 text-lg font-normal">/ 0{projectsData.length}</span>
+              <div className="flex items-center justify-between mb-4 pb-3 border-b border-hairline">
+                <span className="font-display font-semibold text-2xl text-[#E8913C] tabular-nums">
+                  {String(projectIndex + 1).padStart(2, '0')} <span className="text-[#8A9196] text-base font-normal">/ {String(projectsData.length).padStart(2, '0')}</span>
                 </span>
-                <span className="font-mono text-xs text-amber-300 px-2.5 py-0.5 rounded-full bg-amber-400/10 border border-amber-400/20 font-bold">
-                  {currentProject.badge2}
+                <span className="font-mono text-xs text-[#8A9196]">
+                  {currentProject.badge1}
                 </span>
               </div>
 
-              <h4 className="font-heading font-extrabold text-xl sm:text-2xl text-white mb-3">
+              <h3 className="font-heading font-semibold text-xl text-[#EDE7DC] mb-4">
                 {currentProject.name}
-              </h4>
+              </h3>
 
-              <div className="flex gap-3 border-b border-white/10 pb-2 mb-4 text-xs font-mono">
+              <div className="flex gap-4 border-b border-hairline pb-2 mb-4 text-xs font-mono">
                 <button
+                  type="button"
                   onClick={() => setProjectTab('overview')}
-                  className={`pb-1 transition-all ${
+                  className={`pb-1 transition-colors cursor-pointer ${
                     projectTab === 'overview'
-                      ? 'text-white font-bold border-b-2 border-violet-500'
-                      : 'text-slate-400 hover:text-white border-b-2 border-transparent'
+                      ? 'text-[#EDE7DC] font-medium border-b-2 border-[#E8913C]'
+                      : 'text-[#8A9196] hover:text-[#EDE7DC] border-b-2 border-transparent'
                   }`}
                 >
                   Overview
                 </button>
                 <button
+                  type="button"
                   onClick={() => setProjectTab('problem_solution')}
-                  className={`pb-1 transition-all ${
+                  className={`pb-1 transition-colors cursor-pointer ${
                     projectTab === 'problem_solution'
-                      ? 'text-white font-bold border-b-2 border-violet-500'
-                      : 'text-slate-400 hover:text-white border-b-2 border-transparent'
+                      ? 'text-[#EDE7DC] font-medium border-b-2 border-[#E8913C]'
+                      : 'text-[#8A9196] hover:text-[#EDE7DC] border-b-2 border-transparent'
                   }`}
                 >
-                  Problem &amp; Solution
+                  Problem &amp; solution
                 </button>
                 <button
+                  type="button"
                   onClick={() => setProjectTab('features')}
-                  className={`pb-1 transition-all ${
+                  className={`pb-1 transition-colors cursor-pointer ${
                     projectTab === 'features'
-                      ? 'text-white font-bold border-b-2 border-violet-500'
-                      : 'text-slate-400 hover:text-white border-b-2 border-transparent'
+                      ? 'text-[#EDE7DC] font-medium border-b-2 border-[#E8913C]'
+                      : 'text-[#8A9196] hover:text-[#EDE7DC] border-b-2 border-transparent'
                   }`}
                 >
-                  Features
+                  Highlights
                 </button>
               </div>
 
               {projectTab === 'overview' && (
-                <div className="space-y-3 text-xs sm:text-sm text-slate-300 leading-relaxed mb-6 animate-in fade-in duration-300">
+                <div className="space-y-4 text-xs sm:text-sm text-[#9EA5A8] leading-relaxed mb-6">
                   <p>{currentProject.description}</p>
-                  <div className="p-3 rounded-xl bg-white/5 border border-white/5 space-y-1 text-xs">
-                    <p><strong className="text-violet-400 font-mono">🎯 Purpose:</strong> {currentProject.purpose}</p>
-                    <p><strong className="text-blue-400 font-mono">👥 Users:</strong> {currentProject.targetUsers}</p>
+                  <div className="pt-3 border-t border-hairline space-y-1.5 text-xs">
+                    <p><strong className="text-[#E8913C] font-mono">Purpose:</strong> {currentProject.purpose}</p>
+                    <p><strong className="text-[#5FA6AE] font-mono">Users:</strong> {currentProject.targetUsers}</p>
                   </div>
                 </div>
               )}
 
               {projectTab === 'problem_solution' && (
-                <div className="space-y-3 text-xs sm:text-sm mb-6 animate-in fade-in duration-300">
-                  <div className="p-3 rounded-xl bg-red-500/10 border border-red-500/20 text-slate-300">
-                    <strong className="text-red-400 block mb-1 text-xs font-mono uppercase">Problem:</strong>
+                <div className="space-y-4 text-xs sm:text-sm mb-6">
+                  <div className="border-t border-hairline pt-3 text-[#9EA5A8]">
+                    <strong className="text-[#E8913C] block mb-1 text-xs font-mono">Problem</strong>
                     <p className="text-xs leading-relaxed">{currentProject.problem}</p>
                   </div>
-                  <div className="p-3 rounded-xl bg-emerald-500/10 border border-emerald-500/20 text-slate-300">
-                    <strong className="text-emerald-400 block mb-1 text-xs font-mono uppercase">Solution:</strong>
+                  <div className="border-t border-hairline pt-3 text-[#9EA5A8]">
+                    <strong className="text-[#5FA6AE] block mb-1 text-xs font-mono">Solution</strong>
                     <p className="text-xs leading-relaxed">{currentProject.solution}</p>
                   </div>
                 </div>
               )}
 
               {projectTab === 'features' && (
-                <div className="space-y-2 text-xs text-slate-300 mb-6 animate-in fade-in duration-300">
+                <div className="space-y-2.5 text-xs text-[#9EA5A8] mb-6">
                   {currentProject.highlights.map((h, i) => (
-                    <div key={i} className="flex items-start gap-2">
-                      <span className="text-violet-400 font-bold mt-0.5">✦</span>
+                    <div key={i} className="flex items-start gap-2.5">
+                      <span className="w-1.5 h-1.5 rounded-full bg-[#E8913C] mt-1.5 shrink-0" aria-hidden="true" />
                       <span>{h}</span>
                     </div>
                   ))}
@@ -4095,37 +4647,44 @@ function ProjectsPage({ navigateTo }) {
               )}
 
               <div className="flex flex-wrap gap-3 mb-6">
-                <a
-                  href={currentProject.liveUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="cta-primary px-5 py-2.5 rounded-xl text-xs font-bold shadow-lg shadow-violet-600/30"
-                >
-                  View Project ↗
-                </a>
+                {hasSeparateDemo && (
+                  <a
+                    href={currentProject.liveUrl}
+                    target={currentProject.liveUrl.startsWith('#') ? undefined : '_blank'}
+                    rel={currentProject.liveUrl.startsWith('#') ? undefined : 'noopener noreferrer'}
+                    className="cta-primary px-5 py-2.5 text-xs"
+                  >
+                    <span>{currentProject.liveUrl.startsWith('/') || currentProject.liveUrl.startsWith('#') ? 'View project' : 'Live demo'}</span>
+                    <UiIcon name="arrow-up-right" className="w-4 h-4" />
+                  </a>
+                )}
                 <a
                   href={currentProject.githubUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="cta-secondary px-5 py-2.5 rounded-xl text-xs font-semibold"
+                  className={`${hasSeparateDemo ? 'cta-secondary' : 'cta-primary'} px-5 py-2.5 text-xs`}
                 >
-                  GitHub Repository 🐙 ↗
+                  <UiIcon name="code" className="w-4 h-4" />
+                  <span>GitHub repository</span>
+                  {!hasSeparateDemo && <UiIcon name="arrow-up-right" className="w-4 h-4" />}
                 </a>
               </div>
             </div>
 
-            <div className="pt-4 border-t border-white/10 flex items-center justify-between gap-4">
+            <div className="pt-4 border-t border-hairline flex items-center justify-between gap-4">
               <button
+                type="button"
                 onClick={handlePrev}
-                className="w-10 h-10 rounded-full glass-card border border-white/15 flex items-center justify-center text-white hover:border-violet-500 hover:bg-violet-600/20 transition-all text-sm"
-                title="Previous Project"
+                className="w-10 h-10 rounded-[8px] border border-hairline bg-[#161A20] flex items-center justify-center text-[#EDE7DC] hover:border-[#E8913C] hover:text-[#E8913C] transition-colors cursor-pointer"
+                title="Previous project"
+                aria-label="Previous project"
               >
-                ←
+                <UiIcon name="arrow-left" className="w-4 h-4" />
               </button>
 
-              <div className="flex-1 h-1 bg-white/10 rounded-full overflow-hidden">
+              <div className="flex-1 h-1 bg-[#161A20] rounded-[4px] overflow-hidden">
                 <div
-                  className="h-full bg-gradient-to-r from-violet-600 via-pink-500 to-blue-500 transition-all duration-500 ease-out"
+                  className="h-full bg-[#E8913C] transition-[width] duration-300"
                   style={{
                     width: `${((projectIndex + 1) / projectsData.length) * 100}%`
                   }}
@@ -4133,36 +4692,139 @@ function ProjectsPage({ navigateTo }) {
               </div>
 
               <button
+                type="button"
                 onClick={handleNext}
-                className="w-10 h-10 rounded-full glass-card border border-white/15 flex items-center justify-center text-white hover:border-violet-500 hover:bg-violet-600/20 transition-all text-sm"
-                title="Next Project"
+                className="w-10 h-10 rounded-[8px] border border-hairline bg-[#161A20] flex items-center justify-center text-[#EDE7DC] hover:border-[#E8913C] hover:text-[#E8913C] transition-colors cursor-pointer"
+                title="Next project"
+                aria-label="Next project"
               >
-                →
+                <UiIcon name="arrow-right" className="w-4 h-4" />
               </button>
             </div>
           </div>
-
         </div>
       </div>
 
       <div className="space-y-6 pt-4">
-        <h3 className="font-heading font-bold text-xl text-white">All Project Case Studies</h3>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          {projectsData.map((p) => (
-            <div key={p.id} className="glass-card p-6 rounded-3xl border border-white/10 space-y-4">
-              <div className="flex items-center justify-between">
-                <span className="text-3xl">{p.visualIcon}</span>
-                <span className="font-mono text-xs text-violet-400 font-semibold">{p.badge1}</span>
+        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+          <div>
+            <span className="label-mono label-teal block mb-1.5">Repository ledger</span>
+            <h2 className="font-heading font-semibold text-xl text-[#EDE7DC]">
+              All repositories &amp; case studies
+            </h2>
+          </div>
+
+          <div className="flex flex-wrap gap-2" role="tablist" aria-label="Filter projects by category">
+            {trackTabs.map((tab) => (
+              <button
+                type="button"
+                key={tab.id}
+                onClick={() => setTrackFilter(tab.id)}
+                className={`px-3 py-1.5 rounded-[8px] border text-xs font-mono transition-colors cursor-pointer ${
+                  trackFilter === tab.id
+                    ? 'bg-[#161A20] border-[#E8913C] text-[#EDE7DC]'
+                    : 'bg-[#101317] border-hairline text-[#8A9196] hover:text-[#EDE7DC]'
+                }`}
+              >
+                {tab.label}
+              </button>
+            ))}
+          </div>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-[1px] bg-[#EDE7DC]/13 border border-hairline rounded-xl overflow-hidden">
+          {filteredProjects.map((p) => {
+            const globalIdx = projectsData.findIndex((item) => item.id === p.id);
+            const showDemoLink = Boolean(p.hasLiveDemo && p.liveUrl && p.liveUrl !== p.githubUrl);
+            const isActiveInShowcase = globalIdx === projectIndex;
+            return (
+              <div
+                key={p.id}
+                className={`p-6 flex flex-col justify-between gap-4 transition-colors ${
+                  isActiveInShowcase ? 'bg-[#13171D]' : 'bg-[#101317] hover:bg-[#14181F]'
+                }`}
+              >
+                <div className="space-y-3 min-w-0">
+                  <div className="flex flex-wrap items-center justify-between gap-2 text-xs font-mono">
+                    <span className="text-[#E8913C] tabular-nums break-all">
+                      {String(globalIdx + 1).padStart(2, '0')} · {p.repo}
+                    </span>
+                    <span className="text-[#8A9196] shrink-0">{p.year}</span>
+                  </div>
+                  <h3 className="font-heading font-semibold text-lg text-[#EDE7DC] leading-snug">
+                    {p.name}
+                  </h3>
+                  <p className="text-xs text-[#9EA5A8] leading-relaxed">{p.description}</p>
+                  <div className="flex flex-wrap gap-1.5 pt-1">
+                    {p.technologies.map((t) => (
+                      <span key={t} className="tech-pill">{t}</span>
+                    ))}
+                  </div>
+                </div>
+
+                <div className="pt-3 border-t border-hairline flex flex-wrap items-center justify-between gap-3 text-xs font-mono">
+                  <button
+                    type="button"
+                    onClick={() => handleInspectProject(p.id)}
+                    className="text-[#E8913C] hover:text-[#EDE7DC] inline-flex items-center gap-1.5 transition-colors cursor-pointer"
+                  >
+                    <span>{isActiveInShowcase ? 'Viewing case study' : 'Inspect case study'}</span>
+                    <UiIcon name="arrow-up" className="w-3.5 h-3.5" />
+                  </button>
+                  <div className="flex items-center gap-3">
+                    {showDemoLink && (
+                      <a
+                        href={p.liveUrl}
+                        target={p.liveUrl.startsWith('#') ? undefined : '_blank'}
+                        rel={p.liveUrl.startsWith('#') ? undefined : 'noopener noreferrer'}
+                        className="text-[#5FA6AE] hover:text-[#EDE7DC] inline-flex items-center gap-1 transition-colors"
+                      >
+                        <span>Live</span>
+                        <UiIcon name="arrow-up-right" className="w-3 h-3" />
+                      </a>
+                    )}
+                    <a
+                      href={p.githubUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-[#EDE7DC] hover:text-[#E8913C] inline-flex items-center gap-1 transition-colors"
+                    >
+                      <span>GitHub</span>
+                      <UiIcon name="arrow-up-right" className="w-3 h-3" />
+                    </a>
+                  </div>
+                </div>
               </div>
-              <h4 className="font-heading font-bold text-lg text-white">{p.name}</h4>
-              <p className="text-xs text-slate-300 leading-relaxed">{p.description}</p>
-              <div className="flex flex-wrap gap-1.5 pt-2">
-                {p.technologies.map((t) => (
-                  <span key={t} className="tech-pill">{t}</span>
-                ))}
+            );
+          })}
+
+          {filteredProjects.length % 2 === 1 && (
+            <div className="p-6 bg-[#101317] flex flex-col justify-between gap-4">
+              <div className="space-y-3">
+                <div className="flex items-center justify-between text-xs font-mono">
+                  <span className="text-[#5FA6AE]">github.com/mohitmundke</span>
+                  <span className="text-[#8A9196]">9 public repos</span>
+                </div>
+                <h3 className="font-heading font-semibold text-lg text-[#EDE7DC]">
+                  Explore complete GitHub account
+                </h3>
+                <p className="text-xs text-[#9EA5A8] leading-relaxed">
+                  Browse commit history, raw READMEs, FastAPI/Apps Script templates, C/C++ Makefiles, and release branches directly on GitHub.
+                </p>
+              </div>
+              <div className="pt-3 border-t border-hairline flex items-center justify-between text-xs font-mono">
+                <a
+                  href="https://github.com/mohitmundke?tab=repositories"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-[#E8913C] hover:text-[#EDE7DC] inline-flex items-center gap-1.5 transition-colors"
+                >
+                  <span>Open repositories tab</span>
+                  <UiIcon name="arrow-up-right" className="w-3.5 h-3.5" />
+                </a>
               </div>
             </div>
-          ))}
+          )}
         </div>
       </div>
     </div>
@@ -4317,236 +4979,182 @@ function EducationPage({ navigateTo }) {
   }, []);
 
   return (
-    <div className="page-container max-w-6xl mx-auto px-4 py-10 space-y-20">
-      
+    <div className="page-container max-w-6xl mx-auto px-4 py-12 space-y-16">
       {/* ─── 1. PAGE HEADER ─── */}
-      <div className="text-center reveal">
-        <div className="flex items-center justify-center gap-3 mb-2">
-          <span className="h-[1px] w-8 bg-gradient-to-r from-transparent to-violet-500/60" />
-          <span className="font-mono text-xs uppercase tracking-[0.25em] text-violet-400 font-semibold">
-            — ACADEMIC JOURNEY —
-          </span>
-          <span className="h-[1px] w-8 bg-gradient-to-l from-transparent to-violet-500/60" />
-        </div>
-        <h1 className="font-heading font-extrabold text-3xl sm:text-5xl lg:text-6xl text-white tracking-tight mt-2">
-          My Education <span className="gradient-text">Timeline</span>
+      <div className="border-b border-hairline pb-8 reveal">
+        <span className="label-mono label-amber block mb-2">Academic pathway</span>
+        <h1 className="font-heading font-semibold text-3xl sm:text-5xl text-[#EDE7DC] tracking-tight">
+          Education timeline
         </h1>
-        <p className="text-slate-400 text-sm sm:text-base max-w-2xl mx-auto mt-3 leading-relaxed">
-          A journey of learning, growth, curiosity, and continuous improvement.
+        <p className="text-[#9EA5A8] text-sm sm:text-base max-w-2xl mt-3 leading-relaxed">
+          From foundational schooling in Dharangaon to undergraduate Computer Science (AI &amp; Data Science) in Pune.
         </p>
       </div>
 
       {/* ─── 2. MAIN VERTICAL TIMELINE CONTAINER ─── */}
       <div ref={containerRef} className="relative max-w-5xl mx-auto py-8">
-        
-        {/* CENTER TIMELINE SPINE (Positioned strictly between First Node & Last Node) */}
         <div
           ref={spineRef}
-          className="absolute left-6 md:left-1/2 -translate-x-1/2 z-10 pointer-events-none w-[3px]"
+          className="absolute left-6 md:left-1/2 -translate-x-1/2 z-10 pointer-events-none w-[2px]"
           style={{
             top: '32px',
             bottom: '32px',
             minHeight: '200px',
           }}
         >
-          {/* Subtle Base Line */}
           <div className="timeline-track-base" style={{ top: 0, bottom: 0, height: '100%' }} />
-          
-          {/* Progressive Scroll-Driven Active Line (Starts at Point 0 at Node 1) */}
           <div
             ref={activeLineRef}
             className="timeline-track-active"
             style={{ transform: 'scaleY(0)' }}
           />
-
-          {/* Glowing Animated Tip (Begins at Node 1 center) */}
-          <div
-            ref={glowTipRef}
-            className="timeline-active-glow-tip"
-            style={{ opacity: 0 }}
-          />
         </div>
 
         {/* MILESTONE ITEMS CONTAINER */}
-        <div className="space-y-16 md:space-y-24">
-          {educationMilestones.map((edu, idx) => {
+        <div className="relative z-20 space-y-12 md:space-y-20">
+          {educationMilestones.map((edu) => {
             const isLeft = edu.position === 'left';
 
             return (
               <div
                 key={edu.id}
-                className="education-milestone-item relative flex flex-col md:flex-row items-start group"
+                className="education-milestone-item relative flex flex-col md:flex-row items-start"
               >
-                
-                {/* ─── GLOWING MILESTONE NODE ─── */}
-                <div
-                  className="timeline-node-wrap left-6 md:left-1/2"
-                >
+                <div className="timeline-node-wrap left-6 md:left-1/2">
                   <div
                     className="timeline-node-circle"
                     title={`${edu.num}: ${edu.institution}`}
                   >
-                    <span>{edu.icon}</span>
-                    <div className="timeline-node-pulse-ring" />
+                    {edu.num}
                   </div>
                 </div>
 
-                {/* ─── DESKTOP CONNECTOR ARM ─── */}
+                {/* Desktop Hairline Connector */}
                 <div
-                  className={`hidden md:block absolute top-10 h-[2px] pointer-events-none transition-all duration-300 ${
+                  className={`hidden md:block absolute top-8 h-px bg-[#EDE7DC]/15 pointer-events-none ${
                     isLeft
-                      ? 'right-1/2 mr-[22px] w-8 lg:w-12 bg-gradient-to-l from-violet-500/80 to-transparent'
-                      : 'left-1/2 ml-[22px] w-8 lg:w-12 bg-gradient-to-r from-cyan-500/80 to-transparent'
+                      ? 'right-1/2 mr-[20px] w-8 lg:w-10'
+                      : 'left-1/2 ml-[20px] w-8 lg:w-10'
                   }`}
                 />
 
-                {/* ─── EDUCATION CARD (One-time Hardware Accelerated Reveal) ─── */}
+                {/* Education Card */}
                 <div
                   className={`w-full pl-16 md:pl-0 md:w-[calc(50%-48px)] timeline-card-wrapper ${
                     isLeft ? 'md:mr-auto text-left timeline-card-left' : 'md:ml-auto text-left timeline-card-right'
                   }`}
                 >
-                  <div
-                    className={`timeline-card-glass p-6 sm:p-8 rounded-3xl relative overflow-hidden bg-gradient-to-br ${edu.accentGradient} ${edu.borderGlow}`}
-                  >
-                    
-                    {/* Corner Accent Line */}
-                    <div className="corner-accent corner-tl" />
-                    <div className="corner-accent corner-tr" />
-                    <div className="corner-accent corner-bl" />
-                    <div className="corner-accent corner-br" />
-
-                    {/* Top Metadata Header */}
-                    <div className="flex flex-wrap items-center justify-between gap-2 mb-3 pb-3 border-b border-white/10">
-                      <div className="flex items-center gap-2">
-                        <span className="font-mono text-xs font-bold text-violet-400 tracking-wider">
-                          MILESTONE {edu.num}
+                  <div className="timeline-card-glass p-6 sm:p-8">
+                    <div className="flex flex-wrap items-center justify-between gap-2 mb-4 pb-3 border-b border-hairline">
+                      <div className="flex items-center gap-2 text-xs font-mono">
+                        <span className="text-[#E8913C] font-medium tabular-nums">
+                          {edu.num}
                         </span>
-                        <span className="text-slate-600">/</span>
-                        <span className="font-mono text-[11px] uppercase text-slate-400 font-medium">
+                        <span className="text-[#8A9196]">/</span>
+                        <span className="text-[#9EA5A8]">
                           {edu.label}
                         </span>
                       </div>
 
-                      {/* Status / Highlight Badges */}
                       {edu.isCurrent ? (
-                        <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 text-xs font-mono font-bold">
-                          <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping" />
-                          {edu.highlight}
-                        </span>
-                      ) : edu.highlight ? (
-                        <span className="font-mono text-xs px-3 py-1 rounded-full bg-violet-600/20 border border-violet-500/30 text-violet-300 font-bold">
-                          {edu.highlight}
+                        <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-[4px] bg-[#161A20] border border-[#E8913C]/40 text-[#E8913C] text-xs font-mono tabular-nums">
+                          <span className="w-1.5 h-1.5 rounded-full bg-[#E8913C]" aria-hidden="true" />
+                          <span>{edu.period}</span>
                         </span>
                       ) : (
-                        <span className="font-mono text-[11px] px-2.5 py-0.5 rounded-full bg-white/5 border border-white/10 text-slate-400">
+                        <span className="font-mono text-xs text-[#9EA5A8] tabular-nums">
                           {edu.period}
                         </span>
                       )}
                     </div>
 
-                    {/* Institution & Program */}
-                    <div className="space-y-1 mb-3">
-                      <h3 className="font-heading font-extrabold text-lg sm:text-xl text-white tracking-tight group-hover:text-violet-300 transition-colors">
+                    <div className="space-y-1.5 mb-3">
+                      <h2 className="font-heading font-semibold text-lg text-[#EDE7DC]">
                         {edu.institution}
-                      </h3>
-                      <p className="font-semibold text-xs sm:text-sm text-blue-400">
-                        {edu.program}
-                      </p>
-                      <p className="font-mono text-[11px] text-slate-500">
-                        📅 {edu.period}
-                      </p>
+                      </h2>
+                      <div className="flex flex-wrap items-center gap-2.5">
+                        <p className="font-medium text-xs sm:text-sm text-[#5FA6AE]">
+                          {edu.program}
+                        </p>
+                        {!edu.isCurrent && edu.highlight && (
+                          <span className="font-mono text-xs px-2 py-0.5 rounded-[4px] bg-[#161A20] border border-hairline text-[#E8913C] tabular-nums">
+                            {edu.highlight}
+                          </span>
+                        )}
+                      </div>
                     </div>
 
-                    {/* Description */}
-                    <p className="text-slate-300 text-xs sm:text-sm leading-relaxed mb-4 font-sans">
+                    <p className="text-[#9EA5A8] text-xs sm:text-sm leading-relaxed mb-4">
                       {edu.description}
                     </p>
 
-                    {/* Technology & Academic Tags */}
-                    <div className="flex flex-wrap gap-1.5 pt-3 border-t border-white/5">
+                    <div className="flex flex-wrap gap-1.5 pt-3 border-t border-hairline">
                       {edu.tags.map((tag) => (
-                        <span
-                          key={tag}
-                          className="font-mono text-[10px] sm:text-[11px] px-2.5 py-1 rounded-lg bg-white/5 border border-white/5 text-slate-300 group-hover:border-violet-500/20 transition-all"
-                        >
+                        <span key={tag} className="tech-tag">
                           {tag}
                         </span>
                       ))}
                     </div>
-
                   </div>
                 </div>
-
               </div>
             );
           })}
         </div>
-
       </div>
 
-      {/* ─── 3. FINAL EDUCATION PHILOSOPHY SECTION ─── */}
-      <div className="max-w-4xl mx-auto pt-8 reveal">
-        <div className="glass-card p-8 sm:p-12 rounded-3xl border border-violet-500/30 bg-gradient-to-b from-violet-950/25 via-[#070b18] to-[#04060d] text-center relative overflow-hidden shadow-2xl">
-          
-          <div className="absolute top-0 right-0 w-80 h-80 bg-violet-600/10 rounded-full blur-3xl pointer-events-none" />
-
-          {/* Quote */}
-          <span className="text-4xl text-violet-400 font-serif block mb-2 leading-none">“</span>
-          <blockquote className="font-space text-lg sm:text-2xl text-white font-medium italic max-w-2xl mx-auto leading-relaxed">
-            "Education is not the learning of facts, but the training of the mind to think."
-          </blockquote>
-          <p className="font-mono text-xs uppercase tracking-widest text-violet-400 font-bold mt-3">
-            — Albert Einstein
-          </p>
-
-          {/* Divider */}
-          <div className="flex items-center justify-center gap-4 my-8 max-w-sm mx-auto">
-            <span className="flex-1 h-[1px] bg-gradient-to-r from-transparent via-white/20 to-transparent" />
-            <span className="text-slate-600 text-xs">✦ ✦ ✦</span>
-            <span className="flex-1 h-[1px] bg-gradient-to-l from-transparent via-white/20 to-transparent" />
+      {/* ─── 3. LEARNING APPROACH SECTION ─── */}
+      <div className="max-w-4xl mx-auto pt-4 reveal">
+        <div className="glass-card p-6 sm:p-10 space-y-6">
+          <div className="border-b border-hairline pb-6">
+            <blockquote className="font-display font-medium text-lg sm:text-2xl text-[#EDE7DC] max-w-2xl leading-relaxed">
+              &ldquo;Education is not the learning of facts, but the training of the mind to think.&rdquo;
+            </blockquote>
+            <p className="font-mono text-xs text-[#E8913C] mt-3">
+              Albert Einstein
+            </p>
           </div>
 
-          {/* Learning Philosophy Breakdown */}
-          <div className="space-y-4 max-w-2xl mx-auto">
-            <span className="font-mono text-xs uppercase tracking-[0.2em] text-blue-400 font-semibold block">
-              MY LEARNING PHILOSOPHY
+          <div className="space-y-4">
+            <span className="label-mono label-teal block">
+              Learning philosophy
             </span>
-            <p className="text-slate-300 text-xs sm:text-sm leading-relaxed">
-              I believe real engineering excellence comes from combining structured academic fundamentals with continuous curiosity, hands-on experimentation, building meaningful open-source software, and sharing knowledge openly with the community.
+            <p className="text-[#9EA5A8] text-xs sm:text-sm leading-relaxed">
+              Real engineering capability comes from pairing academic mathematics and algorithms with daily programming practice, small working prototypes, and open peer discussions.
             </p>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-left pt-4 text-xs">
-              <div className="p-3.5 rounded-2xl bg-white/5 border border-white/5">
-                <p className="font-bold text-violet-400 font-mono mb-1">💡 Curiosity &amp; Foundations</p>
-                <p className="text-slate-400 text-[11px] leading-relaxed">Mastering fundamental principles of algorithms, math, and software architecture.</p>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-3 text-xs">
+              <div className="border-t border-hairline pt-3 space-y-1">
+                <p className="font-medium text-[#E8913C] font-mono">01 · Foundational theory</p>
+                <p className="text-[#9EA5A8] leading-relaxed">Building steady grounding in discrete mathematics, data structures, and computing systems.</p>
               </div>
-              <div className="p-3.5 rounded-2xl bg-white/5 border border-white/5">
-                <p className="font-bold text-cyan-400 font-mono mb-1">🛠️ Applied Project Building</p>
-                <p className="text-slate-400 text-[11px] leading-relaxed">Transforming theoretical concepts into functional tools and AI platforms.</p>
+              <div className="border-t border-hairline pt-3 space-y-1">
+                <p className="font-medium text-[#5FA6AE] font-mono">02 · Applied engineering</p>
+                <p className="text-[#9EA5A8] leading-relaxed">Translating classroom concepts into deployed web interfaces and telemetry projects.</p>
               </div>
             </div>
           </div>
 
-          {/* Navigation CTA */}
-          <div className="pt-8 flex flex-wrap justify-center gap-4">
+          <div className="pt-2 flex flex-wrap gap-3">
             <button
+              type="button"
               onClick={() => navigateTo('/achievements')}
-              className="cta-primary px-7 py-3 rounded-xl text-xs font-bold shadow-lg shadow-violet-600/30"
+              className="cta-primary px-6 py-2.5 text-xs cursor-pointer"
             >
-              Explore Achievements &amp; Certifications 📜 →
+              <span>Explore achievements</span>
+              <UiIcon name="arrow-right" className="w-4 h-4" />
             </button>
             <button
+              type="button"
               onClick={() => navigateTo('/projects')}
-              className="cta-secondary px-7 py-3 rounded-xl text-xs font-semibold"
+              className="cta-secondary px-6 py-2.5 text-xs cursor-pointer"
             >
-              View Featured Projects 💻 →
+              <span>View projects</span>
+              <UiIcon name="arrow-right" className="w-4 h-4" />
             </button>
           </div>
-
         </div>
       </div>
-
     </div>
   );
 }
@@ -4558,7 +5166,6 @@ function AchievementsPage({ navigateTo }) {
   const [activeCategory, setActiveCategory] = useState('all');
   const [selectedCertificate, setSelectedCertificate] = useState(null);
 
-  // Compute category counts
   const countAll = achievementsData.length;
   const countAws = achievementsData.filter(a => a.isAws || a.category === 'aws').length;
   const countGoogle = achievementsData.filter(a => a.isGoogle || a.category === 'google').length;
@@ -4575,244 +5182,158 @@ function AchievementsPage({ navigateTo }) {
   });
 
   return (
-    <div className="page-container max-w-6xl mx-auto px-4 py-10 space-y-14">
+    <div className="page-container max-w-6xl mx-auto px-4 py-12 space-y-14">
       {/* ── Header ── */}
-      <div className="text-center reveal">
-        <div className="flex items-center justify-center gap-3 mb-2">
-          <span className="h-[1px] w-8 bg-gradient-to-r from-transparent to-violet-500/60" />
-          <span className="font-mono text-xs uppercase tracking-[0.25em] text-violet-400 font-semibold">
-            — CREDENTIALS &amp; HONORS —
-          </span>
-          <span className="h-[1px] w-8 bg-gradient-to-l from-transparent to-violet-500/60" />
-        </div>
-        <h1 className="font-heading font-extrabold text-3xl sm:text-5xl text-white tracking-tight mt-2">
-          Achievements &amp; <span className="gradient-text">Milestones</span>
+      <div className="border-b border-hairline pb-8 reveal">
+        <span className="label-mono label-amber block mb-2">Credentials &amp; honors</span>
+        <h1 className="font-heading font-semibold text-3xl sm:text-5xl text-[#EDE7DC] tracking-tight">
+          Achievements &amp; milestones
         </h1>
-        <p className="text-slate-400 text-sm sm:text-base max-w-2xl mx-auto mt-3 leading-relaxed">
-          Verified professional certifications, awards, AWS cloud leadership milestones, and campus technical initiatives.
+        <p className="text-[#9EA5A8] text-sm sm:text-base max-w-2xl mt-3 leading-relaxed">
+          Verified certifications, Google Student Ambassador recognitions, AWS cloud leadership, and campus community initiatives.
         </p>
       </div>
 
-      {/* ── Featured AWS Leadership Spotlight Banner ── */}
-      <div className="glass-card-aws p-7 sm:p-9 rounded-3xl border border-[#FF9900]/30 bg-gradient-to-br from-[#FF9900]/12 via-[#070c18] to-[#04060d] relative overflow-hidden group hover:border-[#FF9900]/50 transition-all shadow-xl reveal">
-        <div className="corner-accent corner-tl" />
-        <div className="corner-accent corner-tr" />
-        <div className="corner-accent corner-bl" />
-        <div className="corner-accent corner-br" />
-
-        <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 relative z-10">
+      {/* ── Featured AWS Leadership Banner ── */}
+      <div className="glass-card-aws p-6 sm:p-8 reveal">
+        <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
           <div className="space-y-3 max-w-2xl">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#FF9900]/15 border border-[#FF9900]/30 font-mono text-xs text-[#FFA724]">
-              <AwsLogo className="w-3.5 h-3.5 inline-block" />
-              <span>AWS STUDENT BUILDER GROUP · CAMPUS CHAPTER</span>
+            <div className="inline-flex items-center gap-2 px-2.5 py-1 rounded-[4px] bg-[#161A20] border border-[#E8913C]/35 font-mono text-xs text-[#E8913C]">
+              <AwsLogo className="w-4 h-4 inline-block" />
+              <span>AWS Student Builder Group · Campus chapter</span>
             </div>
-            <h3 className="font-heading font-extrabold text-2xl sm:text-3xl text-white tracking-tight">
-              Leading AWS Community at <span className="gradient-text-aws">DYPCOEI Pune (AY 2026–27)</span>
-            </h3>
-            <p className="text-slate-300 text-xs sm:text-sm leading-relaxed">
-              Spearheading the student technical chapter under Department of AI &amp; Data Science. Leading a 5-division core team (Events, Marketing, Technical, Multimedia, Documentation) to inspire hands-on cloud architecture, console walkthroughs, and peer innovation.
+            <h2 className="font-heading font-semibold text-2xl sm:text-3xl text-[#EDE7DC] tracking-tight">
+              Leading the AWS Student Builder Group at DYPCOEI Pune (AY 2026–27)
+            </h2>
+            <p className="text-[#9EA5A8] text-xs sm:text-sm leading-relaxed">
+              Directing the student technical chapter under Department of AI &amp; Data Science alongside 5 functional leads in Events, Marketing, Technical, Multimedia, and Documentation.
             </p>
             <div className="flex flex-wrap gap-2 pt-1">
-              <span className="px-2.5 py-1 rounded-lg bg-black/40 border border-[#FF9900]/30 text-[#FFA724] font-mono text-[11px] flex items-center gap-1.5">
-                <AwsLogo className="w-3 h-3" />
+              <span className="tech-tag-aws inline-flex items-center gap-1.5">
+                <AwsLogo className="w-3.5 h-3.5" />
                 <span>Student Builder Group Leader</span>
               </span>
-              <span className="px-2.5 py-1 rounded-lg bg-black/40 border border-[#FF9900]/30 text-[#FFA724] font-mono text-[11px]">
-                📜 AWS ML &amp; AI Verified Credential
-              </span>
-              <span className="px-2.5 py-1 rounded-lg bg-black/40 border border-[#FF9900]/30 text-[#FFA724] font-mono text-[11px]">
-                🏛️ 5 Specialized Divisions
-              </span>
+              <span className="tech-tag-aws">AWS ML &amp; AI credential</span>
+              <span className="tech-tag-aws">5 specialized divisions</span>
             </div>
           </div>
           <button
+            type="button"
             onClick={() => navigateTo('/aws-journey')}
-            className="cta-aws px-6 py-3.5 rounded-xl text-xs sm:text-sm font-bold shrink-0 flex items-center gap-2.5 shadow-lg shadow-[#FF9900]/20 hover:scale-105 transition-transform cursor-pointer"
+            className="cta-aws px-5 py-3 text-xs sm:text-sm shrink-0 cursor-pointer"
           >
-            <AwsLogo className="w-5 h-5 shrink-0" />
-            <span>Explore Dedicated AWS Journey →</span>
+            <AwsLogo className="w-4 h-4 shrink-0" />
+            <span>Explore AWS journey</span>
+            <UiIcon name="arrow-right" className="w-4 h-4" />
           </button>
         </div>
       </div>
 
-      {/* ── Journey in Numbers (Stats) ── */}
-      <div className="space-y-6">
-        <h3 className="font-heading font-bold text-xl text-white text-center">My Journey in Numbers</h3>
-        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4 sm:gap-5">
-          {statsData.map((stat, i) => (
-            <div
+      {/* ── Stats Summary Strip (Numbers & Labels Only) ── */}
+      <div className="space-y-4">
+        <h2 className="font-heading font-semibold text-lg text-[#EDE7DC]">Summary across milestones</h2>
+        <div className="grid grid-cols-2 lg:grid-cols-5 border border-hairline rounded-xl overflow-hidden divide-y lg:divide-y-0 sm:divide-x divide-[#EDE7DC]/13 bg-[#101317]">
+          {statsData.map((stat, idx) => (
+            <button
+              type="button"
               key={stat.label}
               onClick={() => stat.route && navigateTo(stat.route)}
-              className={`reveal-up delay-${(i + 1) * 100} ${
-                stat.isAws
-                  ? 'glass-card-aws border border-[#FF9900]/40 hover:border-[#FF9900]/70 hover:shadow-lg hover:shadow-[#FF9900]/15 bg-gradient-to-br from-[#FF9900]/10 via-[#070c18] to-[#04060d]'
-                  : 'glass-card border border-white/10 hover:border-violet-500/40'
-              } p-5 sm:p-6 rounded-3xl relative overflow-hidden group flex flex-col justify-between items-center text-center cursor-pointer transition-all duration-300`}
+              className={`p-5 text-left flex flex-col justify-between gap-1.5 hover:bg-[#161A20] transition-colors cursor-pointer ${
+                idx === 4 ? 'col-span-2 lg:col-span-1' : ''
+              }`}
             >
-              <div className="corner-accent corner-tl" />
-              <div className="corner-accent corner-tr" />
-              <div className="corner-accent corner-bl" />
-              <div className="corner-accent corner-br" />
-
-              <div className={`w-12 h-12 rounded-2xl flex items-center justify-center text-xl mb-3 group-hover:scale-110 transition-all duration-300 ${
-                stat.isAws
-                  ? 'bg-gradient-to-br from-[#FF9900]/25 via-amber-600/15 to-transparent border border-[#FF9900]/40 shadow-sm shadow-[#FF9900]/20 p-2'
-                  : 'bg-gradient-to-br from-violet-600/20 via-blue-600/15 to-transparent border border-white/10'
-              }`}>
-                {stat.isAws ? <AwsLogo className="w-6 h-6 inline-block" /> : stat.icon}
-              </div>
-              <span className={`font-space font-extrabold text-2xl sm:text-3xl tracking-tight my-0.5 ${
-                stat.isAws ? 'text-white group-hover:text-[#FFA724] transition-colors' : 'text-white'
+              <span className={`font-mono text-xs ${stat.isAws ? 'text-[#E8913C]' : 'text-[#8A9196]'}`}>
+                {stat.label}
+              </span>
+              <span className={`font-display font-semibold text-2xl tabular-nums ${
+                stat.isAws ? 'text-[#E8913C]' : 'text-[#EDE7DC]'
               }`}>
                 {stat.value}
               </span>
-              <h3 className={`font-heading font-bold text-xs ${
-                stat.isAws ? 'text-[#FFA724]' : 'text-white'
-              }`}>{stat.label}</h3>
-              <p className="font-mono text-[11px] text-slate-400">{stat.desc}</p>
-            </div>
+              <p className="font-mono text-xs text-[#9EA5A8]">{stat.desc}</p>
+            </button>
           ))}
         </div>
       </div>
 
-      {/* ── Category Filter Tabs ── */}
+      {/* ── Category Filter Tabs & Grid ── */}
       <div className="space-y-6">
-        <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
-          <h3 className="font-heading font-bold text-xl text-white">
-            Verified Certifications, AWS &amp; Leadership Milestones
-          </h3>
-          <span className="font-mono text-xs text-slate-400">
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <h2 className="font-heading font-semibold text-xl text-[#EDE7DC]">
+            Verified certifications &amp; leadership records
+          </h2>
+          <span className="font-mono text-xs text-[#8A9196] tabular-nums">
             Showing {filteredAchievements.length} of {achievementsData.length} entries
           </span>
         </div>
 
-        {/* Filter buttons */}
         <div className="flex flex-wrap items-center gap-2 pb-2">
-          <button
-            onClick={() => setActiveCategory('all')}
-            className={`px-4 py-2 rounded-xl text-xs font-semibold transition-all flex items-center gap-1.5 cursor-pointer ${
-              activeCategory === 'all'
-                ? 'bg-violet-600 text-white shadow-lg shadow-violet-600/30'
-                : 'bg-white/5 hover:bg-white/10 text-slate-300 border border-white/10'
-            }`}
-          >
-            <span>All Milestones</span>
-            <span className="px-1.5 py-0.2 rounded-full text-[10px] bg-white/20">{countAll}</span>
-          </button>
-
-          <button
-            onClick={() => setActiveCategory('aws')}
-            className={`px-4 py-2 rounded-xl text-xs font-semibold transition-all flex items-center gap-1.5 cursor-pointer ${
-              activeCategory === 'aws'
-                ? 'bg-[#FF9900] text-black font-bold shadow-lg shadow-[#FF9900]/30'
-                : 'bg-[#FF9900]/10 hover:bg-[#FF9900]/20 text-[#FFA724] border border-[#FF9900]/30'
-            }`}
-          >
-            <AwsLogo className="w-3.5 h-3.5 inline-block" />
-            <span>AWS Cloud &amp; Leadership</span>
-            <span className="px-1.5 py-0.2 rounded-full text-[10px] bg-black/20 text-current">{countAws}</span>
-          </button>
-
-          <button
-            onClick={() => setActiveCategory('google')}
-            className={`px-4 py-2 rounded-xl text-xs font-semibold transition-all flex items-center gap-1.5 cursor-pointer ${
-              activeCategory === 'google'
-                ? 'bg-blue-600 text-white shadow-lg shadow-blue-600/30'
-                : 'bg-white/5 hover:bg-white/10 text-slate-300 border border-white/10'
-            }`}
-          >
-            <span>Google &amp; AI</span>
-            <span className="px-1.5 py-0.2 rounded-full text-[10px] bg-white/20">{countGoogle}</span>
-          </button>
-
-          <button
-            onClick={() => setActiveCategory('certifications')}
-            className={`px-4 py-2 rounded-xl text-xs font-semibold transition-all flex items-center gap-1.5 cursor-pointer ${
-              activeCategory === 'certifications'
-                ? 'bg-cyan-600 text-white shadow-lg shadow-cyan-600/30'
-                : 'bg-white/5 hover:bg-white/10 text-slate-300 border border-white/10'
-            }`}
-          >
-            <span>Certifications</span>
-            <span className="px-1.5 py-0.2 rounded-full text-[10px] bg-white/20">{countCerts}</span>
-          </button>
-
-          <button
-            onClick={() => setActiveCategory('leadership')}
-            className={`px-4 py-2 rounded-xl text-xs font-semibold transition-all flex items-center gap-1.5 cursor-pointer ${
-              activeCategory === 'leadership'
-                ? 'bg-amber-600 text-white shadow-lg shadow-amber-600/30'
-                : 'bg-white/5 hover:bg-white/10 text-slate-300 border border-white/10'
-            }`}
-          >
-            <span>Leadership</span>
-            <span className="px-1.5 py-0.2 rounded-full text-[10px] bg-white/20">{countLead}</span>
-          </button>
+          {[
+            { id: 'all', label: 'All milestones', count: countAll, isAws: false },
+            { id: 'aws', label: 'AWS & cloud', count: countAws, isAws: true },
+            { id: 'google', label: 'Google & AI', count: countGoogle, isAws: false },
+            { id: 'certifications', label: 'Certifications', count: countCerts, isAws: false },
+            { id: 'leadership', label: 'Leadership', count: countLead, isAws: false },
+          ].map((tab) => (
+            <button
+              type="button"
+              key={tab.id}
+              onClick={() => setActiveCategory(tab.id)}
+              className={`px-3.5 py-2 rounded-[8px] text-xs font-medium transition-colors inline-flex items-center gap-2 cursor-pointer ${
+                activeCategory === tab.id
+                  ? 'bg-[#E8913C] text-[#0A0C0E]'
+                  : 'bg-[#101317] hover:bg-[#161A20] text-[#9EA5A8] hover:text-[#EDE7DC] border border-hairline'
+              }`}
+            >
+              {tab.isAws && <AwsLogo className="w-3.5 h-3.5" white={activeCategory !== 'aws'} />}
+              <span>{tab.label}</span>
+              <span className="font-mono text-xs opacity-75 tabular-nums">{tab.count}</span>
+            </button>
+          ))}
         </div>
 
-        {/* ── Milestones Grid ── */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {filteredAchievements.map((ach) => (
             <div
               key={ach.title}
-              className={`p-6 sm:p-7 rounded-3xl flex flex-col justify-between transition-all duration-300 relative group overflow-hidden ${
-                ach.isAws
-                  ? 'glass-card-aws border border-[#FF9900]/30 hover:border-[#FF9900]/60 bg-gradient-to-br from-[#FF9900]/10 via-[#070c18] to-[#04060d] shadow-lg shadow-[#FF9900]/5'
-                  : 'glass-card border border-white/10 hover:border-violet-500/40'
+              className={`p-6 flex flex-col justify-between gap-4 ${
+                ach.isAws ? 'glass-card-aws' : 'glass-card'
               }`}
             >
-              <div className="corner-accent corner-tl" />
-              <div className="corner-accent corner-tr" />
-              <div className="corner-accent corner-bl" />
-              <div className="corner-accent corner-br" />
-
-              <div>
-                <div className="flex items-center justify-between gap-2 mb-4">
-                  <div className={`w-12 h-12 rounded-2xl flex items-center justify-center text-2xl transition-transform duration-300 group-hover:scale-110 ${
+              <div className="space-y-3">
+                <div className="flex items-center justify-between gap-2 text-xs font-mono">
+                  <span className="text-[#8A9196] tabular-nums">{ach.year}</span>
+                  <span className={`px-2 py-0.5 rounded-[4px] border ${
                     ach.isAws
-                      ? 'bg-gradient-to-br from-[#FF9900]/25 via-amber-600/15 to-transparent border border-[#FF9900]/40 p-2 shadow-sm shadow-[#FF9900]/20'
-                      : 'bg-gradient-to-br from-violet-600/20 via-blue-600/15 to-transparent border border-white/10'
-                  }`}>
-                    {ach.isAws ? <AwsLogo className="w-7 h-7" /> : ach.icon}
-                  </div>
-                  <span className={`font-mono text-[10px] uppercase px-3 py-1 rounded-full border font-bold ${
-                    ach.isAws
-                      ? 'bg-[#FF9900]/15 border-[#FF9900]/40 text-[#FFA724]'
-                      : 'bg-white/5 border-white/10 text-slate-300'
+                      ? 'bg-[#161A20] border-[#E8913C]/35 text-[#E8913C]'
+                      : 'bg-[#161A20] border-hairline text-[#9EA5A8]'
                   }`}>
                     {ach.type}
                   </span>
                 </div>
 
-                <h4 className={`font-heading font-bold text-base sm:text-lg mb-1.5 transition-colors ${
-                  ach.isAws ? 'text-white group-hover:text-[#FFA724]' : 'text-white group-hover:text-violet-300'
-                }`}>
-                  {ach.title}
-                </h4>
+                <div>
+                  <h3 className="font-heading font-semibold text-base sm:text-lg text-[#EDE7DC]">
+                    {ach.title}
+                  </h3>
+                  <p className={`text-xs font-medium mt-1 inline-flex items-center gap-1.5 ${
+                    ach.isAws ? 'text-[#E8913C]' : 'text-[#5FA6AE]'
+                  }`}>
+                    {ach.isAws && <AwsLogo className="w-3.5 h-3.5" />}
+                    <span>{ach.issuer}</span>
+                  </p>
+                </div>
 
-                <p className={`text-xs font-semibold mb-3 flex items-center gap-1.5 ${
-                  ach.isAws ? 'text-[#FFA724]' : 'text-violet-400'
-                }`}>
-                  {ach.isAws && <AwsLogo className="w-3.5 h-3.5 inline-block" />}
-                  <span>{ach.issuer}</span>
-                  <span>·</span>
-                  <span className="font-mono text-slate-400">{ach.year}</span>
-                </p>
-
-                <p className="text-xs text-slate-300 leading-relaxed mb-4">
+                <p className="text-xs sm:text-sm text-[#9EA5A8] leading-relaxed">
                   {ach.desc}
                 </p>
 
                 {ach.highlights && (
-                  <div className="flex flex-wrap gap-1.5 mb-4">
+                  <div className="flex flex-wrap gap-1.5 pt-1">
                     {ach.highlights.map(h => (
                       <span
                         key={h}
-                        className={`font-mono text-[10px] px-2 py-0.5 rounded-md border ${
-                          ach.isAws
-                            ? 'bg-[#FF9900]/10 border-[#FF9900]/25 text-amber-200/90'
-                            : 'bg-white/5 border-white/10 text-slate-400'
-                        }`}
+                        className={ach.isAws ? 'tech-tag-aws' : 'tech-tag'}
                       >
                         {h}
                       </span>
@@ -4821,109 +5342,107 @@ function AchievementsPage({ navigateTo }) {
                 )}
               </div>
 
-              <div>
-                <div className="pt-3 border-t border-white/5 flex items-center justify-between text-[11px] font-mono text-slate-400">
-                  <span>{ach.isAws ? 'AWS Credential Status' : 'Credential Status'}</span>
-                  <span className={`font-bold flex items-center gap-1 ${
-                    ach.isAws ? 'text-[#FFA724]' : 'text-emerald-400'
-                  }`}>
-                    {ach.badgeText || 'Verified ✓'}
+              <div className="space-y-3 pt-2">
+                <div className="pt-3 border-t border-hairline flex items-center justify-between text-xs font-mono">
+                  <span className={ach.isAws ? 'text-[#E8913C]' : 'text-[#5FA6AE]'}>
+                    {ach.badgeText || 'Verified'}
                   </span>
-                </div>
-
-                {/* Action buttons (if has certificate or journey link) */}
-                {(ach.hasCertificate || ach.ctaLink) && (
-                  <div className="mt-3 pt-3 border-t border-white/5 flex flex-wrap items-center gap-2">
+                  <div className="flex flex-wrap items-center gap-3">
                     {ach.hasCertificate && (
                       <button
+                        type="button"
                         onClick={() => setSelectedCertificate(ach)}
-                        className="px-3 py-1.5 rounded-lg text-xs font-bold bg-[#FF9900]/15 hover:bg-[#FF9900]/25 text-[#FFA724] border border-[#FF9900]/30 transition-all flex items-center gap-1.5 cursor-pointer"
+                        className="text-[#E8913C] hover:underline cursor-pointer"
                       >
-                        <AwsLogo className="w-3.5 h-3.5" />
-                        <span>View Certificate 📜</span>
+                        View certificate
                       </button>
                     )}
                     {ach.ctaLink && (
                       <button
+                        type="button"
                         onClick={() => navigateTo(ach.ctaLink)}
-                        className="px-3 py-1.5 rounded-lg text-xs font-semibold bg-white/5 hover:bg-white/10 text-slate-300 hover:text-white border border-white/10 transition-all flex items-center gap-1 cursor-pointer"
+                        className="text-[#EDE7DC] hover:text-[#E8913C] inline-flex items-center gap-1 cursor-pointer"
                       >
-                        <span>{ach.ctaText || 'Learn More'}</span>
-                        <span>→</span>
+                        <span>{ach.ctaText || 'Open'}</span>
+                        <UiIcon name="arrow-right" className="w-3.5 h-3.5" />
                       </button>
                     )}
                   </div>
-                )}
+                </div>
               </div>
             </div>
           ))}
         </div>
       </div>
 
-      {/* ── Interactive Certificate Lightbox Modal ── */}
+      {/* ── Certificate Lightbox Modal ── */}
       {selectedCertificate && (
         <div
           className="fixed inset-0 z-50 bg-black/85 backdrop-blur-md flex items-center justify-center p-4"
           onClick={() => setSelectedCertificate(null)}
         >
           <div
-            className="bg-[#070c18] border border-[#FF9900]/40 rounded-3xl max-w-2xl w-full p-6 space-y-4 shadow-2xl relative animate-scale-in"
+            className="bg-[#101317] border border-[#E8913C]/40 rounded-xl max-w-2xl w-full p-6 space-y-4 relative"
             onClick={(e) => e.stopPropagation()}
           >
-            <div className="flex items-center justify-between border-b border-white/10 pb-4">
+            <div className="flex items-center justify-between border-b border-hairline pb-4">
               <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-xl bg-[#FF9900]/15 border border-[#FF9900]/30 flex items-center justify-center p-2">
+                <div className="w-10 h-10 rounded-[8px] bg-[#161A20] border border-[#E8913C]/30 flex items-center justify-center p-2">
                   <AwsLogo className="w-6 h-6" />
                 </div>
                 <div>
-                  <h3 className="font-heading font-bold text-white text-base sm:text-lg">
+                  <h3 className="font-heading font-semibold text-[#EDE7DC] text-base sm:text-lg">
                     {selectedCertificate.title}
                   </h3>
-                  <p className="text-xs text-[#FFA724] font-mono">
-                    {selectedCertificate.issuer} · Verified Credential
+                  <p className="text-xs text-[#E8913C] font-mono">
+                    {selectedCertificate.issuer} · Verified credential
                   </p>
                 </div>
               </div>
               <button
+                type="button"
                 onClick={() => setSelectedCertificate(null)}
-                className="w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-slate-300 hover:text-white transition-all text-sm cursor-pointer"
+                className="w-8 h-8 rounded-[8px] bg-[#161A20] border border-hairline flex items-center justify-center text-[#9EA5A8] hover:text-[#EDE7DC] transition-colors cursor-pointer"
+                aria-label="Close modal"
               >
-                ✕
+                <UiIcon name="x" className="w-4 h-4" />
               </button>
             </div>
 
-            <div className="rounded-2xl overflow-hidden border border-white/10 bg-black/50 flex items-center justify-center p-2">
+            <div className="rounded-[8px] overflow-hidden border border-hairline bg-[#0A0C0E] flex items-center justify-center p-2">
               <img
                 src={getImageSrc(selectedCertificate.certificateImage || selectedCertificate.image)}
                 alt={selectedCertificate.title}
                 decoding="async"
-                className="w-full h-auto max-h-[60vh] object-contain rounded-xl"
+                className="w-full h-auto max-h-[60vh] object-contain rounded-[4px]"
               />
             </div>
 
             <div className="flex flex-wrap items-center justify-between gap-3 pt-2">
-              <p className="text-xs text-slate-400">
-                Official AWS Training &amp; Certification credential issued to Mohit Mundke.
+              <p className="text-xs text-[#9EA5A8]">
+                AWS Training &amp; Certification record issued to Mohit Mundke.
               </p>
               <div className="flex items-center gap-2">
                 <button
+                  type="button"
                   onClick={() => {
                     setSelectedCertificate(null);
                     navigateTo('/gallery');
                   }}
-                  className="cta-secondary px-4 py-2 rounded-xl text-xs font-semibold cursor-pointer"
+                  className="cta-secondary px-4 py-2 text-xs cursor-pointer"
                 >
-                  Inspect in Gallery 🎨
+                  <span>Inspect in gallery</span>
                 </button>
                 <button
+                  type="button"
                   onClick={() => {
                     setSelectedCertificate(null);
                     navigateTo('/aws-journey');
                   }}
-                  className="cta-aws px-4 py-2 rounded-xl text-xs font-bold flex items-center gap-1.5 cursor-pointer"
+                  className="cta-aws px-4 py-2 text-xs cursor-pointer"
                 >
                   <AwsLogo className="w-3.5 h-3.5" />
-                  <span>AWS Journey Hub</span>
+                  <span>AWS Journey</span>
                 </button>
               </div>
             </div>
@@ -4931,32 +5450,34 @@ function AchievementsPage({ navigateTo }) {
         </div>
       )}
 
-      {/* ── Navigation Next Step CTA ── */}
-      <div className="pt-6 flex flex-wrap justify-center gap-4 reveal">
+      {/* ── Navigation CTA ── */}
+      <div className="pt-4 flex flex-wrap gap-3 reveal">
         <button
+          type="button"
           onClick={() => navigateTo('/aws-journey')}
-          className="cta-aws px-7 py-3 rounded-xl text-xs font-bold shadow-lg shadow-[#FF9900]/20 flex items-center gap-2 cursor-pointer"
+          className="cta-aws px-6 py-2.5 text-xs cursor-pointer"
         >
           <AwsLogo className="w-4 h-4" />
-          <span>Explore AWS Journey Hub</span>
-          <span>→</span>
+          <span>Explore AWS journey</span>
+          <UiIcon name="arrow-right" className="w-4 h-4" />
         </button>
         <button
+          type="button"
           onClick={() => navigateTo('/gallery')}
-          className="cta-primary px-7 py-3 rounded-xl text-xs font-bold shadow-lg shadow-violet-600/30 flex items-center gap-2 cursor-pointer"
+          className="cta-primary px-6 py-2.5 text-xs cursor-pointer"
         >
-          <span>Explore Moments &amp; Gallery 🎨</span>
-          <span>→</span>
+          <span>Open gallery</span>
+          <UiIcon name="arrow-right" className="w-4 h-4" />
         </button>
         <button
+          type="button"
           onClick={() => navigateTo('/contact')}
-          className="cta-secondary px-7 py-3 rounded-xl text-xs font-semibold flex items-center gap-2 cursor-pointer"
+          className="cta-secondary px-6 py-2.5 text-xs cursor-pointer"
         >
-          <span>Get in Touch ✉️</span>
-          <span>→</span>
+          <span>Contact</span>
+          <UiIcon name="arrow-right" className="w-4 h-4" />
         </button>
       </div>
-
     </div>
   );
 }
@@ -5063,619 +5584,459 @@ function GalleryPage({ navigateTo }) {
 
   return (
     <>
-      <div className="page-container max-w-6xl mx-auto px-4 py-10 space-y-16">
-      
-      {/* ─── 1. PAGE HERO ─── */}
-      <div className="text-center reveal">
-        <div className="flex items-center justify-center gap-3 mb-2">
-          <span className="h-[1px] w-8 bg-gradient-to-r from-transparent to-violet-500/60" />
-          <span className="font-mono text-xs uppercase tracking-[0.25em] text-violet-400 font-semibold">
-            — MY JOURNEY IN MOMENTS —
-          </span>
-          <span className="h-[1px] w-8 bg-gradient-to-l from-transparent to-violet-500/60" />
+      <div className="page-container max-w-6xl mx-auto px-4 py-12 space-y-14">
+        {/* ─── 1. PAGE HEADER ─── */}
+        <div className="border-b border-hairline pb-8 reveal">
+          <span className="label-mono label-amber block mb-2">Journey in moments</span>
+          <h1 className="font-heading font-semibold text-3xl sm:text-5xl text-[#EDE7DC] tracking-tight">
+            Moments &amp; gallery
+          </h1>
+          <p className="text-[#9EA5A8] text-sm sm:text-base max-w-2xl mt-3 leading-relaxed">
+            Visual archive of certifications, competitions, campus workshops, and community milestones.
+          </p>
         </div>
-        <h1 className="font-heading font-extrabold text-3xl sm:text-5xl lg:text-6xl text-white tracking-tight mt-2">
-          Moments &amp; <span className="gradient-text">Gallery</span>
-        </h1>
-        <p className="text-slate-400 text-sm sm:text-base max-w-2xl mx-auto mt-3 leading-relaxed">
-          A visual collection of competitions, achievements, events, experiences, and memorable moments from my journey.
-        </p>
-      </div>
 
-      {/* ─── 2. CATEGORY FILTER TABS (PREMIUM CATEGORIZED SYSTEM) ─── */}
-      <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-2.5 pt-2 max-w-4xl mx-auto">
-        {galleryCategories.map((cat) => {
-          const isActive = activeFilter === cat.id;
-          const count = cat.id === 'all'
-            ? galleryData.length
-            : galleryData.filter(i => i.category === cat.id).length;
+        {/* ─── 2. CATEGORY FILTER TABS ─── */}
+        <div className="flex flex-wrap items-center gap-2">
+          {galleryCategories.map((cat) => {
+            const isActive = activeFilter === cat.id;
+            const count = cat.id === 'all'
+              ? galleryData.length
+              : galleryData.filter(i => i.category === cat.id).length;
 
-          return (
-            <button
-              key={cat.id}
-              onClick={() => setActiveFilter(cat.id)}
-              className={`px-4 sm:px-5 py-2 sm:py-2.5 rounded-2xl text-xs sm:text-sm font-semibold transition-all duration-300 flex items-center gap-2 shadow-sm ${
-                isActive
-                  ? 'bg-gradient-to-r from-violet-600 via-indigo-600 to-blue-600 text-white border border-violet-400/50 shadow-lg shadow-violet-600/30 scale-105'
-                  : 'bg-white/[0.04] border border-white/10 text-slate-300 hover:text-white hover:bg-white/[0.08] hover:border-white/20'
-              }`}
+            return (
+              <button
+                type="button"
+                key={cat.id}
+                onClick={() => setActiveFilter(cat.id)}
+                className={`px-3.5 py-2 rounded-[8px] text-xs font-medium transition-colors inline-flex items-center gap-2 cursor-pointer ${
+                  isActive
+                    ? 'bg-[#E8913C] text-[#0A0C0E]'
+                    : 'bg-[#101317] border border-hairline text-[#9EA5A8] hover:text-[#EDE7DC] hover:border-[#E8913C]/45'
+                }`}
+              >
+                <span>{cat.label}</span>
+                <span className="font-mono text-xs opacity-75 tabular-nums">{count}</span>
+              </button>
+            );
+          })}
+        </div>
+
+        {/* ─── 3. GALLERY CARDS ─── */}
+        <div className="space-y-8">
+          {filteredItems.map((item) => (
+            <div
+              key={item.id}
+              className={`p-6 sm:p-8 ${item.isAws ? 'glass-card-aws' : 'glass-card'}`}
             >
-              <span className="text-sm sm:text-base">{cat.icon}</span>
-              <span>{cat.label}</span>
-              <span className={`text-[10px] sm:text-xs px-2 py-0.5 rounded-full font-mono font-bold ${
-                isActive ? 'bg-white/20 text-white' : 'bg-white/10 text-slate-400'
-              }`}>
-                {count}
-              </span>
-            </button>
-          );
-        })}
-      </div>
-
-      {/* ─── 3. FEATURED GALLERY CARDS ─── */}
-      <div className="space-y-8">
-        {filteredItems.map((item) => (
-          <div
-            key={item.id}
-            className={`glass-card p-6 sm:p-8 lg:p-10 rounded-3xl border border-white/15 bg-gradient-to-br ${item.cardBg || 'from-violet-950/20 via-[#070b19] to-[#030610]'} shadow-2xl relative overflow-hidden group ${item.cardBorder || 'hover:border-violet-500/40'} transition-all duration-500`}
-          >
-            {/* Ambient Background Glow */}
-            <div className={`absolute top-0 right-0 w-96 h-96 ${item.topGlow || 'bg-violet-600/10'} rounded-full blur-3xl pointer-events-none`} />
-            <div className={`absolute bottom-0 left-0 w-80 h-80 ${item.bottomGlow || 'bg-blue-600/10'} rounded-full blur-3xl pointer-events-none`} />
-
-            {/* Corner Decorative Accents */}
-            <div className="corner-accent corner-tl" />
-            <div className="corner-accent corner-tr" />
-            <div className="corner-accent corner-bl" />
-            <div className="corner-accent corner-br" />
-
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center relative z-10">
-              
-              {/* LEFT COLUMN: CERTIFICATE IMAGE SHOWCASE */}
-              <div className="lg:col-span-6 flex flex-col items-center">
-                <div
-                  onClick={() => openLightbox(item, 0)}
-                  className="w-full relative rounded-2xl overflow-hidden border border-white/20 bg-slate-950/80 shadow-2xl shadow-violet-950/50 group/img cursor-pointer transition-all duration-500 hover:scale-[1.015] hover:border-violet-400/60 hover:shadow-violet-500/25 select-none"
-                  title="Click to view in high resolution lightbox"
-                >
-                  <img
-                    src={getImageSrc(item.image)}
-                    alt={item.imageAlt || item.title}
-                    loading="lazy"
-                    decoding="async"
-                    onClick={() => openLightbox(item, 0)}
-                    className="w-full h-auto object-contain rounded-2xl transition-all duration-500 cursor-pointer block"
-                  />
-                  
-                  {/* Subtle Hover Action Overlay */}
+              <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                {/* LEFT COLUMN: IMAGE SHOWCASE */}
+                <div className="lg:col-span-6 flex flex-col">
                   <div
-                    onClick={(e) => {
-                      e.stopPropagation();
-                      openLightbox(item, 0);
-                    }}
-                    className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent opacity-0 group-hover/img:opacity-100 transition-all duration-300 flex items-end justify-between p-4 cursor-pointer"
+                    onClick={() => openLightbox(item, 0)}
+                    className="w-full relative rounded-[8px] overflow-hidden border border-hairline bg-[#0A0C0E] group/img cursor-pointer select-none"
+                    title="View high resolution image"
                   >
+                    <img
+                      src={getImageSrc(item.image)}
+                      alt={item.imageAlt || item.title}
+                      loading="lazy"
+                      decoding="async"
+                      onClick={() => openLightbox(item, 0)}
+                      className="w-full h-auto object-contain block"
+                    />
+
+                    <div
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        openLightbox(item, 0);
+                      }}
+                      className="absolute inset-0 bg-black/55 opacity-0 group-hover/img:opacity-100 transition-opacity flex items-end justify-between p-4 cursor-pointer"
+                    >
+                      <button
+                        type="button"
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          openLightbox(item, 0);
+                        }}
+                        className="font-mono text-xs text-[#0A0C0E] font-medium inline-flex items-center gap-1.5 bg-[#E8913C] px-3 py-1.5 rounded-[6px] cursor-pointer"
+                      >
+                        <UiIcon name="search" className="w-3.5 h-3.5" />
+                        <span>Expand</span>
+                      </button>
+                      <span className="font-mono text-xs text-[#EDE7DC] bg-[#101317]/90 border border-hairline px-2.5 py-1 rounded-[4px] tabular-nums">
+                        {item.galleryImages ? `${item.galleryImages.length} photos` : 'Verified record'}
+                      </span>
+                    </div>
+                  </div>
+
+                  {/* Multi-Image Thumbnails */}
+                  {item.galleryImages && item.galleryImages.length > 1 && (
+                    <div className="w-full mt-3 space-y-2">
+                      <div className="flex items-center justify-between text-xs font-mono text-[#9EA5A8]">
+                        <span className="text-[#5FA6AE]">
+                          {item.galleryImages.length} event photos
+                        </span>
+                        <span className="text-[#8A9196]">Select photo</span>
+                      </div>
+                      <div className="grid grid-cols-5 gap-2">
+                        {item.galleryImages.map((gImg, idx) => (
+                          <button
+                            type="button"
+                            key={idx}
+                            onClick={() => openLightbox(item, idx)}
+                            className="relative rounded-[6px] overflow-hidden border border-hairline bg-[#161A20] aspect-square hover:border-[#E8913C] transition-colors cursor-pointer"
+                            title={gImg.title}
+                          >
+                            <img src={getImageSrc(gImg.url)} alt={gImg.title} loading="lazy" decoding="async" className="w-full h-full object-cover pointer-events-none" />
+                            <span className="absolute bottom-0.5 right-1 text-[10px] font-mono text-[#EDE7DC] bg-[#0A0C0E]/85 px-1 rounded-[2px] tabular-nums">
+                              {idx + 1}
+                            </span>
+                          </button>
+                        ))}
+                      </div>
+                    </div>
+                  )}
+
+                  <p className="font-mono text-xs text-[#8A9196] mt-3">
+                    Click image to inspect at full resolution
+                  </p>
+                </div>
+
+                {/* RIGHT COLUMN: METADATA & STORY */}
+                <div className="lg:col-span-6 space-y-5">
+                  <div className="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-hairline">
+                    <div className="flex items-center gap-2 flex-wrap">
+                      <span className={`inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-[4px] border text-xs font-mono ${
+                        item.isAws
+                          ? 'bg-[#161A20] border-[#E8913C]/40 text-[#E8913C]'
+                          : 'bg-[#161A20] border-hairline text-[#EDE7DC]'
+                      }`}>
+                        {item.isAws && <AwsLogo className="w-3.5 h-3.5" />}
+                        <span>{item.categoryBadge}</span>
+                      </span>
+                      {item.specialBadge && (
+                        <span className="px-2.5 py-0.5 rounded-[4px] bg-[#161A20] border border-hairline text-[#5FA6AE] text-xs font-mono">
+                          {item.specialBadge}
+                        </span>
+                      )}
+                      {item.secondaryBadge && (
+                        <span className="px-2.5 py-0.5 rounded-[4px] bg-[#161A20] border border-hairline text-[#E8913C] text-xs font-mono">
+                          {item.secondaryBadge}
+                        </span>
+                      )}
+                    </div>
+                    <div className="flex items-center gap-2">
+                      {item.gidBadge && (
+                        <span className="font-mono text-xs px-2 py-0.5 rounded-[4px] bg-[#161A20] border border-hairline text-[#5FA6AE] tabular-nums">
+                          {item.gidBadge}
+                        </span>
+                      )}
+                      <span className="font-mono text-xs text-[#8A9196] tabular-nums">
+                        {item.date}
+                      </span>
+                    </div>
+                  </div>
+
+                  <h2 className="font-heading font-semibold text-2xl sm:text-3xl text-[#EDE7DC] tracking-tight leading-snug">
+                    {item.title}
+                  </h2>
+
+                  <div className="divide-y divide-[#EDE7DC]/10 border-t border-b border-hairline text-xs">
+                    <div className="py-2.5 flex items-baseline gap-4">
+                      <span className="font-mono text-[#8A9196] w-24 shrink-0">Organization</span>
+                      <span className="text-[#EDE7DC]">{item.organization}</span>
+                    </div>
+                    {item.role && (
+                      <div className="py-2.5 flex items-baseline gap-4">
+                        <span className="font-mono text-[#8A9196] w-24 shrink-0">Role</span>
+                        <span className="text-[#E8913C] font-mono">{item.role}</span>
+                      </div>
+                    )}
+                    {item.institution && (
+                      <div className="py-2.5 flex items-baseline gap-4">
+                        <span className="font-mono text-[#8A9196] w-24 shrink-0">Institution</span>
+                        <span className="text-[#EDE7DC]">{item.institution}</span>
+                      </div>
+                    )}
+                    {item.issuedTo && (
+                      <div className="py-2.5 flex items-baseline gap-4">
+                        <span className="font-mono text-[#8A9196] w-24 shrink-0">Issued to</span>
+                        <span className="text-[#EDE7DC] font-mono">{item.issuedTo}</span>
+                      </div>
+                    )}
+                    {item.association && (
+                      <div className="py-2.5 flex items-baseline gap-4">
+                        <span className="font-mono text-[#8A9196] w-24 shrink-0">Association</span>
+                        <span className="text-[#5FA6AE] font-mono">{item.association}</span>
+                      </div>
+                    )}
+                    {item.sessionType && (
+                      <div className="py-2.5 flex items-baseline gap-4">
+                        <span className="font-mono text-[#8A9196] w-24 shrink-0">Format</span>
+                        <span className="text-[#EDE7DC] font-mono">{item.sessionType}</span>
+                      </div>
+                    )}
+                    {item.shortDescription && (
+                      <div className="py-2.5 flex items-baseline gap-4">
+                        <span className="font-mono text-[#8A9196] w-24 shrink-0">Summary</span>
+                        <span className="text-[#9EA5A8] leading-relaxed">{item.shortDescription}</span>
+                      </div>
+                    )}
+                    {item.highlightsList && (
+                      <div className="py-2.5 space-y-2">
+                        <span className="font-mono text-[#8A9196] block">Highlights</span>
+                        <div className="flex flex-wrap gap-1.5">
+                          {item.highlightsList.map((h) => (
+                            <span key={h} className="tech-tag">
+                              {h}
+                            </span>
+                          ))}
+                        </div>
+                      </div>
+                    )}
+                    {item.scoreDetails && (
+                      <div className="py-2.5 flex flex-wrap items-center gap-2 font-mono">
+                        <span className="text-[#8A9196] w-24 shrink-0">Scores</span>
+                        <span className="px-2 py-0.5 rounded-[4px] bg-[#161A20] border border-[#E8913C]/40 text-[#E8913C] tabular-nums">
+                          {item.scoreDetails.consolidated}
+                        </span>
+                        <span className="px-2 py-0.5 rounded-[4px] bg-[#161A20] border border-hairline text-[#EDE7DC] tabular-nums">
+                          Assignments: {item.scoreDetails.assignments}
+                        </span>
+                        <span className="px-2 py-0.5 rounded-[4px] bg-[#161A20] border border-hairline text-[#9EA5A8] tabular-nums">
+                          Exam: {item.scoreDetails.proctoredExam}
+                        </span>
+                      </div>
+                    )}
+                  </div>
+
+                  <div className="p-4 rounded-[8px] bg-[#0A0C0E] border border-hairline">
+                    <span className="font-mono text-xs text-[#E8913C] block mb-2">
+                      Notes
+                    </span>
+                    <div className="text-xs sm:text-sm text-[#9EA5A8] leading-relaxed whitespace-pre-line">
+                      {item.caption}
+                    </div>
+                  </div>
+
+                  <div className="flex flex-wrap gap-1.5">
+                    {item.tags.map((tag) => (
+                      <span key={tag} className="tech-tag">
+                        {tag}
+                      </span>
+                    ))}
+                  </div>
+
+                  <div className="pt-2 flex flex-wrap items-center gap-3">
                     <button
                       type="button"
                       onClick={(e) => {
                         e.stopPropagation();
                         openLightbox(item, 0);
                       }}
-                      className="font-mono text-xs text-white font-semibold flex items-center gap-1.5 bg-violet-600 hover:bg-violet-500 active:scale-95 px-3 py-1.5 rounded-lg backdrop-blur-md shadow-lg shadow-violet-600/50 transition-all cursor-pointer"
+                      className="cta-primary px-5 py-2.5 text-xs cursor-pointer"
                     >
-                      <span>🔍</span> Click to Expand
+                      <span>{item.actionButtonText || 'View full image'}</span>
+                      <UiIcon name="arrow-up-right" className="w-4 h-4" />
                     </button>
-                    <span className="font-mono text-[11px] text-cyan-300 bg-black/60 px-2.5 py-1 rounded-md">
-                      {item.galleryImages ? `📸 ${item.galleryImages.length} Highlights` : 'Verified Credential ✓'}
-                    </span>
-                  </div>
-
-                  {/* Corner Badge */}
-                  <div className="absolute top-3 left-3 px-2.5 py-1 rounded-lg bg-black/70 backdrop-blur-md border border-white/15 text-[10px] font-mono text-slate-200 font-bold flex items-center gap-1.5 pointer-events-none">
-                    {item.isAws ? <AwsLogo className="w-3.5 h-3.5" /> : <span className={`w-1.5 h-1.5 rounded-full ${item.pulseColor || 'bg-violet-400'} animate-pulse`} />}
-                    {item.cornerBadge || (item.categoryBadge === 'CERTIFICATION' ? 'VERIFIED CERTIFICATION' : 'CERTIFICATE OF PARTICIPATION')}
+                    <a
+                      href={getDownloadImageSrc(item.image, item.downloadName)}
+                      download={item.downloadName || `${item.id}.jpg`}
+                      className="cta-secondary px-5 py-2.5 text-xs"
+                    >
+                      <UiIcon name="download" className="w-4 h-4" />
+                      <span>{item.categoryBadge === 'Certification' ? 'Download certificate' : 'Download image'}</span>
+                    </a>
                   </div>
                 </div>
-
-                {/* Multi-Image Supporting Thumbnails Strip */}
-                {item.galleryImages && item.galleryImages.length > 1 && (
-                  <div className="w-full mt-3 space-y-1.5">
-                    <div className="flex items-center justify-between text-[11px] font-mono text-slate-400">
-                      <span className="flex items-center gap-1 text-cyan-300 font-semibold">
-                        <span>📸</span> {item.galleryImages.length} Highlight Photos &amp; Onboarding:
-                      </span>
-                      <span className="text-[10px] text-slate-500">Click any photo</span>
-                    </div>
-                    <div className="grid grid-cols-5 gap-2">
-                      {item.galleryImages.map((gImg, idx) => (
-                        <button
-                          type="button"
-                          key={idx}
-                          onClick={() => openLightbox(item, idx)}
-                          className="group/thumb relative rounded-xl overflow-hidden border border-white/15 bg-slate-900 aspect-square hover:border-cyan-400/80 transition-all hover:scale-105 cursor-pointer"
-                          title={gImg.title}
-                        >
-                          <img src={getImageSrc(gImg.url)} alt={gImg.title} loading="lazy" decoding="async" className="w-full h-full object-cover transition-transform duration-300 group-hover/thumb:scale-110 pointer-events-none" />
-                          <div className="absolute inset-0 bg-black/25 group-hover/thumb:bg-transparent transition-colors" />
-                          <span className="absolute bottom-0.5 right-1 text-[8px] font-mono font-bold text-white/90 bg-black/70 px-1 rounded">
-                            #{idx + 1}
-                          </span>
-                        </button>
-                      ))}
-                    </div>
-                  </div>
-                )}
-
-                <p className="font-mono text-[11px] text-slate-500 text-center mt-3 flex items-center gap-1.5">
-                  <span>💡</span> Click image to view in high-resolution full screen lightbox
-                </p>
               </div>
-
-              {/* RIGHT COLUMN: DETAILED METADATA & STORY */}
-              <div className="lg:col-span-6 space-y-5">
-                
-                {/* Category Badge & Date & Special Featured Badges */}
-                <div className="flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-white/10">
-                  <div className="flex items-center gap-2 flex-wrap">
-                    <span className={`inline-flex items-center gap-1.5 px-3 py-1 rounded-full ${item.badgeStyle || 'bg-gradient-to-r from-violet-600/20 to-blue-600/20 border border-violet-500/40 text-violet-300'} text-xs font-mono font-bold tracking-wider`}>
-                      {item.isAws ? <AwsLogo className="w-3.5 h-3.5" /> : <span className={`w-2 h-2 rounded-full ${item.pulseColor || 'bg-violet-400'} animate-ping`} />}
-                      {item.categoryBadge}
-                    </span>
-                    {item.specialBadge && (
-                      <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-gradient-to-r from-blue-500/20 via-violet-500/20 to-cyan-500/20 border border-cyan-400/40 text-cyan-200 text-xs font-mono font-bold shadow-sm shadow-cyan-500/20">
-                        {item.specialBadge}
-                      </span>
-                    )}
-                    {item.secondaryBadge && (
-                      <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-amber-500/20 border border-amber-400/40 text-amber-300 text-[11px] font-mono font-bold">
-                        {item.secondaryBadge}
-                      </span>
-                    )}
-                  </div>
-                  <div className="flex items-center gap-2">
-                    {item.gidBadge && (
-                      <span className="font-mono text-xs font-bold px-2.5 py-0.5 rounded-lg bg-blue-500/20 border border-blue-400/40 text-blue-300">
-                        {item.gidBadge}
-                      </span>
-                    )}
-                    <span className="font-mono text-xs text-slate-400 font-semibold flex items-center gap-1">
-                      <span>📅</span> {item.date}
-                    </span>
-                  </div>
-                </div>
-
-                {/* Title */}
-                <div>
-                  <h2 className="font-heading font-extrabold text-2xl sm:text-3xl text-white tracking-tight leading-snug">
-                    {item.title}
-                  </h2>
-                </div>
-
-                {/* Organization & Association Info */}
-                <div className="p-4 rounded-2xl bg-white/5 border border-white/10 space-y-2 text-xs">
-                  <div className="flex items-start gap-2.5">
-                    <span className="text-sm mt-0.5">🏛️</span>
-                    <div>
-                      <span className="text-[10px] font-mono uppercase text-slate-400 block">ORGANIZATION</span>
-                      <span className="text-slate-200 font-medium leading-relaxed">
-                        {item.organization}
-                      </span>
-                    </div>
-                  </div>
-                  {item.role && (
-                    <div className="flex items-start gap-2.5 pt-2 border-t border-white/5">
-                      <span className="text-sm mt-0.5">🌟</span>
-                      <div>
-                        <span className="text-[10px] font-mono uppercase text-slate-400 block">APPOINTED ROLE</span>
-                        <span className="text-blue-300 font-bold font-mono">
-                          {item.role}
-                        </span>
-                      </div>
-                    </div>
-                  )}
-                  {item.institution && (
-                    <div className="flex items-start gap-2.5 pt-2 border-t border-white/5">
-                      <span className="text-sm mt-0.5">🏫</span>
-                      <div>
-                        <span className="text-[10px] font-mono uppercase text-slate-400 block">INSTITUTION / CAMPUS</span>
-                        <span className="text-slate-200 font-medium">
-                          {item.institution}
-                        </span>
-                      </div>
-                    </div>
-                  )}
-                  {item.issuedTo && (
-                    <div className="flex items-start gap-2.5 pt-2 border-t border-white/5">
-                      <span className="text-sm mt-0.5">🎓</span>
-                      <div>
-                        <span className="text-[10px] font-mono uppercase text-slate-400 block">ISSUED TO</span>
-                        <span className="text-slate-200 font-bold font-mono">
-                          {item.issuedTo}
-                        </span>
-                      </div>
-                    </div>
-                  )}
-                  {item.association && (
-                    <div className="flex items-start gap-2.5 pt-2 border-t border-white/5">
-                      <span className="text-sm mt-0.5">🤝</span>
-                      <div>
-                        <span className="text-[10px] font-mono uppercase text-slate-400 block">IN ASSOCIATION WITH</span>
-                        <span className="text-violet-300 font-bold font-mono">
-                          {item.association}
-                        </span>
-                      </div>
-                    </div>
-                  )}
-                  {item.sessionType && (
-                    <div className="flex items-start gap-2.5 pt-2 border-t border-white/5">
-                      <span className="text-sm mt-0.5">💻</span>
-                      <div>
-                        <span className="text-[10px] font-mono uppercase text-slate-400 block">SESSION FORMAT</span>
-                        <span className="text-cyan-300 font-bold font-mono">
-                          {item.sessionType}
-                        </span>
-                      </div>
-                    </div>
-                  )}
-                  {item.shortDescription && (
-                    <div className="flex items-start gap-2.5 pt-2 border-t border-white/5">
-                      <span className="text-sm mt-0.5">📝</span>
-                      <div>
-                        <span className="text-[10px] font-mono uppercase text-slate-400 block">OVERVIEW</span>
-                        <span className="text-slate-300 leading-relaxed font-sans text-xs">
-                          {item.shortDescription}
-                        </span>
-                      </div>
-                    </div>
-                  )}
-                  {item.highlightsList && (
-                    <div className="pt-2 border-t border-white/5 space-y-1.5">
-                      <span className="text-[10px] font-mono uppercase text-slate-400 block">KEY HIGHLIGHTS</span>
-                      <div className="flex flex-wrap items-center gap-1.5">
-                        {item.highlightsList.map((h) => (
-                          <span key={h} className="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-slate-200 font-mono text-[10px] flex items-center gap-1">
-                            <span className="text-cyan-400">✦</span> {h}
-                          </span>
-                        ))}
-                      </div>
-                    </div>
-                  )}
-                  {item.scoreDetails && (
-                    <div className="pt-2 border-t border-white/5 space-y-1.5">
-                      <span className="text-[10px] font-mono uppercase text-slate-400 block">PERFORMANCE METRICS</span>
-                      <div className="flex flex-wrap items-center gap-2">
-                        <div className="px-2.5 py-1 rounded-lg bg-rose-500/15 border border-rose-500/30 text-rose-300 font-mono text-[11px] font-bold">
-                          🏆 Score: {item.scoreDetails.consolidated}
-                        </div>
-                        <div className="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-slate-300 font-mono text-[10px]">
-                          Assignments: {item.scoreDetails.assignments}
-                        </div>
-                        <div className="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-slate-300 font-mono text-[10px]">
-                          Exam: {item.scoreDetails.proctoredExam}
-                        </div>
-                      </div>
-                    </div>
-                  )}
-                </div>
-
-                {/* Caption / Story */}
-                <div className={`p-4 rounded-2xl ${item.captionBg || 'bg-violet-950/20 border border-violet-500/20'}`}>
-                  <span className={`text-[10px] font-mono uppercase tracking-widest ${item.captionLabel || 'text-violet-400'} font-bold block mb-2`}>
-                    HIGHLIGHT &amp; EXPERIENCE
-                  </span>
-                  <div className="text-xs sm:text-sm text-slate-300 leading-relaxed font-sans whitespace-pre-line">
-                    {item.caption}
-                  </div>
-                </div>
-
-                {/* Hashtags */}
-                <div className="space-y-2">
-                  <span className="text-[10px] font-mono uppercase text-slate-400 font-semibold block">
-                    TAGS &amp; TOPICS
-                  </span>
-                  <div className="flex flex-wrap gap-1.5">
-                    {item.tags.map((tag) => (
-                      <span
-                        key={tag}
-                        className={`font-mono text-[11px] px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 ${item.tagColor || 'text-cyan-300 hover:border-violet-500/40'} transition-colors`}
-                      >
-                        {tag}
-                      </span>
-                    ))}
-                  </div>
-                </div>
-
-                {/* Action Buttons */}
-                <div className="pt-2 flex flex-wrap items-center gap-3">
-                  <button
-                    type="button"
-                    onClick={(e) => {
-                      e.stopPropagation();
-                      openLightbox(item, 0);
-                    }}
-                    className="cta-primary px-6 py-2.5 rounded-xl text-xs font-bold shadow-lg shadow-violet-600/30 hover:scale-105 active:scale-95 transition-all flex items-center gap-2 cursor-pointer"
-                  >
-                    <span>{item.actionButtonText || 'View Full Image'}</span>
-                    <span>↗</span>
-                  </button>
-                  <a
-                    href={getDownloadImageSrc(item.image, item.downloadName)}
-                    download={item.downloadName || `${item.id}.jpg`}
-                    className="cta-secondary px-5 py-2.5 rounded-xl text-xs font-semibold flex items-center gap-2 hover:scale-105 active:scale-95 transition-all"
-                  >
-                    <span>{item.categoryBadge === 'CERTIFICATION' ? 'Download Certificate' : 'Download Photo'}</span>
-                    <span>📥</span>
-                  </a>
-                </div>
-
-              </div>
-
             </div>
-          </div>
-        ))}
-      </div>
-
-      {/* ─── 4. FUTURE GALLERY ARCHIVE SECTION (FUTURE-READY SYSTEM) ─── */}
-      <div className="pt-6 space-y-6">
-        <div className="text-center">
-          <span className="font-mono text-xs uppercase tracking-[0.2em] text-violet-400 font-semibold block mb-1">
-            CONTINUOUS JOURNEY
-          </span>
-          <h3 className="font-heading font-extrabold text-xl sm:text-2xl text-white">
-            Upcoming Moments &amp; <span className="gradient-text">Event Archives</span>
-          </h3>
-          <p className="text-slate-400 text-xs sm:text-sm max-w-xl mx-auto mt-1 leading-relaxed">
-            As new hackathons, Google Ambassador workshops, and engineering competitions take place, they will be cataloged directly into this gallery.
-          </p>
+          ))}
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
-          <div className="glass-card p-6 rounded-3xl border border-dashed border-white/15 bg-white/[0.02] flex flex-col justify-between items-center text-center group hover:border-violet-500/40 transition-all">
-            <div className="w-12 h-12 rounded-2xl bg-violet-600/10 border border-violet-500/20 flex items-center justify-center text-2xl mb-3 text-violet-400">
-              🏆
-            </div>
-            <div>
-              <h4 className="font-heading font-bold text-sm text-white mb-1">Hackathons &amp; Competitions</h4>
-              <p className="text-xs text-slate-400 leading-relaxed">
-                Reserved for upcoming team hackathon project showcases and competitive programming credentials.
-              </p>
-            </div>
-            <span className="mt-4 font-mono text-[10px] text-violet-400 font-semibold bg-violet-500/10 px-3 py-1 rounded-full border border-violet-500/20">
-              ✦ Ready for New Entries
-            </span>
-          </div>
-
-          <div className="glass-card p-6 rounded-3xl border border-dashed border-white/15 bg-white/[0.02] flex flex-col justify-between items-center text-center group hover:border-blue-500/40 transition-all">
-            <div className="w-12 h-12 rounded-2xl bg-blue-600/10 border border-blue-500/20 flex items-center justify-center text-2xl mb-3 text-blue-400">
-              🌟
-            </div>
-            <div>
-              <h4 className="font-heading font-bold text-sm text-white mb-1">Google Ambassador Events</h4>
-              <p className="text-xs text-slate-400 leading-relaxed">
-                Reserved for photographs and letters from campus developer workshops and Google Gemini sessions.
-              </p>
-            </div>
-            <span className="mt-4 font-mono text-[10px] text-blue-400 font-semibold bg-blue-500/10 px-3 py-1 rounded-full border border-blue-500/20">
-              ✦ Active Ambassador Role
-            </span>
-          </div>
-
-          <div className="glass-card p-6 rounded-3xl border border-dashed border-white/15 bg-white/[0.02] flex flex-col justify-between items-center text-center group hover:border-cyan-500/40 transition-all">
-            <div className="w-12 h-12 rounded-2xl bg-cyan-600/10 border border-cyan-500/20 flex items-center justify-center text-2xl mb-3 text-cyan-400">
-              📸
-            </div>
-            <div>
-              <h4 className="font-heading font-bold text-sm text-white mb-1">Campus Moments &amp; Demos</h4>
-              <p className="text-xs text-slate-400 leading-relaxed">
-                Reserved for technical symposiums, research presentations, and engineering project showcases.
-              </p>
-            </div>
-            <span className="mt-4 font-mono text-[10px] text-cyan-400 font-semibold bg-cyan-500/10 px-3 py-1 rounded-full border border-cyan-500/20">
-              ✦ Dynamic Grid System
-            </span>
-          </div>
-        </div>
-      </div>
-
-      {/* Navigation Next Step CTA */}
-      <div className="pt-6 flex flex-wrap justify-center gap-4 reveal">
-        <button
-          onClick={() => navigateTo('/contact')}
-          className="cta-primary px-7 py-3 rounded-xl text-xs font-bold shadow-lg shadow-violet-600/30 flex items-center gap-2"
-        >
-          <span>Get in Touch with Mohit ✉️</span>
-          <span>→</span>
-        </button>
-        <button
-          onClick={() => navigateTo('/achievements')}
-          className="cta-secondary px-7 py-3 rounded-xl text-xs font-semibold flex items-center gap-2"
-        >
-          <span>← Back to Achievements 📜</span>
-        </button>
-      </div>
-
-    </div>
-
-    {/* ─── 5. FULL SCREEN LIGHTBOX / PREVIEW MODAL (PORTAL TO DOCUMENT.BODY) ─── */}
-    {selectedImage && (
-      typeof ReactDOM !== 'undefined' && ReactDOM.createPortal ? ReactDOM.createPortal(
-        <div
-          id="gallery-lightbox-modal"
-          className="fixed inset-0 z-[999999] flex flex-col justify-between items-center bg-black/95 backdrop-blur-2xl animate-fadeIn select-none p-2 sm:p-4"
-          style={{ position: 'fixed', top: 0, left: 0, right: 0, bottom: 0, width: '100vw', height: '100vh', zIndex: 999999 }}
-          onClick={closeLightbox}
-        >
-          {/* Top Bar: Title, Badge, Counter, Controls & Prominent Close Button */}
-          <div
-            className="w-full max-w-6xl flex items-center justify-between px-4 sm:px-8 py-3 bg-[#040714]/90 border border-white/10 backdrop-blur-xl z-20 gap-3 rounded-2xl shadow-2xl"
-            onClick={(e) => e.stopPropagation()}
+        <div className="pt-2 flex flex-wrap gap-3 reveal">
+          <button
+            type="button"
+            onClick={() => navigateTo('/contact')}
+            className="cta-primary px-6 py-2.5 text-xs cursor-pointer"
           >
-            <div className="flex items-center gap-2.5 min-w-0">
-              <span className="px-2.5 py-1 rounded-lg bg-violet-600/30 border border-violet-500/50 text-violet-300 text-xs font-mono font-bold flex-shrink-0">
-                {selectedImage.categoryBadge || 'GALLERY'}
-              </span>
-              <div className="flex flex-col min-w-0">
-                <h3 className="font-heading font-bold text-xs sm:text-sm md:text-base text-white truncate leading-tight">
-                  {currentTitle}
-                </h3>
-                <span className="font-mono text-[10.5px] text-slate-400 truncate">
-                  {hasMultiple ? `Photo ${activeImageIndex + 1} of ${selectedImage.galleryImages.length} · ` : ''}{selectedImage.organization || selectedImage.date}
-                </span>
-              </div>
-            </div>
+            <UiIcon name="mail" className="w-4 h-4" />
+            <span>Get in touch</span>
+            <UiIcon name="arrow-right" className="w-4 h-4" />
+          </button>
+          <button
+            type="button"
+            onClick={() => navigateTo('/achievements')}
+            className="cta-secondary px-6 py-2.5 text-xs cursor-pointer"
+          >
+            <UiIcon name="arrow-left" className="w-4 h-4" />
+            <span>Back to achievements</span>
+          </button>
+        </div>
+      </div>
 
-            {/* Controls */}
-            <div className="flex items-center gap-2 flex-shrink-0">
-              {/* Zoom In */}
-              <button
-                type="button"
-                onClick={() => setZoomLevel(prev => Math.min(prev + 0.25, 2.5))}
-                className="hidden sm:flex w-9 h-9 rounded-xl bg-white/5 hover:bg-white/15 text-slate-300 hover:text-white border border-white/10 items-center justify-center text-xs font-mono font-bold transition-all cursor-pointer"
-                title="Zoom In"
-              >
-                🔍+
-              </button>
-              {/* Zoom Out */}
-              <button
-                type="button"
-                onClick={() => setZoomLevel(prev => Math.max(prev - 0.25, 0.75))}
-                className="hidden sm:flex w-9 h-9 rounded-xl bg-white/5 hover:bg-white/15 text-slate-300 hover:text-white border border-white/10 items-center justify-center text-xs font-mono font-bold transition-all cursor-pointer"
-                title="Zoom Out"
-              >
-                🔍-
-              </button>
-              {/* Reset Zoom */}
-              {zoomLevel !== 1 && (
-                <button
-                  type="button"
-                  onClick={() => setZoomLevel(1)}
-                  className="hidden sm:flex px-2.5 h-9 rounded-xl bg-white/10 hover:bg-white/20 text-cyan-300 border border-cyan-400/30 items-center justify-center text-xs font-mono font-semibold transition-all cursor-pointer"
-                  title="Reset Zoom"
-                >
-                  {Math.round(zoomLevel * 100)}%
-                </button>
-              )}
-              {/* Download */}
-              <a
-                href={getDownloadImageSrc(currentUrl, selectedImage.downloadName)}
-                download={selectedImage.downloadName || `${selectedImage.id}.jpg`}
-                className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-violet-600/20 hover:bg-violet-600/40 text-violet-300 hover:text-white border border-violet-500/40 flex items-center justify-center text-xs font-bold transition-all cursor-pointer"
-                title="Download High-Resolution Image"
-                onClick={(e) => e.stopPropagation()}
-              >
-                📥
-              </a>
-              {/* Prominent Close Button */}
-              <button
-                type="button"
-                onClick={closeLightbox}
-                className="w-10 h-10 rounded-xl bg-red-500/25 hover:bg-red-600 text-red-200 hover:text-white border border-red-500/50 flex items-center justify-center text-lg font-extrabold transition-all hover:scale-105 active:scale-95 shadow-lg shadow-red-500/25 cursor-pointer"
-                title="Close Lightbox (ESC or click outside)"
-                aria-label="Close preview"
-              >
-                ✕
-              </button>
-            </div>
-          </div>
-
-          {/* Center Stage: Full Screen Image with Previous / Next Arrows */}
-          <div className="flex-1 w-full flex items-center justify-center p-2 sm:p-4 md:p-6 relative overflow-hidden">
-            
-            {/* Previous Image Button */}
-            <button
-              type="button"
-              onClick={(e) => {
-                e.stopPropagation();
-                handlePrev();
-              }}
-              className="absolute left-2 sm:left-6 md:left-8 z-30 w-11 h-11 sm:w-14 sm:h-14 rounded-full bg-black/75 hover:bg-violet-600 active:scale-95 border border-white/20 hover:border-violet-400 text-white font-bold text-xl sm:text-2xl flex items-center justify-center backdrop-blur-md shadow-2xl transition-all hover:scale-110 cursor-pointer"
-              title="Previous Image (← Left Arrow)"
-              aria-label="Previous image"
-            >
-              ‹
-            </button>
-
-            {/* Clickable Backdrop Area for Image */}
+      {/* ─── 5. FULL SCREEN LIGHTBOX MODAL ─── */}
+      {selectedImage && (
+        typeof ReactDOM !== 'undefined' && ReactDOM.createPortal ? ReactDOM.createPortal(
+          <div
+            id="gallery-lightbox-modal"
+            className="fixed inset-0 z-[999999] flex flex-col justify-between items-center bg-[#0A0C0E]/95 backdrop-blur-xl select-none p-3 sm:p-5"
+            style={{ position: 'fixed', top: 0, left: 0, right: 0, bottom: 0, width: '100vw', height: '100vh', zIndex: 999999 }}
+            onClick={closeLightbox}
+          >
             <div
-              className="max-h-[82vh] max-w-[96vw] flex items-center justify-center"
+              className="w-full max-w-6xl flex items-center justify-between px-4 sm:px-6 py-3 bg-[#101317] border border-hairline z-20 gap-3 rounded-xl"
               onClick={(e) => e.stopPropagation()}
             >
-              <img
-                src={currentUrl}
-                alt={currentTitle}
-                decoding="async"
-                style={{
-                  transform: `scale(${zoomLevel})`,
-                  transition: 'transform 0.2s ease-out',
-                  maxHeight: '80vh',
-                  maxWidth: '92vw'
-                }}
-                className="w-auto h-auto object-contain rounded-2xl shadow-[0_0_50px_rgba(0,0,0,0.9)] border border-white/15 select-none"
-              />
-            </div>
+              <div className="flex items-center gap-3 min-w-0">
+                <span className="px-2.5 py-0.5 rounded-[4px] bg-[#161A20] border border-hairline text-[#E8913C] text-xs font-mono shrink-0">
+                  {selectedImage.categoryBadge || 'Gallery'}
+                </span>
+                <div className="flex flex-col min-w-0">
+                  <h3 className="font-heading font-semibold text-xs sm:text-sm text-[#EDE7DC] truncate">
+                    {currentTitle}
+                  </h3>
+                  <span className="font-mono text-xs text-[#8A9196] truncate tabular-nums">
+                    {hasMultiple ? `Photo ${activeImageIndex + 1} of ${selectedImage.galleryImages.length} · ` : ''}{selectedImage.organization || selectedImage.date}
+                  </span>
+                </div>
+              </div>
 
-            {/* Next Image Button */}
-            <button
-              type="button"
-              onClick={(e) => {
-                e.stopPropagation();
-                handleNext();
-              }}
-              className="absolute right-2 sm:right-6 md:right-8 z-30 w-11 h-11 sm:w-14 sm:h-14 rounded-full bg-black/75 hover:bg-violet-600 active:scale-95 border border-white/20 hover:border-violet-400 text-white font-bold text-xl sm:text-2xl flex items-center justify-center backdrop-blur-md shadow-2xl transition-all hover:scale-110 cursor-pointer"
-              title="Next Image (→ Right Arrow)"
-              aria-label="Next image"
-            >
-              ›
-            </button>
-          </div>
-
-          {/* Bottom Bar: Sub-image Thumbnail Strip & Footer Metadata */}
-          <div
-            className="w-full max-w-6xl px-4 sm:px-8 py-3 bg-[#040714]/90 border border-white/10 backdrop-blur-xl flex flex-col sm:flex-row items-center justify-between gap-2.5 z-20 text-xs font-mono rounded-2xl shadow-2xl"
-            onClick={(e) => e.stopPropagation()}
-          >
-            {/* Sub-image Thumbnails if multi-photo */}
-            {hasMultiple ? (
-              <div className="flex items-center gap-2 overflow-x-auto max-w-full py-1">
-                {selectedImage.galleryImages.map((gImg, idx) => (
+              <div className="flex items-center gap-2 shrink-0">
+                <button
+                  type="button"
+                  onClick={() => setZoomLevel(prev => Math.min(prev + 0.25, 2.5))}
+                  className="hidden sm:flex w-9 h-9 rounded-[8px] bg-[#161A20] border border-hairline text-[#EDE7DC] hover:border-[#E8913C] items-center justify-center text-xs font-mono transition-colors cursor-pointer"
+                  title="Zoom in"
+                >
+                  +
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setZoomLevel(prev => Math.max(prev - 0.25, 0.75))}
+                  className="hidden sm:flex w-9 h-9 rounded-[8px] bg-[#161A20] border border-hairline text-[#EDE7DC] hover:border-[#E8913C] items-center justify-center text-xs font-mono transition-colors cursor-pointer"
+                  title="Zoom out"
+                >
+                  -
+                </button>
+                {zoomLevel !== 1 && (
                   <button
-                    key={idx}
                     type="button"
-                    onClick={() => {
-                      setActiveImageIndex(idx);
-                      setZoomLevel(1);
-                    }}
-                    className={`relative rounded-xl overflow-hidden border transition-all h-10 w-14 sm:h-11 sm:w-16 flex-shrink-0 cursor-pointer ${
-                      activeImageIndex === idx
-                        ? 'border-cyan-400 ring-2 ring-cyan-400/50 scale-105 opacity-100'
-                        : 'border-white/15 opacity-50 hover:opacity-100'
-                    }`}
-                    title={gImg.title}
+                    onClick={() => setZoomLevel(1)}
+                    className="hidden sm:flex px-2.5 h-9 rounded-[8px] bg-[#161A20] border border-hairline text-[#E8913C] items-center justify-center text-xs font-mono tabular-nums cursor-pointer"
+                    title="Reset zoom"
                   >
-                    <img src={getImageSrc(gImg.url)} alt={gImg.title} loading="lazy" decoding="async" className="w-full h-full object-cover" />
-                    <span className="absolute bottom-0 right-0.5 text-[8px] bg-black/80 px-1 rounded text-white font-bold">
-                      #{idx + 1}
-                    </span>
+                    {Math.round(zoomLevel * 100)}%
                   </button>
-                ))}
+                )}
+                <a
+                  href={getDownloadImageSrc(currentUrl, selectedImage.downloadName)}
+                  download={selectedImage.downloadName || `${selectedImage.id}.jpg`}
+                  className="w-9 h-9 rounded-[8px] bg-[#161A20] border border-hairline text-[#EDE7DC] hover:border-[#E8913C] flex items-center justify-center transition-colors cursor-pointer"
+                  title="Download image"
+                  onClick={(e) => e.stopPropagation()}
+                >
+                  <UiIcon name="download" className="w-4 h-4" />
+                </a>
+                <button
+                  type="button"
+                  onClick={closeLightbox}
+                  className="w-9 h-9 rounded-[8px] bg-[#161A20] border border-[#E8913C]/40 text-[#EDE7DC] hover:bg-[#E8913C] hover:text-[#0A0C0E] flex items-center justify-center transition-colors cursor-pointer"
+                  title="Close preview (ESC)"
+                  aria-label="Close preview"
+                >
+                  <UiIcon name="x" className="w-4 h-4" />
+                </button>
               </div>
-            ) : (
-              <div className="text-slate-300 text-[11px] sm:text-xs">
-                <span>🏆 {selectedImage.title}</span>
-              </div>
-            )}
-
-            {/* Navigation & Dismissal Hint */}
-            <div className="flex items-center gap-3 text-[11px] text-slate-400 flex-shrink-0">
-              <span className="hidden sm:inline">Use <strong className="text-white">←</strong> and <strong className="text-white">→</strong> keys to navigate</span>
-              <span className="hidden sm:inline">·</span>
-              <span>Press <strong className="text-white">ESC</strong> or click outside to close</span>
             </div>
-          </div>
-        </div>,
-        document.body
-      ) : null
-    )}
+
+            <div className="flex-1 w-full flex items-center justify-center p-2 sm:p-4 relative overflow-hidden">
+              <button
+                type="button"
+                onClick={(e) => {
+                  e.stopPropagation();
+                  handlePrev();
+                }}
+                className="absolute left-2 sm:left-6 z-30 w-10 h-10 rounded-[8px] bg-[#101317]/90 border border-hairline hover:border-[#E8913C] text-[#EDE7DC] flex items-center justify-center transition-colors cursor-pointer"
+                title="Previous image"
+                aria-label="Previous image"
+              >
+                <UiIcon name="arrow-left" className="w-4 h-4" />
+              </button>
+
+              <div
+                className="max-h-[82vh] max-w-[96vw] flex items-center justify-center"
+                onClick={(e) => e.stopPropagation()}
+              >
+                <img
+                  src={currentUrl}
+                  alt={currentTitle}
+                  decoding="async"
+                  style={{
+                    transform: `scale(${zoomLevel})`,
+                    transition: 'transform 0.2s ease-out',
+                    maxHeight: '80vh',
+                    maxWidth: '92vw'
+                  }}
+                  className="w-auto h-auto object-contain rounded-[8px] border border-hairline select-none"
+                />
+              </div>
+
+              <button
+                type="button"
+                onClick={(e) => {
+                  e.stopPropagation();
+                  handleNext();
+                }}
+                className="absolute right-2 sm:right-6 z-30 w-10 h-10 rounded-[8px] bg-[#101317]/90 border border-hairline hover:border-[#E8913C] text-[#EDE7DC] flex items-center justify-center transition-colors cursor-pointer"
+                title="Next image"
+                aria-label="Next image"
+              >
+                <UiIcon name="arrow-right" className="w-4 h-4" />
+              </button>
+            </div>
+
+            <div
+              className="w-full max-w-6xl px-4 sm:px-6 py-3 bg-[#101317] border border-hairline flex flex-col sm:flex-row items-center justify-between gap-2.5 z-20 text-xs font-mono rounded-xl"
+              onClick={(e) => e.stopPropagation()}
+            >
+              {hasMultiple ? (
+                <div className="flex items-center gap-2 overflow-x-auto max-w-full py-1">
+                  {selectedImage.galleryImages.map((gImg, idx) => (
+                    <button
+                      key={idx}
+                      type="button"
+                      onClick={() => {
+                        setActiveImageIndex(idx);
+                        setZoomLevel(1);
+                      }}
+                      className={`relative rounded-[6px] overflow-hidden border h-10 w-14 flex-shrink-0 cursor-pointer transition-opacity ${
+                        activeImageIndex === idx
+                          ? 'border-[#E8913C] opacity-100'
+                          : 'border-hairline opacity-55 hover:opacity-100'
+                      }`}
+                      title={gImg.title}
+                    >
+                      <img src={getImageSrc(gImg.url)} alt={gImg.title} loading="lazy" decoding="async" className="w-full h-full object-cover" />
+                    </button>
+                  ))}
+                </div>
+              ) : (
+                <div className="text-[#EDE7DC] text-xs truncate">
+                  {selectedImage.title}
+                </div>
+              )}
+
+              <div className="flex items-center gap-3 text-xs text-[#8A9196] shrink-0">
+                <span className="hidden sm:inline">Arrow keys to navigate · ESC to close</span>
+                <span className="sm:hidden">ESC or tap outside to close</span>
+              </div>
+            </div>
+          </div>,
+          document.body
+        ) : null
+      )}
     </>
   );
 }
@@ -5685,6 +6046,7 @@ function GalleryPage({ navigateTo }) {
    ═══════════════════════════════════════════════════════════════════ */
 function ContactPage({ navigateTo }) {
   const [contactSubmitted, setContactSubmitted] = useState(false);
+  const [contactDeliveryProvider, setContactDeliveryProvider] = useState('');
   const [contactForm, setContactForm] = useState({ name: '', email: '', message: '', subject: '' });
   const [contactSending, setContactSending] = useState(false);
   const [contactError, setContactError] = useState('');
@@ -5695,94 +6057,124 @@ function ContactPage({ navigateTo }) {
 
     setContactSending(true);
     setContactError('');
+    setContactDeliveryProvider('');
 
     try {
-      const res = await fetch('https://formsubmit.co/ajax/mohitmundke20@gmail.com', {
+      const res = await fetch('/api/contact', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
           Accept: 'application/json'
         },
         body: JSON.stringify({
-          _subject: `⚡ Portfolio Contact from ${contactForm.name}`,
-          _template: 'table',
-          'Sender Name': contactForm.name,
-          'Sender Email': contactForm.email,
-          Subject: contactForm.subject || 'Portfolio Inquiry',
-          Message: contactForm.message
+          name: contactForm.name,
+          email: contactForm.email,
+          subject: contactForm.subject || 'Portfolio Inquiry',
+          message: contactForm.message
         })
       });
 
-      if (res.ok) {
+      const data = await res.json().catch(() => null);
+      if (res.ok && data && data.ok === true) {
         setContactSending(false);
+        setContactDeliveryProvider(data.provider || 'direct-api');
         setContactSubmitted(true);
         setContactForm({ name: '', email: '', message: '', subject: '' });
       } else {
-        throw new Error('FormSubmit network error');
+        setContactSending(false);
+        setContactError(
+          (data && data.message) ||
+          `Unable to send automatically. Configure GMAIL_APP_PASSWORD in .env or email ${personalInfo.email}.`
+        );
       }
     } catch (err) {
       console.error('Email submission error:', err);
-      const subject = encodeURIComponent(contactForm.subject || `Portfolio Contact from ${contactForm.name}`);
-      const body = encodeURIComponent(`Name: ${contactForm.name}\nEmail: ${contactForm.email}\n\nMessage:\n${contactForm.message}`);
-      window.location.href = `mailto:mohitmundke20@gmail.com?subject=${subject}&body=${body}`;
       setContactSending(false);
-      setContactSubmitted(true);
+      setContactError(`Network error reaching /api/contact. Email ${personalInfo.email} directly.`);
     }
   };
 
   return (
-    <div className="page-container max-w-6xl mx-auto px-4 py-10 space-y-16">
-      <div className="text-center reveal">
-        <div className="flex items-center justify-center gap-3 mb-2">
-          <span className="h-[1px] w-8 bg-gradient-to-r from-transparent to-violet-500/60" />
-          <span className="font-mono text-xs uppercase tracking-[0.25em] text-violet-400 font-semibold">
-            — GET IN TOUCH —
-          </span>
-          <span className="h-[1px] w-8 bg-gradient-to-l from-transparent to-violet-500/60" />
-        </div>
-        <h1 className="font-heading font-extrabold text-3xl sm:text-5xl text-white tracking-tight mt-2">
-          Let&apos;s <span className="gradient-text">build something meaningful.</span>
+    <div className="page-container max-w-6xl mx-auto px-4 py-12 space-y-14">
+      <div className="border-b border-hairline pb-8 reveal">
+        <span className="label-mono label-amber block mb-2">Get in touch</span>
+        <h1 className="font-heading font-semibold text-3xl sm:text-5xl text-[#EDE7DC] tracking-tight">
+          Start a conversation
         </h1>
-        <p className="text-slate-400 text-sm sm:text-base max-w-2xl mx-auto mt-3 leading-relaxed">
-          Open to opportunities, collaborations, innovative ideas, and meaningful conversations. Reach out directly through the form or via email and WhatsApp.
+        <p className="text-[#9EA5A8] text-sm sm:text-base max-w-2xl mt-3 leading-relaxed">
+          Open to software engineering internships, AI product development, and campus developer collaborations. Reach out using the form or direct contact links below.
         </p>
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
-        <div className="lg:col-span-5 glass-card p-6 sm:p-8 rounded-3xl flex flex-col justify-between">
+        <div className="lg:col-span-5 glass-card p-6 sm:p-8 flex flex-col justify-between gap-6">
           <div>
-            <span className="status-badge mb-4"><span className="status-dot" /> Open to Opportunities</span>
-            
-            <h3 className="font-heading font-bold text-xl text-white mb-2 mt-3">Open For</h3>
-            <p className="text-xs text-slate-400 mb-4">I&apos;m always excited to explore and connect regarding:</p>
-            
-            <ul className="space-y-2.5 text-xs text-slate-300 mb-6 font-medium">
-              <li className="flex items-center gap-2"><span className="text-violet-400 font-bold">✦</span> Software Engineering &amp; Full-Stack Projects</li>
-              <li className="flex items-center gap-2"><span className="text-blue-400 font-bold">✦</span> AI &amp; Data Science Collaborations</li>
-              <li className="flex items-center gap-2"><span className="text-cyan-400 font-bold">✦</span> Student Tech Community Initiatives &amp; Workshops</li>
-              <li className="flex items-center gap-2"><span className="text-emerald-400 font-bold">✦</span> Innovation, Hackathons &amp; Product Ideation</li>
+            <span className="inline-flex items-center gap-2 px-2.5 py-1 rounded-[4px] bg-[#161A20] border border-[#5FA6AE]/40 text-[#5FA6AE] text-xs font-mono mb-4">
+              <span className="w-1.5 h-1.5 rounded-full bg-[#5FA6AE]" aria-hidden="true" />
+              <span>Open to opportunities</span>
+            </span>
+
+            <h2 className="font-heading font-semibold text-xl text-[#EDE7DC] mb-2">Available for</h2>
+            <p className="text-xs text-[#9EA5A8] mb-4">Areas where we can collaborate:</p>
+
+            <ul className="space-y-3 text-xs sm:text-sm text-[#EDE7DC]/90">
+              <li className="flex items-center gap-2.5">
+                <UiIcon name="code" className="w-4 h-4 text-[#E8913C]" />
+                <span>Software engineering &amp; full-stack internships</span>
+              </li>
+              <li className="flex items-center gap-2.5">
+                <UiIcon name="cpu" className="w-4 h-4 text-[#5FA6AE]" />
+                <span>AI &amp; Data Science engineering projects</span>
+              </li>
+              <li className="flex items-center gap-2.5">
+                <UiIcon name="users" className="w-4 h-4 text-[#E8913C]" />
+                <span>Campus developer workshops &amp; talks</span>
+              </li>
+              <li className="flex items-center gap-2.5">
+                <UiIcon name="target" className="w-4 h-4 text-[#5FA6AE]" />
+                <span>Hackathons &amp; technical product sprints</span>
+              </li>
             </ul>
           </div>
 
-          <div className="space-y-3 pt-4 border-t border-white/10 text-xs text-slate-400 font-mono">
-            <p>📧 <strong className="text-white">Email:</strong> <a href={`mailto:${personalInfo.email}`} className="text-violet-400 hover:underline">{personalInfo.email}</a></p>
-            <p>📱 <strong className="text-white">Phone:</strong> <a href={`tel:${personalInfo.phone}`} className="text-violet-400 hover:underline">{personalInfo.phone}</a></p>
-            <p>💬 <strong className="text-white">WhatsApp:</strong> <a href={personalInfo.social.whatsapp} target="_blank" rel="noopener noreferrer" className="text-emerald-400 hover:underline">Chat on WhatsApp ↗</a></p>
-            <p>📍 <strong className="text-white">Location:</strong> {personalInfo.location}</p>
+          <div className="space-y-3 pt-5 border-t border-hairline text-xs font-mono">
+            <div className="flex items-center gap-2.5 text-[#9EA5A8]">
+              <UiIcon name="mail" className="w-4 h-4 text-[#E8913C]" />
+              <a href={`mailto:${personalInfo.email}`} className="text-[#EDE7DC] hover:text-[#E8913C] transition-colors">{personalInfo.email}</a>
+            </div>
+            <div className="flex items-center gap-2.5 text-[#9EA5A8]">
+              <UiIcon name="phone" className="w-4 h-4 text-[#E8913C]" />
+              <a href={`tel:${personalInfo.phone}`} className="text-[#EDE7DC] hover:text-[#E8913C] transition-colors tabular-nums">{personalInfo.phone}</a>
+            </div>
+            <div className="flex items-center gap-2.5 text-[#9EA5A8]">
+              <UiIcon name="message" className="w-4 h-4 text-[#5FA6AE]" />
+              <a href={personalInfo.social.whatsapp} target="_blank" rel="noopener noreferrer" className="text-[#5FA6AE] hover:underline inline-flex items-center gap-1">
+                <span>Chat on WhatsApp</span>
+                <UiIcon name="arrow-up-right" className="w-3.5 h-3.5" />
+              </a>
+            </div>
+            <div className="flex items-center gap-2.5 text-[#9EA5A8]">
+              <UiIcon name="map-pin" className="w-4 h-4 text-[#8A9196]" />
+              <span className="text-[#EDE7DC]">{personalInfo.location}</span>
+            </div>
           </div>
         </div>
 
-        <div className="lg:col-span-7 glass-card p-6 sm:p-8 rounded-3xl">
+        <div className="lg:col-span-7 glass-card p-6 sm:p-8">
           {contactSubmitted ? (
-            <div className="text-center py-12">
-              <span className="text-4xl">✉️</span>
-              <h3 className="font-heading font-bold text-xl text-white mt-3">Message Sent!</h3>
-              <p className="text-xs text-slate-400 mt-1 mb-4">
-                Thanks for reaching out! Your message has been forwarded to <strong>mohitmundke20@gmail.com</strong>. I&apos;ll get back to you shortly.
+            <div className="text-center py-12 space-y-3">
+              <div className="w-12 h-12 rounded-[8px] bg-[#161A20] border border-[#5FA6AE]/40 text-[#5FA6AE] flex items-center justify-center mx-auto">
+                <UiIcon name="check" className="w-5 h-5" />
+              </div>
+              <h2 className="font-heading font-semibold text-xl text-[#EDE7DC]">Message sent</h2>
+              <p className="text-xs text-[#9EA5A8] max-w-sm mx-auto leading-relaxed">
+                Your message was delivered directly to <strong className="font-medium text-[#EDE7DC]">{personalInfo.email}</strong>
+                {contactDeliveryProvider ? ` (${contactDeliveryProvider})` : ''}. Thank you for reaching out.
               </p>
               <button
+                type="button"
                 onClick={() => setContactSubmitted(false)}
-                className="text-xs font-mono text-violet-400 hover:underline"
+                className="text-xs font-mono text-[#E8913C] hover:underline cursor-pointer pt-2"
               >
                 Send another message
               </button>
@@ -5791,62 +6183,65 @@ function ContactPage({ navigateTo }) {
             <form onSubmit={handleContactSubmit} className="space-y-4 text-xs">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
-                  <label className="block text-slate-300 font-mono text-[10px] uppercase tracking-widest mb-1.5">Your Name *</label>
+                  <label className="block text-[#9EA5A8] font-mono text-xs mb-1.5">Your name</label>
                   <input
                     type="text"
                     required
-                    placeholder="Recruiter or Collaborator"
+                    placeholder="Recruiter or collaborator"
                     value={contactForm.name}
                     onChange={(e) => setContactForm({ ...contactForm, name: e.target.value })}
-                    className="contact-input w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-white placeholder-slate-600 text-xs"
+                    className="w-full px-3.5 py-2.5 rounded-[8px] bg-[#0A0C0E] border border-hairline text-[#EDE7DC] placeholder-[#8A9196] text-xs focus:outline-none focus:border-[#E8913C]"
                   />
                 </div>
                 <div>
-                  <label className="block text-slate-300 font-mono text-[10px] uppercase tracking-widest mb-1.5">Your Email *</label>
+                  <label className="block text-[#9EA5A8] font-mono text-xs mb-1.5">Your email</label>
                   <input
                     type="email"
                     required
                     placeholder="collaborator@company.com"
                     value={contactForm.email}
                     onChange={(e) => setContactForm({ ...contactForm, email: e.target.value })}
-                    className="contact-input w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-white placeholder-slate-600 text-xs"
+                    className="w-full px-3.5 py-2.5 rounded-[8px] bg-[#0A0C0E] border border-hairline text-[#EDE7DC] placeholder-[#8A9196] text-xs focus:outline-none focus:border-[#E8913C]"
                   />
                 </div>
               </div>
 
               <div>
-                <label className="block text-slate-300 font-mono text-[10px] uppercase tracking-widest mb-1.5">Subject</label>
+                <label className="block text-[#9EA5A8] font-mono text-xs mb-1.5">Subject</label>
                 <input
                   type="text"
-                  placeholder="Internship opportunity / Collaboration / Quick chat"
+                  placeholder="Internship opportunity / Collaboration / Inquiry"
                   value={contactForm.subject}
                   onChange={(e) => setContactForm({ ...contactForm, subject: e.target.value })}
-                  className="contact-input w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-white placeholder-slate-600 text-xs"
+                  className="w-full px-3.5 py-2.5 rounded-[8px] bg-[#0A0C0E] border border-hairline text-[#EDE7DC] placeholder-[#8A9196] text-xs focus:outline-none focus:border-[#E8913C]"
                 />
               </div>
 
               <div>
-                <label className="block text-slate-300 font-mono text-[10px] uppercase tracking-widest mb-1.5">Message *</label>
+                <label className="block text-[#9EA5A8] font-mono text-xs mb-1.5">Message</label>
                 <textarea
                   rows="4"
                   required
-                  placeholder="Hi Mohit, let's discuss an engineering opportunity or collaboration..."
+                  placeholder="Share role details, project context, or preferred meeting times..."
                   value={contactForm.message}
                   onChange={(e) => setContactForm({ ...contactForm, message: e.target.value })}
-                  className="contact-input w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-white placeholder-slate-600 text-xs"
+                  className="w-full px-3.5 py-2.5 rounded-[8px] bg-[#0A0C0E] border border-hairline text-[#EDE7DC] placeholder-[#8A9196] text-xs focus:outline-none focus:border-[#E8913C]"
                 />
               </div>
 
               {contactError && (
-                <p className="text-red-400 text-xs font-mono text-center py-1">{contactError}</p>
+                <div className="p-3.5 rounded-[8px] bg-[#161A20] border border-[#E8913C]/40">
+                  <p className="text-[#E8913C] text-xs font-mono leading-relaxed">{contactError}</p>
+                </div>
               )}
 
               <button
                 type="submit"
                 disabled={contactSending}
-                className="cta-primary w-full py-3.5 rounded-xl font-bold text-xs text-white disabled:opacity-60 disabled:cursor-not-allowed shadow-xl shadow-violet-600/30"
+                className="cta-primary w-full py-3 text-xs disabled:opacity-60 disabled:cursor-not-allowed cursor-pointer"
               >
-                {contactSending ? '⏳ Sending Message...' : 'Send Message ✦'}
+                <span>{contactSending ? 'Sending message...' : 'Send message'}</span>
+                {!contactSending && <UiIcon name="arrow-right" className="w-4 h-4" />}
               </button>
             </form>
           )}
@@ -5861,19 +6256,24 @@ function ContactPage({ navigateTo }) {
    ═══════════════════════════════════════════════════════════════════ */
 function RecruiterPage({ navigateTo }) {
   return (
-    <div className="page-container max-w-5xl mx-auto px-4 py-8 space-y-8">
-      <div className="glass-card p-6 sm:p-8 rounded-3xl border-amber-500/30 bg-gradient-to-r from-amber-500/10 via-violet-900/15 to-transparent">
+    <div className="page-container max-w-5xl mx-auto px-4 py-10 space-y-8">
+      <div className="glass-card p-6 sm:p-8 border-[#E8913C]/35">
         <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
           <div>
-            <div className="flex items-center gap-2 mb-2">
-              <span className="status-badge"><span className="status-dot" /> Open to Internships &amp; Roles</span>
-              <span className="font-mono text-xs px-2.5 py-0.5 rounded-full bg-amber-400/20 text-amber-300 font-bold">RECRUITER VIEW</span>
+            <div className="flex flex-wrap items-center gap-2 mb-2.5">
+              <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-[4px] bg-[#161A20] border border-[#5FA6AE]/40 text-[#5FA6AE] text-xs font-mono">
+                <span className="w-1.5 h-1.5 rounded-full bg-[#5FA6AE]" aria-hidden="true" />
+                <span>Open to internships &amp; roles</span>
+              </span>
+              <span className="font-mono text-xs px-2.5 py-0.5 rounded-[4px] bg-[#161A20] border border-[#E8913C]/40 text-[#E8913C]">
+                Recruiter view
+              </span>
             </div>
-            <h1 className="font-heading font-extrabold text-2xl sm:text-3xl text-white">
-              Mohit Mundke — Executive Candidate Overview
+            <h1 className="font-heading font-semibold text-2xl sm:text-3xl text-[#EDE7DC]">
+              Mohit Mundke — Candidate summary
             </h1>
-            <p className="text-xs sm:text-sm text-slate-300 mt-1 max-w-2xl">
-              AI &amp; Data Science Student @ DYPCOEI Pune · Google Student Ambassador · AWS Student Builder Group Leader (AY 2026-27).
+            <p className="text-xs sm:text-sm text-[#9EA5A8] mt-1 max-w-2xl">
+              AI &amp; Data Science Student at DYPCOEI Pune · Google Student Ambassador · AWS Student Builder Group Leader (AY 2026–27).
             </p>
           </div>
           <div className="flex flex-wrap gap-2.5">
@@ -5881,129 +6281,139 @@ function RecruiterPage({ navigateTo }) {
               href={getResumePdfSrc()}
               target="_blank"
               download="Mohit-Mundke-Resume.pdf"
-              className="cta-primary px-5 py-2.5 rounded-xl text-xs font-bold"
+              className="cta-primary px-4 py-2 text-xs"
             >
-              📄 Download Resume (PDF)
+              <UiIcon name="file" className="w-4 h-4" />
+              <span>Resume (PDF)</span>
             </a>
             <button
+              type="button"
               onClick={() => navigateTo('/aws-journey')}
-              className="cta-aws px-4 py-2.5 rounded-xl text-xs font-bold shadow-md shadow-[#FF9900]/20 flex items-center gap-1.5"
+              className="cta-aws px-4 py-2 text-xs cursor-pointer"
             >
               <AwsLogo className="w-4 h-4" />
-              <span>AWS Journey</span>
+              <span>AWS journey</span>
             </button>
             <button
+              type="button"
               onClick={() => navigateTo('/')}
-              className="px-4 py-2.5 rounded-xl bg-white/5 border border-white/10 text-xs font-medium text-slate-300 hover:text-white"
+              className="cta-secondary px-4 py-2 text-xs cursor-pointer"
             >
-              Exit Recruiter View ✕
+              <span>Exit recruiter view</span>
+              <UiIcon name="x" className="w-4 h-4" />
             </button>
           </div>
         </div>
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-        <div className="glass-card p-6 rounded-2xl flex flex-col justify-between">
+        <div className="glass-card p-6 flex flex-col justify-between gap-4">
           <div>
-            <h3 className="font-heading font-bold text-base text-white mb-3">Contact &amp; Details</h3>
-            <div className="space-y-2.5 text-xs text-slate-300 font-mono">
-              <p>📍 <strong className="text-white">Location:</strong> {personalInfo.location}</p>
-              <p>📧 <strong className="text-white">Email:</strong> <a href={`mailto:${personalInfo.email}`} className="text-violet-400 hover:underline">{personalInfo.email}</a></p>
-              <p>📱 <strong className="text-white">Phone:</strong> <a href={`tel:${personalInfo.phone}`} className="text-violet-400 hover:underline">{personalInfo.phone}</a></p>
-              <p>🎓 <strong className="text-white">Program:</strong> B.Tech CSE (AI &amp; DS)</p>
-              <p>🏛️ <strong className="text-white">College:</strong> DYPCOEI, Pune (2025–29)</p>
-              <p className="flex items-center gap-1.5"><AwsLogo className="w-3.5 h-3.5 shrink-0" /><span><strong className="text-white">Leadership:</strong> AWS SBG Leader AY 26-27</span></p>
-              <p>🗣️ <strong className="text-white">Languages:</strong> English, Hindi, Marathi</p>
+            <h2 className="font-heading font-semibold text-base text-[#EDE7DC] mb-4">Contact &amp; details</h2>
+            <div className="space-y-3 text-xs text-[#9EA5A8] font-mono">
+              <p className="flex items-center gap-2"><UiIcon name="map-pin" className="w-4 h-4 text-[#8A9196]" /><span>{personalInfo.location}</span></p>
+              <p className="flex items-center gap-2"><UiIcon name="mail" className="w-4 h-4 text-[#E8913C]" /><a href={`mailto:${personalInfo.email}`} className="text-[#EDE7DC] hover:text-[#E8913C] break-all">{personalInfo.email}</a></p>
+              <p className="flex items-center gap-2"><UiIcon name="phone" className="w-4 h-4 text-[#E8913C]" /><a href={`tel:${personalInfo.phone}`} className="text-[#EDE7DC] hover:text-[#E8913C] tabular-nums">{personalInfo.phone}</a></p>
+              <p className="flex items-center gap-2"><UiIcon name="graduation" className="w-4 h-4 text-[#5FA6AE]" /><span>B.Tech CSE (AI &amp; DS)</span></p>
+              <p className="flex items-center gap-2"><UiIcon name="building" className="w-4 h-4 text-[#8A9196]" /><span>DYPCOEI, Pune (2025–29)</span></p>
+              <p className="flex items-center gap-2"><AwsLogo className="w-4 h-4 shrink-0" /><span>AWS SBG Leader AY 26–27</span></p>
+              <p className="flex items-center gap-2"><UiIcon name="globe" className="w-4 h-4 text-[#8A9196]" /><span>English, Hindi, Marathi</span></p>
             </div>
           </div>
-          <div className="pt-4 mt-4 border-t border-white/10 flex gap-2">
-            <a href={personalInfo.social.linkedin} target="_blank" rel="noopener noreferrer" className="flex-1 py-2 text-center rounded-lg bg-white/5 border border-white/10 text-xs text-blue-400 hover:bg-white/10">LinkedIn</a>
-            <a href={personalInfo.social.github} target="_blank" rel="noopener noreferrer" className="flex-1 py-2 text-center rounded-lg bg-white/5 border border-white/10 text-xs text-slate-300 hover:bg-white/10">GitHub</a>
+          <div className="pt-4 border-t border-hairline flex gap-2">
+            <a href={personalInfo.social.linkedin} target="_blank" rel="noopener noreferrer" className="flex-1 py-2 text-center rounded-[8px] bg-[#161A20] border border-hairline text-xs text-[#EDE7DC] hover:border-[#E8913C]">LinkedIn</a>
+            <a href={personalInfo.social.github} target="_blank" rel="noopener noreferrer" className="flex-1 py-2 text-center rounded-[8px] bg-[#161A20] border border-hairline text-xs text-[#EDE7DC] hover:border-[#E8913C]">GitHub</a>
           </div>
         </div>
 
-        <div className="md:col-span-2 glass-card p-6 rounded-2xl">
-          <h3 className="font-heading font-bold text-base text-white mb-4">Core Technical Matrix</h3>
+        <div className="md:col-span-2 glass-card p-6">
+          <h2 className="font-heading font-semibold text-base text-[#EDE7DC] mb-4">Core technical matrix</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
-            <div className="p-3.5 rounded-xl bg-white/5 border border-white/5">
-              <p className="font-mono font-bold text-violet-400 mb-1.5 uppercase">Frontend &amp; Full-Stack</p>
-              <p className="text-slate-300">React, JavaScript (ES6+), Tailwind CSS, HTML5, CSS3, REST APIs, Component Lifecycle</p>
+            <div className="p-4 rounded-[8px] bg-[#161A20] border border-hairline">
+              <p className="font-mono font-medium text-[#E8913C] mb-1.5">Frontend &amp; full-stack</p>
+              <p className="text-[#9EA5A8]">React, JavaScript (ES6+), Tailwind CSS, HTML5, CSS3, REST APIs</p>
             </div>
-            <div className="p-3.5 rounded-xl bg-white/5 border border-white/5">
-              <p className="font-mono font-bold text-blue-400 mb-1.5 uppercase">AI &amp; Data Science</p>
-              <p className="text-slate-300">Python, Google Gemini AI, SQL, Pandas, NumPy, Data Analysis, Machine Learning Foundations</p>
+            <div className="p-4 rounded-[8px] bg-[#161A20] border border-hairline">
+              <p className="font-mono font-medium text-[#5FA6AE] mb-1.5">AI &amp; Data Science</p>
+              <p className="text-[#9EA5A8]">Python, Google Gemini AI, SQL, Pandas, NumPy, ML foundations</p>
             </div>
-            <div className="p-3.5 rounded-xl bg-white/5 border border-amber-500/20 bg-amber-500/5">
-              <p className="font-mono font-bold text-amber-400 mb-1.5 uppercase">Cloud &amp; AWS Core</p>
-              <p className="text-slate-300">Amazon EC2, S3, IAM, Cloud Architecture Foundations, AWS Academy, Serverless Basics</p>
+            <div className="p-4 rounded-[8px] bg-[#161A20] border border-[#E8913C]/35">
+              <p className="font-mono font-medium text-[#E8913C] mb-1.5">Cloud &amp; AWS core</p>
+              <p className="text-[#9EA5A8]">Amazon EC2, S3, IAM, Cloud Architecture Foundations, Serverless basics</p>
             </div>
-            <div className="p-3.5 rounded-xl bg-white/5 border border-white/5">
-              <p className="font-mono font-bold text-cyan-400 mb-1.5 uppercase">Verified Credentials</p>
-              <p className="text-slate-300">AWS Machine Learning &amp; AI, Google Cybersecurity, Google Data Analytics, GSA Silver Badge (The Navigator)</p>
+            <div className="p-4 rounded-[8px] bg-[#161A20] border border-hairline">
+              <p className="font-mono font-medium text-[#5FA6AE] mb-1.5">Verified credentials</p>
+              <p className="text-[#9EA5A8]">AWS ML &amp; AI, Google Cybersecurity, Google Data Analytics, GSA Silver Badge (The Navigator)</p>
             </div>
-            <div className="sm:col-span-2 p-3.5 rounded-xl bg-white/5 border border-white/5">
-              <p className="font-mono font-bold text-emerald-400 mb-1.5 uppercase">Leadership &amp; Community Building</p>
-              <p className="text-slate-300">Student Builder Group Leader (AWS SBG DYPCOEI), Google Ambassador, Campus Tech Advocacy, Mentoring</p>
+            <div className="sm:col-span-2 p-4 rounded-[8px] bg-[#161A20] border border-hairline">
+              <p className="font-mono font-medium text-[#EDE7DC] mb-1.5">Leadership &amp; community building</p>
+              <p className="text-[#9EA5A8]">Student Builder Group Leader (AWS SBG DYPCOEI), Google Student Ambassador, Peer Mentoring</p>
             </div>
           </div>
 
-          <h4 className="font-heading font-bold text-sm text-white mt-6 mb-3">Key Experience Highlights</h4>
+          <h3 className="font-heading font-semibold text-sm text-[#EDE7DC] mt-6 mb-3">Key experience highlights</h3>
           <div className="space-y-3 text-xs">
-            <div className="p-3 rounded-xl bg-amber-500/10 border border-amber-500/25 flex justify-between items-start">
+            <div className="p-4 rounded-[8px] bg-[#161A20] border border-[#E8913C]/35 flex flex-wrap justify-between items-start gap-2">
               <div>
-                <p className="font-bold text-white flex items-center gap-1.5">
+                <p className="font-medium text-[#EDE7DC] inline-flex items-center gap-2">
                   <AwsLogo className="w-4 h-4 inline-block" />
                   <span>Student Builder Group Leader</span>
-                  <span className="text-[10px] text-amber-400 font-mono">✦ AY 2026-27</span>
                 </p>
-                <p className="text-amber-300/80">AWS Student Builder Group, DYPCOEI · May 2026 – Present</p>
-                <p className="text-slate-300 mt-1">Founding leadership mandate, coordinating 5 division heads, designing cloud workshops &amp; hackathons.</p>
+                <p className="text-[#E8913C] mt-0.5">AWS Student Builder Group, DYPCOEI · AY 2026–27</p>
+                <p className="text-[#9EA5A8] mt-1">Directing chapter operations across 5 divisions, faculty liaison, and campus workshops.</p>
                 <button
+                  type="button"
                   onClick={() => navigateTo('/aws-journey')}
-                  className="mt-2 text-amber-300 hover:text-white font-mono text-[11px] font-bold inline-flex items-center gap-1"
+                  className="mt-2 text-[#E8913C] hover:text-[#EDE7DC] font-mono text-xs inline-flex items-center gap-1.5 cursor-pointer"
                 >
-                  <span>Explore Dedicated AWS Journey Page →</span>
+                  <span>Explore AWS journey</span>
+                  <UiIcon name="arrow-right" className="w-3.5 h-3.5" />
                 </button>
               </div>
-              <span className="font-mono text-[10px] px-2 py-0.5 rounded bg-amber-400/20 text-amber-300 font-bold">AWS Leader</span>
+              <span className="font-mono text-xs px-2 py-0.5 rounded-[4px] bg-[#101317] border border-[#E8913C]/40 text-[#E8913C]">AWS Leader</span>
             </div>
-            <div className="p-3 rounded-xl bg-white/5 border border-white/5 flex justify-between items-start">
+            <div className="p-4 rounded-[8px] bg-[#161A20] border border-hairline flex flex-wrap justify-between items-start gap-2">
               <div>
-                <p className="font-bold text-white">Google Student Ambassador (GID: 5314)</p>
-                <p className="text-slate-400">Google · May 2026 – Present</p>
-                <p className="text-slate-300 mt-1">Leading AI workshops on Gemini, executing campus developer initiatives.</p>
+                <p className="font-medium text-[#EDE7DC]">Google Student Ambassador (GID: 5314)</p>
+                <p className="text-[#9EA5A8]">Google · May 2026 – Present</p>
+                <p className="text-[#9EA5A8] mt-1">Conducting campus sessions on Google Gemini AI and developer tooling.</p>
               </div>
-              <span className="font-mono text-[10px] px-2 py-0.5 rounded bg-blue-400/15 text-blue-300 font-bold">Google GSA</span>
+              <span className="font-mono text-xs px-2 py-0.5 rounded-[4px] bg-[#101317] border border-hairline text-[#5FA6AE]">Google GSA</span>
             </div>
-            <div className="p-3 rounded-xl bg-white/5 border border-white/5 flex justify-between items-start">
+            <div className="p-4 rounded-[8px] bg-[#161A20] border border-hairline flex flex-wrap justify-between items-start gap-2">
               <div>
-                <p className="font-bold text-white">Full Stack Development Intern</p>
-                <p className="text-slate-400">Thiranex</p>
-                <p className="text-slate-300 mt-1">Hands-on frontend and backend tasks, applied debugging, component architecture.</p>
+                <p className="font-medium text-[#EDE7DC]">Full Stack Development Intern</p>
+                <p className="text-[#9EA5A8]">Thiranex · 11 Aug – 10 Sept 2026</p>
+                <p className="text-[#9EA5A8] mt-1">Frontend component delivery, REST API workflows, and production debugging.</p>
               </div>
-              <span className="font-mono text-[10px] px-2 py-0.5 rounded bg-cyan-400/15 text-cyan-300 font-bold">Internship</span>
+              <span className="font-mono text-xs px-2 py-0.5 rounded-[4px] bg-[#101317] border border-hairline text-[#EDE7DC]">Internship</span>
             </div>
           </div>
         </div>
       </div>
 
-      <div className="glass-card p-6 sm:p-8 rounded-3xl border-violet-500/30 text-center">
-        <h3 className="font-heading font-extrabold text-xl text-white mb-2">Interested in working with Mohit?</h3>
-        <p className="text-slate-400 text-xs sm:text-sm max-w-lg mx-auto mb-6">
-          Open to software engineering internships, AI/ML exploration roles, and high-impact developer collaborations.
-        </p>
-        <div className="flex flex-wrap justify-center gap-3">
+      <div className="glass-card p-6 sm:p-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+        <div>
+          <h2 className="font-heading font-semibold text-lg text-[#EDE7DC] mb-1">Interested in working together</h2>
+          <p className="text-[#9EA5A8] text-xs sm:text-sm">
+            Open to software engineering internships, AI application building, and developer collaborations.
+          </p>
+        </div>
+        <div className="flex flex-wrap gap-3 shrink-0">
           <button
+            type="button"
             onClick={() => navigateTo('/contact')}
-            className="cta-primary px-6 py-3 rounded-xl text-xs font-bold shadow-lg shadow-violet-600/30"
+            className="cta-primary px-5 py-2.5 text-xs cursor-pointer"
           >
-            Send Direct Message →
+            <span>Send direct message</span>
+            <UiIcon name="arrow-right" className="w-4 h-4" />
           </button>
           <a
             href={`mailto:${personalInfo.email}`}
-            className="cta-secondary px-6 py-3 rounded-xl text-xs font-semibold"
+            className="cta-secondary px-5 py-2.5 text-xs"
           >
-            Email Directly ✉️
+            <UiIcon name="mail" className="w-4 h-4" />
+            <span>Email directly</span>
           </a>
         </div>
       </div>
@@ -6068,55 +6478,58 @@ function App() {
     setAiInput('');
 
     setTimeout(() => {
-      let reply = "Mohit is an AI & Data Science engineering student at DYPCOEI Pune, Google Student Ambassador (GID: 5314), and AWS Student Builder Group Leader (AY 2026-27). Reach out at mohitmundke20@gmail.com!";
+      let reply = "Mohit is an AI & Data Science engineering student at DYPCOEI Pune, Google Student Ambassador (GID: 5314), and AWS Student Builder Group Leader (AY 2026-27). Contact: mohitmundke20@gmail.com";
 
       if (q.includes('aws') || q.includes('cloud') || q.includes('builder') || q.includes('sbg') || q.includes('suraj') || q.includes('banait') || q.includes('dhavale') || q.includes('thorve')) {
-        reply = 
-          "Mohit is the **Student Builder Group Leader** of the **AWS Student Builder Group at DYPCOEI Pune** for Academic Year 2026–27! ☁️\n\n" +
-          "🏛️ **Campus Community**: Leading a student-driven technical community focused on AWS cloud computing education, hands-on architectural learning, and AI innovation.\n\n" +
-          "👥 **Core Team Leadership (5 Divisions)**:\n" +
-          "• **Mohit Mundke** — Student Builder Group Leader (2nd Year AI & DS)\n" +
-          "• **Dnyanada Dhavale** — Director of Events (3rd Year Computer Eng)\n" +
-          "• **Akanksha Mirge** — Director of Marketing (3rd Year Computer Eng)\n" +
-          "• **Mayuresh Thorve** — Technical Lead (3rd Year Computer Eng)\n" +
-          "• **Ishwari Bhope** — Multimedia Head (2nd Year AI-ML)\n" +
-          "• **Vaishnavee Sutar** — Documentation Head (2nd Year AI-ML)\n\n" +
-          "🎓 **Faculty Advisors**:\n" +
-          "• **Mr. Suraj Bhoite** — Faculty Coordinator (Department of AI & Data Science)\n" +
-          "• **Dr. Dipannita Mondal** — AWS Academy Educator (Faculty Advisor & Mentor)\n" +
-          "• **Dr. Shweta Banait Ma’am** — Faculty Coordinator (Department of AI & Data Science)\n\n" +
-          "📜 **AWS Credential**: Certified in *Fundamentals of Machine Learning and Artificial Intelligence* (AWS Training & Certification).\n\n" +
-          "👉 Visit **#/aws-journey** to explore the complete AWS progression timeline, events, skills, credentials, and impact!";
+        reply =
+          "Mohit is the Student Builder Group Leader of the AWS Student Builder Group at DYPCOEI Pune for Academic Year 2026–27.\n\n" +
+          "Campus community: Student-driven technical chapter focused on AWS cloud computing education, architecture labs, and AI innovation.\n\n" +
+          "Core team leadership (5 divisions):\n" +
+          "- Mohit Mundke — Student Builder Group Leader (2nd Year AI & DS)\n" +
+          "- Dnyanada Dhavale — Director of Events (3rd Year Computer Eng)\n" +
+          "- Akanksha Mirge — Director of Marketing (3rd Year Computer Eng)\n" +
+          "- Mayuresh Thorve — Technical Lead (3rd Year Computer Eng)\n" +
+          "- Ishwari Bhope — Multimedia Head (2nd Year AI-ML)\n" +
+          "- Vaishnavee Sutar — Documentation Head (2nd Year AI-ML)\n\n" +
+          "Faculty advisors:\n" +
+          "- Mr. Suraj Bhoite — Faculty Coordinator (AI & Data Science)\n" +
+          "- Dr. Dipannita Mondal — AWS Academy Educator & Faculty Advisor\n" +
+          "- Dr. Shweta Banait — Faculty Coordinator (AI & Data Science)\n\n" +
+          "Credential: Fundamentals of Machine Learning and Artificial Intelligence (AWS Training & Certification). Visit #/aws-journey for full details.";
       } else if (q.includes('google') || q.includes('ambassador') || q.includes('gsa')) {
-        reply = "Mohit serves as a **Google Student Ambassador (GID: 5314 · Silver Badge — The Navigator)**. He has spearheaded campus initiatives like *Fund My Crazy* and *Career Glow-up Night*, leading workshops on Google Gemini AI and developer tools.";
-      } else if (q.includes('project') || q.includes('focusnext') || q.includes('soilosync') || q.includes('soil') || q.includes('wellness')) {
-        reply = 
-          "Mohit's featured projects include:\n\n" +
-          "1. 🧘‍♂️ **Wellness Healthcare (FocusNext)**: Flagship remote worker wellness healthcare platform engineered with React, Python/FastAPI, and automated 20-20-20 screen fatigue assistance.\n\n" +
-          "2. 🌱 **soilOsync**: Smart soil monitoring platform designed to provide real-time soil insights and support technology-driven decision-making in agriculture (React, TypeScript, Vite, Tailwind CSS, Radix UI, Google Gemini AI).\n\n" +
-          "3. 🚀 **Personal Portfolio & GenAI Assistant**: Interactive web portal with Recruiter Mode and client-side conversational AI.";
+        reply = "Mohit serves as a Google Student Ambassador (GID: 5314 · Silver Badge — The Navigator). He led campus programs including Fund My Crazy, Career Glow-up Night, and Gemini AI workshops.";
+      } else if (q.includes('project') || q.includes('focusnext') || q.includes('soilosync') || q.includes('soil') || q.includes('wellness') || q.includes('saveiq') || q.includes('savelq') || q.includes('ascii') || q.includes('tv girl') || q.includes('citypulse') || q.includes('poromptwarr') || q.includes('promptwar') || q.includes('inventory') || q.includes('github') || q.includes('repo')) {
+        reply =
+          "Public GitHub repositories & shipped builds (github.com/mohitmundke):\n\n" +
+          "1. FocusNext-Wellness (live: focusnextwellness.vercel.app): Next.js 14 & TypeScript remote care, telehealth room, vitals telemetry, and focus/eye/posture wellness.\n" +
+          "2. SavelQ / SaveIQ (live: savel-q.vercel.app): AI savings tracker with Groq Llama-3.3-70B coaching, Google Apps Script + Sheets DB, Gmail deadline audits, and FastAPI PDF reports.\n" +
+          "3. soilOsync: Smart soil monitoring dashboard & Gemini assistant (React, TypeScript, Vite, Radix UI, Recharts).\n" +
+          "4. poromptwarr (CityPulse): Pune smart city exploration, Leaflet hazard reports, OSRM safer routing & Gemini cultural guides.\n" +
+          "5. tv-girl-ascii: HTML5 Canvas ASCII shader with 3x3 subpixel sampling & 64-bin Web Audio FFT glow.\n" +
+          "6. Smart-Inventory-Manager-with-Persistent-Storage: C binary file persistence (inventory.dat) + C++ CLI built with GNU Make.\n" +
+          "7. MONOLITH. Portal & Portfolio, mohitmundke profile hub, PromptWar, and prompt-war scaffolds. Visit #/projects for full details.";
       } else if (q.includes('skill') || q.includes('tech') || q.includes('python')) {
-        reply = "Mohit's primary stack includes **Python, Java, C/C++, JavaScript (ES6+), React, Tailwind CSS, Google Gemini AI, SQL, and Git**.";
+        reply = "Primary stack: Python, Java, C/C++, JavaScript (ES6+), React, Tailwind CSS, Google Gemini AI, SQL, and Git.";
       } else if (q.includes('education') || q.includes('college') || q.includes('score')) {
-        reply = "Mohit is currently pursuing **B.Tech CSE (AI & Data Science)** at DYPCOEI Pune (2025–2029). He scored **87.00%** in 10th SSC and **77.50%** in 12th HSC Science.";
+        reply = "Pursuing B.Tech CSE (AI & Data Science) at DYPCOEI Pune (2025–2029). Previously scored 87.00% in 10th SSC and 77.50% in 12th HSC Science.";
       } else if (q.includes('contact') || q.includes('email') || q.includes('phone')) {
-        reply = "You can contact Mohit directly via Email (**mohitmundke20@gmail.com**), Phone (**+91 9767969701**), or on WhatsApp!";
+        reply = "Contact Mohit directly via Email (mohitmundke20@gmail.com) or Phone (+91 9767969701).";
       } else if (q.includes('gallery') || q.includes('pixel') || q.includes('nptel') || q.includes('aws') || q.includes('c++') || q.includes('imarticus') || q.includes('brain') || q.includes('research') || q.includes('thiranex') || q.includes('intern') || q.includes('fund') || q.includes('august') || q.includes('workshop') || q.includes('meet') || q.includes('tutorial') || q.includes('banana') || q.includes('certificate') || q.includes('competition') || q.includes('moments') || q.includes('event')) {
-        reply = 
-          "Mohit's **Gallery (🎨 #/gallery)** showcases verified achievements and milestones:\n\n" +
-          "1. 🏆 **Pixel War 2k26 UI/UX Design Battle** (DYPCOEI & BRAIN)\n" +
-          "2. 🌟 **GSA Silver Badge — The Navigator** (Official Google Milestone · GID: 5314)\n" +
-          "3. 📜 **Fundamentals of ML & AI** (AWS Training & Certification)\n" +
-          "4. 📜 **Python for Data Science** (NPTEL · IIT Madras · 52% Score)\n" +
-          "5. 📜 **C & C++ Programming** (Imarticus Learning · Grade A)\n" +
-          "6. 🌟 **Google Gemini AI Student Ambassador 2026** (Campus Ambassador · GID: 5314)\n" +
-          "7. 🏛️ **BRAIN Foundation Membership 2026** (Academic Member · BRAIN-DRY261-S024)\n" +
-          "8. 💼 **Internship in Full Stack Development** (Thiranex · Remote / Project-Based)\n" +
-          "9. 🚀 **August 2026 Monthly Highlights — GSA** (Fund My Crazy & Leadership Growth)\n" +
-          "10. 📸 **GSA Highlights — June & July 2026** (Community Milestones)\n" +
-          "11. 🤝 **Team Collaboration & Learning Session** (Google Meet Community Session)\n" +
-          "12. 💡 **Product Presentation & Team Discussion** (Interactive Workshop)\n" +
-          "13. 🚀 **Nano Banana Tutorial Session** (Hands-on Tutorial Workshop)";
+        reply =
+          "Gallery records (#/gallery):\n\n" +
+          "1. Pixel War 2k26 UI/UX Design Battle (DYPCOEI & BRAIN)\n" +
+          "2. GSA Silver Badge — The Navigator (GID: 5314)\n" +
+          "3. Fundamentals of ML & AI (AWS Training & Certification)\n" +
+          "4. Python for Data Science (NPTEL · IIT Madras · 52%)\n" +
+          "5. C & C++ Programming (Imarticus Learning · Grade A)\n" +
+          "6. Google Gemini AI Student Ambassador 2026 (GID: 5314)\n" +
+          "7. BRAIN Foundation Membership 2026 (BRAIN-DRY261-S024)\n" +
+          "8. Full Stack Development Internship (Thiranex)\n" +
+          "9. August 2026 GSA Highlights\n" +
+          "10. June & July 2026 GSA Highlights\n" +
+          "11. Google Meet Community Collaboration\n" +
+          "12. Product Presentation & Workshop\n" +
+          "13. Nano Banana Tutorial Session";
       }
 
       setAiMessages((prev) => [...prev, { role: 'assistant', text: reply }]);
@@ -6130,26 +6543,26 @@ function App() {
   const isRecruiter = route === '/recruiter';
 
   return (
-    <div className="relative min-h-screen text-[#eef0f5] bg-[#0b0d14] flex flex-col justify-between">
-      {/* ═══ 1. CLEAN TOP NAVIGATION BAR ═══ */}
-      <header className="fixed top-0 left-0 right-0 z-50 nav-bar-surface">
-        <div className="max-w-7xl mx-auto h-16 px-4 sm:px-6 flex items-center justify-between gap-4">
-          {/* Left: Logo Mark & Wordmark */}
+    <div className="relative min-h-screen text-[#EDE7DC] bg-[#0A0C0E] flex flex-col justify-between">
+      {/* ═══ 1. FIXED PORTAL NAVIGATION BAR (56px, blur, hairline bottom border) ═══ */}
+      <header className="portal-nav px-4 sm:px-8">
+        <div className="max-w-7xl mx-auto w-full flex items-center justify-between gap-4">
+          {/* Left: Compact Wordmark with Copper Period */}
           <button
             type="button"
             onClick={() => navigateTo('/')}
-            className="flex items-center gap-3 text-left flex-shrink-0 cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#3b82f6] rounded-lg"
+            className="flex items-center gap-2.5 font-display font-semibold text-base tracking-tight text-[#EDE7DC] hover:text-[#FFFFFF] transition-colors focus:outline-none select-none cursor-pointer"
             title="Mohit Mundke"
           >
-            <Monogram size={32} />
-            <span className="font-heading font-medium text-base text-[#eef0f5] leading-none whitespace-nowrap">
-              Mohit Mundke
+            <Monogram size={28} />
+            <span>
+              Mohit<span className="text-[#E8913C]">.</span>
             </span>
           </button>
 
-          {/* Center: Desktop Navigation Links */}
+          {/* Center: Clean Editorial Navigation Links */}
           {!isRecruiter && (
-            <nav aria-label="Primary navigation" className="hidden lg:flex items-center gap-1 flex-shrink-0">
+            <nav aria-label="Primary navigation" className="hidden lg:flex items-center gap-5 xl:gap-6 flex-shrink-0">
               {navItems
                 .filter((item) => item.id !== '/contact')
                 .map((item) => {
@@ -6160,8 +6573,8 @@ function App() {
                       type="button"
                       key={item.id}
                       onClick={() => navigateTo(item.id)}
-                      className={`nav-link-item cursor-pointer ${
-                        isActive ? (isAws ? 'active-aws' : 'active') : ''
+                      className={`portal-nav-link inline-flex items-center gap-1.5 cursor-pointer ${
+                        isActive ? 'active' : ''
                       }`}
                     >
                       {isAws && <AwsLogo className="w-3.5 h-3.5 shrink-0" />}
@@ -6173,43 +6586,42 @@ function App() {
             </nav>
           )}
 
-          {/* Right: Quiet Mode Link + Primary Contact CTA + Mobile Toggle */}
+          {/* Right: Recruiter Link + Compact Contact CTA + Mobile Hamburger */}
           <div className="flex items-center gap-3 flex-shrink-0">
             <button
               type="button"
               onClick={() => navigateTo(isRecruiter ? '/' : '/recruiter')}
-              className={`hidden sm:inline-flex items-center gap-1.5 h-8 px-3 rounded-lg text-[13px] transition-colors cursor-pointer ${
-                isRecruiter
-                  ? 'text-[#fbbf24] bg-[#1a1e28]'
-                  : 'text-[#a3a9b8] hover:text-[#eef0f5]'
+              className={`hidden sm:inline-flex items-center portal-nav-link cursor-pointer ${
+                isRecruiter ? '!text-[#E8913C]' : ''
               }`}
               title={isRecruiter ? "Switch to portfolio view" : "Switch to recruiter view"}
             >
-              <span>{isRecruiter ? 'Portfolio view' : 'Recruiter view'}</span>
+              <span>{isRecruiter ? 'Portfolio view' : 'Recruiter'}</span>
             </button>
 
             <button
               type="button"
               onClick={() => navigateTo('/contact')}
-              className="cta-primary h-9 px-4 text-[13px] cursor-pointer whitespace-nowrap"
+              className="portal-nav-cta cursor-pointer"
             >
+              <UiIcon name="mail" className="w-4 h-4 text-[#E8913C]" />
               <span>Contact</span>
             </button>
 
             <button
               type="button"
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="lg:hidden w-9 h-9 rounded-lg bg-[#1a1e28] border border-[#eef0f5]/10 text-[#a3a9b8] hover:text-[#eef0f5] inline-flex items-center justify-center cursor-pointer"
+              className="lg:hidden p-2 text-[#9EA5A8] hover:text-[#EDE7DC] rounded-[8px] cursor-pointer"
               aria-label="Toggle navigation menu"
             >
-              <UiIcon name={mobileMenuOpen ? 'x' : 'menu'} className="w-4 h-4" />
+              <UiIcon name={mobileMenuOpen ? 'x' : 'menu'} className="w-5 h-5" />
             </button>
           </div>
         </div>
 
         {/* Mobile Navigation Drawer */}
         {mobileMenuOpen && (
-          <div className="lg:hidden border-t border-[#eef0f5]/8 bg-[#07080d] px-4 py-4 flex flex-col gap-1 z-50">
+          <div className="lg:hidden absolute top-[56px] left-0 right-0 bg-[#0A0C0E]/96 backdrop-blur-2xl border-b border-hairline py-6 px-6 flex flex-col gap-3 z-50">
             {navItems.map((item) => {
               const isActive = route === item.id;
               const isAws = item.isAws;
@@ -6221,39 +6633,37 @@ function App() {
                     navigateTo(item.id);
                     setMobileMenuOpen(false);
                   }}
-                  className={`h-9 px-3 rounded-lg text-sm text-left flex items-center justify-between transition-colors ${
-                    isActive
-                      ? (isAws ? 'bg-[#1a1e28] text-[#fbbf24] font-medium' : 'bg-[#1a1e28] text-[#eef0f5] font-medium')
-                      : 'text-[#a3a9b8] hover:bg-[#11141c] hover:text-[#eef0f5]'
+                  className={`portal-nav-link text-left text-sm py-1.5 flex items-center justify-between ${
+                    isActive ? 'active' : ''
                   }`}
                 >
                   <span className="flex items-center gap-2">
-                    {isAws && <AwsLogo className="w-4 h-4 shrink-0" />}
+                    {isAws && <AwsLogo className="w-3.5 h-3.5 shrink-0" />}
                     <span>{item.label}</span>
                   </span>
+                  {isActive && <span className="w-1.5 h-1.5 rounded-full bg-[#E8913C]" aria-hidden="true" />}
                 </button>
               );
             })}
-            <div className="pt-3 mt-2 border-t border-[#eef0f5]/8 flex flex-col gap-2">
+            <div className="pt-3 mt-2 border-t border-hairline flex flex-col gap-2">
               <button
                 type="button"
                 onClick={() => {
                   navigateTo(isRecruiter ? '/' : '/recruiter');
                   setMobileMenuOpen(false);
                 }}
-                className="h-9 px-3 rounded-lg bg-[#11141c] border border-[#eef0f5]/8 text-[#eef0f5] text-[13px] font-medium text-left flex items-center gap-2"
+                className="portal-nav-cta w-full justify-center"
               >
-                <UiIcon name="briefcase" className="w-4 h-4 text-[#a3a9b8]" />
                 <span>{isRecruiter ? 'Switch to portfolio view' : 'Switch to recruiter view'}</span>
               </button>
               <a
                 href="/resume.pdf"
                 target="_blank"
                 download
-                className="h-9 px-3 rounded-lg bg-[#1a1e28] border border-[#eef0f5]/10 text-[#a3a9b8] hover:text-[#eef0f5] text-[13px] font-medium inline-flex items-center gap-2"
+                className="portal-nav-link text-center py-2 inline-flex items-center justify-center gap-1.5"
               >
-                <UiIcon name="file" className="w-4 h-4" />
                 <span>Download resume (PDF)</span>
+                <UiIcon name="arrow-up-right" className="w-4 h-4" />
               </a>
             </div>
           </div>
@@ -6261,7 +6671,7 @@ function App() {
       </header>
 
       {/* ═══ 2. MAIN DEDICATED PAGE ROUTER ═══ */}
-      <main className="relative z-10 pt-16 flex-1">
+      <main className={`relative z-10 flex-1 ${route === '/' ? 'pt-0' : 'pt-14'}`}>
         {route === '/' && <HomePage navigateTo={navigateTo} />}
         {route === '/about' && <AboutPage navigateTo={navigateTo} />}
         {route === '/skills' && <SkillsPage navigateTo={navigateTo} />}
@@ -6275,52 +6685,22 @@ function App() {
         {route === '/recruiter' && <RecruiterPage navigateTo={navigateTo} />}
       </main>
 
-      {/* ═══ 3. FOOTER ═══ */}
-      <footer className="relative z-10 border-t border-[#eef0f5]/8 bg-[#07080d] pt-12 pb-12 px-4 sm:px-6">
-        <div className="max-w-6xl mx-auto space-y-12">
-          {/* Contact & View Switcher Row */}
-          <div className="ink-panel p-6 sm:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
-            <div className="max-w-xl space-y-2">
-              <span className="font-mono text-xs text-[#60a5fa] block">Direct contact</span>
-              <h2 className="font-heading font-medium text-2xl sm:text-[28px] text-[#eef0f5] tracking-[-0.02em]">
-                Start a conversation
-              </h2>
-              <p className="text-sm text-[#a3a9b8] leading-relaxed">
-                Open to software engineering internships, AI projects, and campus cloud collaborations.
-              </p>
-            </div>
-
-            <div className="flex flex-wrap items-center gap-3">
-              <button
-                type="button"
-                onClick={() => navigateTo('/contact')}
-                className="cta-primary h-11 px-5 text-sm cursor-pointer"
-              >
-                <span>Get in touch</span>
-                <UiIcon name="arrow-right" />
-              </button>
-              <a
-                href={`mailto:${personalInfo.email}`}
-                className="cta-secondary h-11 px-5 text-sm"
-              >
-                <span>Email me</span>
-              </a>
-            </div>
-          </div>
-
-          <div className="ink-card p-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+      {/* ═══ 3. COLOPHON & ARCHIVAL FOOTER ═══ */}
+      <footer className="relative z-10 border-t border-hairline bg-[#0A0C0E] pt-12 pb-12 px-4 sm:px-8">
+        <div className="max-w-7xl mx-auto space-y-10">
+          <div className="p-5 rounded-xl border border-hairline bg-[#101317] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
             <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-lg bg-[#1a1e28] border border-[#eef0f5]/8 flex items-center justify-center text-[#a3a9b8]">
+              <div className="w-10 h-10 rounded-[8px] bg-[#161A20] border border-hairline flex items-center justify-center text-[#E8913C]">
                 <UiIcon name={isRecruiter ? 'briefcase' : 'layers'} className="w-4 h-4" />
               </div>
               <div>
-                <h3 className="font-heading font-medium text-sm text-[#eef0f5]">
-                  {isRecruiter ? 'Recruiter summary active' : 'Full portfolio view'}
+                <h3 className="font-heading font-medium text-sm text-[#EDE7DC]">
+                  {isRecruiter ? 'Recruiter summary active' : 'Editorial portal active'}
                 </h3>
-                <p className="text-xs text-[#838b9f]">
+                <p className="text-xs text-[#9EA5A8]">
                   {isRecruiter
                     ? 'Condensed candidate summary with credentials and direct contact routes'
-                    : 'Includes complete interactive case studies and credential timeline'}
+                    : 'Full scroll-driven portal experience with project deck and credentials ledger'}
                 </p>
               </div>
             </div>
@@ -6334,32 +6714,29 @@ function App() {
             </button>
           </div>
 
-          {/* 4-Column Hairline Sitemap */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 pt-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 pt-2">
             <div className="space-y-3">
               <div className="flex items-center gap-3">
                 <Monogram size={32} />
                 <div>
-                  <h3 className="font-heading font-medium text-sm text-[#eef0f5]">Mohit Mundke</h3>
-                  <p className="font-mono text-xs text-[#838b9f]">AI &amp; Data Science · Pune</p>
+                  <h3 className="font-heading font-semibold text-sm text-[#EDE7DC]">Mohit Mundke</h3>
+                  <p className="font-mono text-xs text-[#9EA5A8]">AI &amp; Data Science · Pune</p>
                 </div>
               </div>
-              <p className="text-xs text-[#a3a9b8] leading-relaxed">
-                Undergraduate building practical web applications, soil monitoring tools, and campus cloud programs.
+              <p className="text-xs text-[#9EA5A8] leading-relaxed">
+                Undergraduate building full-stack web applications, smart soil telemetry tools, and campus cloud programs.
               </p>
             </div>
 
             <div>
-              <span className="text-xs font-medium text-[#eef0f5] block mb-4">
-                Pages
-              </span>
-              <ul className="space-y-2 text-[13px] text-[#a3a9b8]">
+              <span className="label-mono text-[#EDE7DC] block mb-4">Index</span>
+              <ul className="space-y-2 text-[13px] text-[#9EA5A8]">
                 {navItems.map((link) => (
                   <li key={link.id}>
                     <button
                       type="button"
                       onClick={() => navigateTo(link.id)}
-                      className="hover:text-[#eef0f5] inline-flex items-center gap-1.5 transition-colors text-left cursor-pointer"
+                      className="hover:text-[#E8913C] inline-flex items-center gap-1.5 transition-colors text-left cursor-pointer"
                     >
                       <span>{link.label}</span>
                       {link.isAws && <AwsLogo className="w-3.5 h-3.5 shrink-0" />}
@@ -6370,18 +6747,16 @@ function App() {
             </div>
 
             <div>
-              <span className="text-xs font-medium text-[#eef0f5] block mb-4">
-                Profiles
-              </span>
-              <ul className="space-y-2.5 text-[13px] text-[#a3a9b8]">
+              <span className="label-mono text-[#EDE7DC] block mb-4">Profiles</span>
+              <ul className="space-y-2.5 text-[13px] text-[#9EA5A8]">
                 <li>
                   <a
                     href={personalInfo.social.linkedin}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2.5 hover:text-[#eef0f5] transition-colors"
+                    className="inline-flex items-center gap-2.5 hover:text-[#EDE7DC] transition-colors"
                   >
-                    <UiIcon name="arrow-up-right" className="w-4 h-4 text-[#838b9f]" />
+                    <UiIcon name="arrow-up-right" className="w-4 h-4 text-[#E8913C]" />
                     <span>LinkedIn</span>
                   </a>
                 </li>
@@ -6390,9 +6765,9 @@ function App() {
                     href={personalInfo.social.github}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2.5 hover:text-[#eef0f5] transition-colors"
+                    className="inline-flex items-center gap-2.5 hover:text-[#EDE7DC] transition-colors"
                   >
-                    <UiIcon name="code" className="w-4 h-4 text-[#838b9f]" />
+                    <UiIcon name="code" className="w-4 h-4 text-[#E8913C]" />
                     <span>GitHub</span>
                   </a>
                 </li>
@@ -6401,9 +6776,9 @@ function App() {
                     href={personalInfo.social.instagram}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2.5 hover:text-[#eef0f5] transition-colors"
+                    className="inline-flex items-center gap-2.5 hover:text-[#EDE7DC] transition-colors"
                   >
-                    <UiIcon name="arrow-up-right" className="w-4 h-4 text-[#838b9f]" />
+                    <UiIcon name="arrow-up-right" className="w-4 h-4 text-[#E8913C]" />
                     <span>Instagram</span>
                   </a>
                 </li>
@@ -6412,9 +6787,9 @@ function App() {
                     href={personalInfo.social.whatsapp}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2.5 hover:text-[#eef0f5] transition-colors"
+                    className="inline-flex items-center gap-2.5 hover:text-[#EDE7DC] transition-colors"
                   >
-                    <UiIcon name="message" className="w-4 h-4 text-[#838b9f]" />
+                    <UiIcon name="message" className="w-4 h-4 text-[#E8913C]" />
                     <span>WhatsApp ({personalInfo.phone})</span>
                   </a>
                 </li>
@@ -6422,58 +6797,56 @@ function App() {
             </div>
 
             <div>
-              <span className="text-xs font-medium text-[#eef0f5] block mb-4">
-                Contact info
-              </span>
-              <ul className="space-y-3 text-xs text-[#a3a9b8]">
+              <span className="label-mono text-[#EDE7DC] block mb-4">Contact info</span>
+              <ul className="space-y-3 text-xs text-[#9EA5A8]">
                 <li className="flex items-start gap-2.5">
-                  <UiIcon name="mail" className="w-4 h-4 text-[#838b9f] mt-0.5" />
+                  <UiIcon name="mail" className="w-4 h-4 text-[#E8913C] mt-0.5" />
                   <div>
-                    <span className="block text-[11px] text-[#838b9f]">Email</span>
-                    <a href={`mailto:${personalInfo.email}`} className="text-[#eef0f5] hover:text-[#60a5fa] break-all transition-colors font-mono">
+                    <span className="block text-xs text-[#8A9196]">Email</span>
+                    <a href={`mailto:${personalInfo.email}`} className="text-[#EDE7DC] hover:text-[#E8913C] break-all transition-colors font-mono">
                       {personalInfo.email}
                     </a>
                   </div>
                 </li>
                 <li className="flex items-start gap-2.5">
-                  <UiIcon name="phone" className="w-4 h-4 text-[#838b9f] mt-0.5" />
+                  <UiIcon name="phone" className="w-4 h-4 text-[#E8913C] mt-0.5" />
                   <div>
-                    <span className="block text-[11px] text-[#838b9f]">Phone</span>
-                    <a href={`tel:${personalInfo.phone}`} className="text-[#eef0f5] hover:text-[#60a5fa] transition-colors font-mono">
+                    <span className="block text-xs text-[#8A9196]">Phone</span>
+                    <a href={`tel:${personalInfo.phone}`} className="text-[#EDE7DC] hover:text-[#E8913C] transition-colors font-mono tabular-nums">
                       {personalInfo.phone}
                     </a>
                   </div>
                 </li>
                 <li className="flex items-start gap-2.5">
-                  <UiIcon name="file" className="w-4 h-4 text-[#838b9f] mt-0.5" />
+                  <UiIcon name="file" className="w-4 h-4 text-[#E8913C] mt-0.5" />
                   <div>
-                    <span className="block text-[11px] text-[#838b9f]">Resume</span>
-                    <a href={getResumePdfSrc()} target="_blank" download="Mohit-Mundke-Resume.pdf" className="text-[#60a5fa] hover:underline font-mono">
+                    <span className="block text-xs text-[#8A9196]">Resume</span>
+                    <a href={getResumePdfSrc()} target="_blank" download="Mohit-Mundke-Resume.pdf" className="text-[#E8913C] hover:underline font-mono">
                       Download PDF
                     </a>
                   </div>
                 </li>
                 <li className="flex items-start gap-2.5">
-                  <UiIcon name="map-pin" className="w-4 h-4 text-[#838b9f] mt-0.5" />
+                  <UiIcon name="map-pin" className="w-4 h-4 text-[#E8913C] mt-0.5" />
                   <div>
-                    <span className="block text-[11px] text-[#838b9f]">Location</span>
-                    <span className="text-[#eef0f5] font-mono">{personalInfo.location}</span>
+                    <span className="block text-xs text-[#8A9196]">Location</span>
+                    <span className="text-[#EDE7DC] font-mono">{personalInfo.location}</span>
                   </div>
                 </li>
               </ul>
             </div>
           </div>
 
-          <div className="pt-8 sm:pr-44 border-t border-[#eef0f5]/8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs font-mono text-[#838b9f]">
-            <p>© 2026 Mohit Mundke · Pune</p>
+          <div className="pt-8 sm:pr-44 border-t border-hairline flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs font-mono text-[#8A9196]">
+            <p>© 2026 Mohit Mundke · Pune, India</p>
             <button
               type="button"
               onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-              className="h-8 px-3 rounded-lg bg-[#11141c] border border-[#eef0f5]/8 text-[#a3a9b8] hover:text-[#eef0f5] transition-colors inline-flex items-center gap-1.5 cursor-pointer"
+              className="h-8 px-3 rounded-[8px] border border-hairline bg-[#101317] text-[#EDE7DC] hover:border-[#E8913C] hover:text-[#E8913C] transition-colors inline-flex items-center gap-1.5 cursor-pointer"
               title="Back to top"
             >
               <span>Back to top</span>
-              <UiIcon name="arrow-up" className="w-3.5 h-3.5" />
+              <UiIcon name="arrow-up" className="w-4 h-4" />
             </button>
           </div>
         </div>
@@ -6485,48 +6858,48 @@ function App() {
           <button
             type="button"
             onClick={() => setAiOpen(true)}
-            className="h-10 px-4 rounded-lg bg-[#1a1e28] border border-[#eef0f5]/12 text-[#eef0f5] text-xs font-medium inline-flex items-center gap-2 shadow-lg shadow-black/50 hover:border-[#eef0f5]/24 transition-colors cursor-pointer"
+            className="h-10 px-4 rounded-[8px] bg-[#101317] border border-hairline text-[#EDE7DC] text-xs font-medium inline-flex items-center gap-2 hover:border-[#E8913C] hover:text-[#E8913C] transition-colors cursor-pointer"
           >
-            <UiIcon name="terminal" className="w-4 h-4 text-[#60a5fa]" />
-            <span>Ask about Mohit</span>
+            <UiIcon name="terminal" className="w-4 h-4 text-[#E8913C]" />
+            <span>Ask Mohit</span>
           </button>
         )}
 
         {aiOpen && (
-          <div className="w-80 sm:w-96 rounded-xl border border-[#eef0f5]/12 p-4 shadow-2xl shadow-black/70 bg-[#11141c] flex flex-col h-[440px]">
-            <div className="flex items-center justify-between pb-3 border-b border-[#eef0f5]/8">
+          <div className="w-80 sm:w-96 rounded-xl border border-hairline p-4 bg-[#101317] shadow-2xl flex flex-col h-[440px]">
+            <div className="flex items-center justify-between pb-3 border-b border-hairline">
               <div className="flex items-center gap-2.5">
-                <UiIcon name="terminal" className="w-4 h-4 text-[#60a5fa]" />
+                <UiIcon name="terminal" className="w-4 h-4 text-[#E8913C]" />
                 <div>
-                  <p className="font-heading font-medium text-xs text-[#eef0f5]">Portfolio Q&amp;A</p>
-                  <p className="text-[11px] text-[#838b9f] font-mono">Local knowledge index</p>
+                  <p className="font-heading font-medium text-xs text-[#EDE7DC]">Portfolio Q&amp;A</p>
+                  <p className="text-xs text-[#9EA5A8] font-mono">Local knowledge index</p>
                 </div>
               </div>
               <button
                 type="button"
                 onClick={() => setAiOpen(false)}
-                className="text-[#838b9f] hover:text-[#eef0f5] p-1 cursor-pointer"
+                className="text-[#9EA5A8] hover:text-[#EDE7DC] p-1 rounded-[6px] cursor-pointer"
                 aria-label="Close assistant"
               >
                 <UiIcon name="x" className="w-4 h-4" />
               </button>
             </div>
 
-            <div className="flex flex-wrap gap-1.5 py-2 border-b border-[#eef0f5]/8 text-[11px]">
-              <button type="button" onClick={() => handleAiSend('Tell me about your AWS Journey and SBG Leader role')} className="px-2 py-1 rounded-md bg-[#1a1e28] hover:bg-[#222734] text-[#fbbf24] border border-[#eef0f5]/8 inline-flex items-center gap-1 cursor-pointer"><AwsLogo className="w-3 h-3" /> AWS Journey</button>
-              <button type="button" onClick={() => handleAiSend('Tell me about your Google Ambassador role')} className="px-2 py-1 rounded-md bg-[#1a1e28] hover:bg-[#222734] text-[#a3a9b8] border border-[#eef0f5]/8 cursor-pointer">GSA Silver</button>
-              <button type="button" onClick={() => handleAiSend('What is FocusNext Wellness?')} className="px-2 py-1 rounded-md bg-[#1a1e28] hover:bg-[#222734] text-[#a3a9b8] border border-[#eef0f5]/8 cursor-pointer">FocusNext</button>
-              <button type="button" onClick={() => handleAiSend('What is your education background?')} className="px-2 py-1 rounded-md bg-[#1a1e28] hover:bg-[#222734] text-[#a3a9b8] border border-[#eef0f5]/8 cursor-pointer">Education</button>
+            <div className="flex flex-wrap gap-1.5 py-2 border-b border-hairline text-xs font-mono">
+              <button type="button" onClick={() => handleAiSend('Tell me about your AWS Journey and SBG Leader role')} className="px-2 py-1 rounded-[6px] bg-[#0A0C0E] hover:border-[#E8913C] text-[#E8913C] border border-hairline inline-flex items-center gap-1 cursor-pointer"><AwsLogo className="w-3.5 h-3.5" /> AWS</button>
+              <button type="button" onClick={() => handleAiSend('Tell me about your Google Ambassador role')} className="px-2 py-1 rounded-[6px] bg-[#0A0C0E] hover:text-[#EDE7DC] text-[#9EA5A8] border border-hairline cursor-pointer">GSA</button>
+              <button type="button" onClick={() => handleAiSend('What is FocusNext Wellness?')} className="px-2 py-1 rounded-[6px] bg-[#0A0C0E] hover:text-[#EDE7DC] text-[#9EA5A8] border border-hairline cursor-pointer">FocusNext</button>
+              <button type="button" onClick={() => handleAiSend('What is your education background?')} className="px-2 py-1 rounded-[6px] bg-[#0A0C0E] hover:text-[#EDE7DC] text-[#9EA5A8] border border-hairline cursor-pointer">Education</button>
             </div>
 
             <div className="flex-1 overflow-y-auto py-3 space-y-2.5 text-xs">
               {aiMessages.map((msg, i) => (
                 <div key={i} className={`flex ${msg.role === 'user' ? 'justify-end' : 'justify-start'}`}>
                   <div
-                    className={`max-w-[85%] p-2.5 rounded-lg ${
+                    className={`max-w-[85%] p-3 rounded-[8px] whitespace-pre-line ${
                       msg.role === 'user'
-                        ? 'bg-[#eef0f5] text-[#0b0d14] font-medium'
-                        : 'bg-[#0b0d14] border border-[#eef0f5]/8 text-[#a3a9b8] leading-relaxed'
+                        ? 'bg-[#E8913C] text-[#0A0C0E] font-medium'
+                        : 'bg-[#0A0C0E] border border-hairline text-[#EDE7DC] leading-relaxed'
                     }`}
                   >
                     {msg.text}
@@ -6535,14 +6908,14 @@ function App() {
               ))}
             </div>
 
-            <div className="pt-2.5 border-t border-[#eef0f5]/8 flex gap-2">
+            <div className="pt-2.5 border-t border-hairline flex gap-2">
               <input
                 type="text"
                 value={aiInput}
                 onChange={(e) => setAiInput(e.target.value)}
                 onKeyDown={(e) => e.key === 'Enter' && handleAiSend()}
                 placeholder="Ask about projects, education, AWS"
-                className="flex-1 bg-[#0b0d14] border border-[#eef0f5]/8 rounded-lg px-3 py-2 text-xs text-[#eef0f5] placeholder-[#838b9f] focus:outline-none focus:border-[#3b82f6]"
+                className="flex-1 bg-[#0A0C0E] border border-hairline rounded-[8px] px-3 py-2 text-xs text-[#EDE7DC] placeholder-[#8A9196] focus:outline-none focus:border-[#E8913C]"
               />
               <button
                 type="button"

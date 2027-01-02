@@ -1,7 +1,7 @@
 {
   "cleanUrls": false,
   "rewrites": [
-    { "source": "/((?!_vercel|google61adc150ccc2e687\\.html|.*\\.[\\w]+$).*)", "destination": "/index.html" }
+    { "source": "/((?!_vercel|api/|google61adc150ccc2e687\\.html|.*\\.[\\w]+$).*)", "destination": "/index.html" }
   ],
   "headers": [
     {
