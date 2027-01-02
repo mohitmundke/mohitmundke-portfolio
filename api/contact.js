@@ -91,6 +91,8 @@ export async function deliverContactEmail({ name, email, subject, message }) {
   const gmailUser = stripHeaderControls(process.env.GMAIL_USER || recipient);
   const gmailPass = String(process.env.GMAIL_APP_PASSWORD || '').replace(/\s+/g, '');
   const web3Key = String(process.env.WEB3FORMS_ACCESS_KEY || '').trim();
+  const isVercel = Boolean(process.env.VERCEL);
+  const setupWhere = isVercel ? 'Vercel Settings -> Environment Variables' : '.env';
 
   // 1. Direct Gmail SMTP via Nodemailer (works locally and in Vercel production)
   if (gmailPass) {
@@ -214,27 +216,27 @@ export async function deliverContactEmail({ name, email, subject, message }) {
       };
     }
 
-    return {
-      status: 503,
-      body: {
-        ok: false,
-        needsSetup: true,
-        provider: 'formsubmit',
-        details: fsData?.message || `HTTP ${fsRes.status}`,
-        message: 'Automatic email relay is unconfigured or unactivated. Add GMAIL_APP_PASSWORD in .env for direct Gmail SMTP delivery.'
-      }
-    };
-  } catch (err) {
-    return {
-      status: 503,
-      body: {
-        ok: false,
-        needsSetup: true,
-        message: 'Email relay unreachable and GMAIL_APP_PASSWORD is not set in .env.',
-        details: err.message
-      }
-    };
-  }
+      return {
+        status: 503,
+        body: {
+          ok: false,
+          needsSetup: true,
+          provider: 'formsubmit',
+          details: fsData?.message || `HTTP ${fsRes.status}`,
+          message: `Direct Gmail SMTP is not active yet. Add GMAIL_APP_PASSWORD in ${setupWhere} and redeploy.`
+        }
+      };
+    } catch (err) {
+      return {
+        status: 503,
+        body: {
+          ok: false,
+          needsSetup: true,
+          message: `Direct Gmail SMTP is not active yet. Add GMAIL_APP_PASSWORD in ${setupWhere} and redeploy.`,
+          details: err.message
+        }
+      };
+    }
 }
 
 export default async function handler(req, res) {
